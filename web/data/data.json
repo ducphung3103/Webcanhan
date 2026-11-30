@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T07:16:59.743682",
+  "updated_at": "2026-11-30T07:51:53.126360",
   "user_handle": "DeruckLoveNewTechnology",
   "stats": {
     "total_cf_submissions": 683,
@@ -35195,11 +35195,11 @@
       "tier": "BASIC",
       "category": "Basic Algorithm",
       "keywords": [
+        "2d sum",
         "prefixsum",
-        "diff array",
-        "mảng cộng dồn",
         "prefix sum",
-        "2d sum"
+        "diff array",
+        "mảng cộng dồn"
       ],
       "problems": [
         {
@@ -35274,8 +35274,8 @@
       "tier": "BASIC",
       "category": "Basic Algorithm",
       "keywords": [
-        "difference array",
         "mảng hiệu",
+        "difference array",
         "diff array"
       ],
       "problems": [],
@@ -35290,13 +35290,13 @@
       "category": "Basic Algorithm",
       "keywords": [
         "sàng",
-        "number theory",
-        "sieve",
-        "số học",
-        "gcd",
-        "prime",
         "lcm",
-        "arithmetic"
+        "arithmetic",
+        "gcd",
+        "number theory",
+        "số học",
+        "prime",
+        "sieve"
       ],
       "problems": [
         {
@@ -35953,11 +35953,11 @@
       "tier": "BASIC",
       "category": "Basic Algorithm",
       "keywords": [
-        "sieve",
+        "nguyên tố",
+        "prime -> prime sieve",
         "sàng nguyên tố",
         "prime",
-        "prime -> prime sieve",
-        "nguyên tố"
+        "sieve"
       ],
       "problems": [],
       "total_problems": 0,
@@ -35971,10 +35971,10 @@
       "category": "Basic Algorithm",
       "keywords": [
         "recursion",
-        "branch and bound",
         "quay lui",
+        "đệ quy",
         "backtrack",
-        "đệ quy"
+        "branch and bound"
       ],
       "problems": [
         {
@@ -36055,8 +36055,8 @@
       "keywords": [
         "merge sort",
         "sorting",
-        "bubble sort",
         "sắp xếp",
+        "bubble sort",
         "sort"
       ],
       "problems": [
@@ -39525,9 +39525,9 @@
       "category": "Basic Algorithm",
       "keywords": [
         "bs",
+        "chặt nhị phân",
         "tìm kiếm nhị phân",
-        "binary search",
-        "chặt nhị phân"
+        "binary search"
       ],
       "problems": [
         {
@@ -40121,9 +40121,9 @@
       "tier": "BASIC",
       "category": "Basic Algorithm",
       "keywords": [
+        "hai con trỏ",
         "two pointers",
-        "two pointer",
-        "hai con trỏ"
+        "two pointer"
       ],
       "problems": [
         {
@@ -42527,16 +42527,16 @@
       "tier": "BASIC",
       "category": "Basic Data Structure",
       "keywords": [
-        "hàng đợi",
         "deque",
-        "stack / queue / deque -> monotonic stack / deque",
-        "monotonic",
-        "deque dp",
-        "ngăn xếp",
-        "queue",
-        "monotonic stack",
         "monotonic deque",
-        "stack"
+        "queue",
+        "ngăn xếp",
+        "deque dp",
+        "stack",
+        "monotonic",
+        "monotonic stack",
+        "hàng đợi",
+        "stack / queue / deque -> monotonic stack / deque"
       ],
       "problems": [
         {
@@ -42612,11 +42612,11 @@
       "tier": "BASIC",
       "category": "Basic Data Structure",
       "keywords": [
+        "hashing",
+        "hash",
         "băm",
         "hash 2d",
-        "hash table -> unordered_set / map",
-        "hashing",
-        "hash"
+        "hash table -> unordered_set / map"
       ],
       "problems": [],
       "total_problems": 0,
@@ -42629,11 +42629,11 @@
       "tier": "BASIC",
       "category": "Basic Data Structure",
       "keywords": [
-        "priority_queue",
+        "priority queue",
         "heap",
+        "priority_queue",
         "priority_queue / heap",
-        "pq",
-        "priority queue"
+        "pq"
       ],
       "problems": [
         {
@@ -42671,8 +42671,8 @@
       "tier": "BASIC",
       "category": "Basic Algorithm & Data Structure 2",
       "keywords": [
-        "meet in the middle",
-        "mitm"
+        "mitm",
+        "meet in the middle"
       ],
       "problems": [],
       "total_problems": 0,
@@ -42687,9 +42687,9 @@
       "keywords": [
         "and",
         "bitmask",
-        "or",
         "bitwise",
-        "xor"
+        "xor",
+        "or"
       ],
       "problems": [
         {
@@ -46773,10 +46773,10 @@
       "tier": "BASIC",
       "category": "Basic Algorithm & Data Structure 2",
       "keywords": [
-        "bitmask",
-        "sos dp",
         "mặt nạ bit",
         "dp bitmask",
+        "bitmask",
+        "sos dp",
         "mask"
       ],
       "problems": [
@@ -47383,9 +47383,9 @@
       "tier": "BASIC",
       "category": "Basic Algorithm & Data Structure 2",
       "keywords": [
-        "disjoint set union",
-        "small to large",
         "union find",
+        "small to large",
+        "disjoint set union",
         "disjoint set",
         "dsu",
         "set merging"
@@ -47401,8 +47401,8 @@
       "tier": "BASIC",
       "category": "Basic Algorithm & Data Structure 2",
       "keywords": [
-        "disjoint set",
         "dsu",
+        "disjoint set",
         "dsu on array"
       ],
       "problems": [],
@@ -47417,9 +47417,9 @@
       "category": "Basic Algorithm & Data Structure 2",
       "keywords": [
         "set merging - small to large",
+        "sack",
         "gộp tập",
-        "small to large",
-        "sack"
+        "small to large"
       ],
       "problems": [
         {
@@ -47615,9 +47615,9 @@
       "tier": "BASIC",
       "category": "Basic Dynamic Programming",
       "keywords": [
-        "dp knapsack",
         "balo",
-        "knapsack"
+        "knapsack",
+        "dp knapsack"
       ],
       "problems": [
         {
@@ -47744,10 +47744,10 @@
       "tier": "BASIC",
       "category": "Basic Dynamic Programming",
       "keywords": [
-        "dãy con tăng",
-        "longest increasing subsequence",
         "lis",
-        "dp lis"
+        "dãy con tăng",
+        "dp lis",
+        "longest increasing subsequence"
       ],
       "problems": [
         {
@@ -48025,9 +48025,9 @@
       "tier": "BASIC",
       "category": "Basic Dynamic Programming",
       "keywords": [
+        "dp lcs",
         "lcs",
-        "dãy con chung",
-        "dp lcs"
+        "dãy con chung"
       ],
       "problems": [],
       "total_problems": 0,
@@ -48040,12 +48040,12 @@
       "tier": "BASIC",
       "category": "Basic Dynamic Programming",
       "keywords": [
-        "bitmask",
-        "sos dp",
         "mặt nạ bit",
+        "bitmask",
         "dp bitmask",
-        "mask",
-        "bitmask dp"
+        "sos dp",
+        "bitmask dp",
+        "mask"
       ],
       "problems": [
         {
@@ -48193,8 +48193,8 @@
       "category": "Basic Graph",
       "keywords": [
         "duyệt theo chiều sâu",
-        "depth first search",
-        "dfs"
+        "dfs",
+        "depth first search"
       ],
       "problems": [
         {
@@ -48266,10 +48266,10 @@
       "tier": "BASIC",
       "category": "Basic Graph",
       "keywords": [
-        "duyệt theo chiều sâu",
         "normal dfs",
-        "depth first search",
-        "dfs"
+        "duyệt theo chiều sâu",
+        "dfs",
+        "depth first search"
       ],
       "problems": [
         {
@@ -48295,12 +48295,12 @@
       "tier": "BASIC",
       "category": "Basic Graph",
       "keywords": [
-        "cầu",
-        "articulation",
         "bridge",
         "tarjan",
         "bridge & articulation point",
-        "khớp"
+        "khớp",
+        "articulation",
+        "cầu"
       ],
       "problems": [
         {
@@ -48336,8 +48336,8 @@
       "keywords": [
         "breadth first search",
         "bfs",
-        "dial",
-        "bfs 0-1"
+        "bfs 0-1",
+        "dial"
       ],
       "problems": [
         {
@@ -48365,10 +48365,10 @@
       "tier": "BASIC",
       "category": "Basic Graph",
       "keywords": [
-        "bfs",
         "normal bfs",
-        "bfs 0-1",
+        "bfs",
         "breadth first search",
+        "bfs 0-1",
         "dial"
       ],
       "problems": [],
@@ -48382,11 +48382,11 @@
       "tier": "BASIC",
       "category": "Basic Graph",
       "keywords": [
-        "bfs 0-1 / dial",
         "bfs",
-        "bfs 0-1",
         "breadth first search",
-        "dial"
+        "bfs 0-1",
+        "dial",
+        "bfs 0-1 / dial"
       ],
       "problems": [],
       "total_problems": 0,
@@ -48399,12 +48399,12 @@
       "tier": "BASIC",
       "category": "Basic Graph",
       "keywords": [
-        "scc",
-        "strongly connected component (scc)",
         "tarjan",
-        "strongly connected",
         "kosaraju",
-        "liên thông mạnh"
+        "liên thông mạnh",
+        "strongly connected component (scc)",
+        "strongly connected",
+        "scc"
       ],
       "problems": [],
       "total_problems": 0,
@@ -48505,8 +48505,8 @@
       "category": "Basic Graph",
       "keywords": [
         "topological",
-        "topological sort",
         "sắp xếp topo",
+        "topological sort",
         "topo"
       ],
       "problems": [],
@@ -48586,9 +48586,9 @@
       "tier": "BASIC",
       "category": "Basic Graph",
       "keywords": [
-        "chu trình euler",
-        "euler",
         "eulerian",
+        "euler",
+        "chu trình euler",
         "euler circuit"
       ],
       "problems": [
@@ -48646,9 +48646,9 @@
       "category": "Basic String",
       "keywords": [
         "băm",
-        "hash 2d",
         "hashing",
-        "hash"
+        "hash",
+        "hash 2d"
       ],
       "problems": [
         {
@@ -48845,9 +48845,9 @@
       "tier": "BASIC",
       "category": "Basic String",
       "keywords": [
-        "kmp",
+        "tiền tố",
         "knuth morris pratt",
-        "tiền tố"
+        "kmp"
       ],
       "problems": [],
       "total_problems": 0,
@@ -48900,9 +48900,9 @@
       "tier": "BASIC",
       "category": "Basic Tree",
       "keywords": [
-        "lca",
-        "binary lifting",
         "binary lifting & lowest common ancestor",
+        "binary lifting",
+        "lca",
         "tổ tiên chung"
       ],
       "problems": [
@@ -49255,9 +49255,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Graph",
       "keywords": [
-        "đường đi ngắn nhất",
+        "dijkstra",
         "shortest path",
-        "dijkstra"
+        "đường đi ngắn nhất"
       ],
       "problems": [
         {
@@ -49337,10 +49337,10 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Graph",
       "keywords": [
-        "cây khung",
         "kruskal",
-        "mst",
-        "prim"
+        "cây khung",
+        "prim",
+        "mst"
       ],
       "problems": [
         {
@@ -49417,10 +49417,10 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Data Structure",
       "keywords": [
-        "segment tree",
+        "cây phân đoạn",
         "segtree",
-        "it",
-        "cây phân đoạn"
+        "segment tree",
+        "it"
       ],
       "problems": [
         {
@@ -49557,10 +49557,10 @@
       "category": "Intermediate Data Structure",
       "keywords": [
         "segtree",
+        "segment tree",
         "it",
-        "normal segment tree",
         "cây phân đoạn",
-        "segment tree"
+        "normal segment tree"
       ],
       "problems": [],
       "total_problems": 0,
@@ -49573,8 +49573,8 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Data Structure",
       "keywords": [
-        "lazy propagation",
         "lười",
+        "lazy propagation",
         "lazy"
       ],
       "problems": [],
@@ -50058,8 +50058,8 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
-        "euler tour tree",
-        "euler tour"
+        "euler tour",
+        "euler tour tree"
       ],
       "problems": [
         {
@@ -50218,8 +50218,8 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
-        "euler tour tree",
-        "euler tour"
+        "euler tour",
+        "euler tour tree"
       ],
       "problems": [],
       "total_problems": 0,
@@ -50232,9 +50232,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
-        "euler tour tree",
+        "euler tour",
         "euler tour magic -> lca o(1)",
-        "euler tour"
+        "euler tour tree"
       ],
       "problems": [],
       "total_problems": 0,
@@ -50328,9 +50328,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
+        "quy hoạch động trên cây",
         "dp on tree",
-        "dp tree",
-        "quy hoạch động trên cây"
+        "dp tree"
       ],
       "problems": [
         {
@@ -50473,9 +50473,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
+        "quy hoạch động trên cây",
         "dp on tree",
-        "dp tree",
-        "quy hoạch động trên cây"
+        "dp tree"
       ],
       "problems": [],
       "total_problems": 0,
@@ -50501,9 +50501,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
-        "dp rerooting",
         "rerooting",
         "đổi gốc",
+        "dp rerooting",
         "reroot"
       ],
       "problems": [],
@@ -50517,8 +50517,8 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Tree",
       "keywords": [
-        "sack (dsu on tree)",
         "small to large on tree",
+        "sack (dsu on tree)",
         "dsu on tree",
         "sack"
       ],
@@ -50624,11 +50624,11 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Math",
       "keywords": [
-        "bao hàm",
-        "inclusion & exclusion",
         "inclusion",
         "bao hàm loại trừ",
-        "exclusion"
+        "exclusion",
+        "bao hàm",
+        "inclusion & exclusion"
       ],
       "problems": [
         {
@@ -50718,9 +50718,9 @@
       "category": "Intermediate DP",
       "keywords": [
         "dp digit / lexicographical order",
-        "dp chữ số",
         "digit dp",
-        "lexicographical"
+        "lexicographical",
+        "dp chữ số"
       ],
       "problems": [],
       "total_problems": 0,
@@ -50789,9 +50789,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate DP",
       "keywords": [
-        "sos dp",
+        "dp sos",
         "sum over subsets",
-        "dp sos"
+        "sos dp"
       ],
       "problems": [
         {
@@ -50932,9 +50932,9 @@
       "tier": "INTERMEDIATE",
       "category": "Intermediate Geometry",
       "keywords": [
+        "sweepline",
         "sweep line",
-        "quét",
-        "sweepline"
+        "quét"
       ],
       "problems": [
         {
@@ -51798,10 +51798,10 @@
       "tier": "HARD",
       "category": "Hard Data Structure",
       "keywords": [
-        "chia căn",
         "mo",
-        "mo on tree",
-        "mo algorithm"
+        "chia căn",
+        "mo algorithm",
+        "mo on tree"
       ],
       "problems": [
         {
@@ -51983,11 +51983,11 @@
       "tier": "HARD",
       "category": "Hard Data Structure",
       "keywords": [
-        "mo on tree",
-        "online update mo algorithm",
-        "chia căn",
+        "mo",
         "mo algorithm",
-        "mo"
+        "chia căn",
+        "online update mo algorithm",
+        "mo on tree"
       ],
       "problems": [],
       "total_problems": 0,
@@ -52026,10 +52026,10 @@
       "tier": "HARD",
       "category": "Hard Tree",
       "keywords": [
-        "heavy light",
-        "heavy-light decomposition",
         "heavy - light decomposition",
-        "hld"
+        "heavy-light decomposition",
+        "hld",
+        "heavy light"
       ],
       "problems": [
         {
@@ -52734,14 +52734,14 @@
       "category": "Hard Math",
       "keywords": [
         "sàng",
+        "advanced number theory",
+        "lcm",
+        "arithmetic",
+        "gcd",
         "number theory",
         "số học",
-        "advanced number theory",
-        "sieve",
         "prime",
-        "gcd",
-        "lcm",
-        "arithmetic"
+        "sieve"
       ],
       "problems": [],
       "total_problems": 0,
@@ -52754,10 +52754,10 @@
       "tier": "HARD",
       "category": "Hard Math",
       "keywords": [
-        "matrix exponentiation",
-        "nhân ma trận",
+        "matrix",
         "matrix multiplication",
-        "matrix"
+        "matrix exponentiation",
+        "nhân ma trận"
       ],
       "problems": [
         {
@@ -53041,11 +53041,11 @@
       "category": "Hard Graph",
       "keywords": [
         "cặp ghép",
-        "hopcroft",
         "hungarian",
-        "matching",
+        "bipartite matching",
         "maximum matching",
-        "bipartite matching"
+        "hopcroft",
+        "matching"
       ],
       "problems": [
         {
@@ -53127,11 +53127,11 @@
       "category": "Hard Graph",
       "keywords": [
         "cặp ghép",
-        "hopcroft",
         "hungarian",
-        "matching",
         "bipartite matching",
-        "maximum matching - min cost"
+        "maximum matching - min cost",
+        "hopcroft",
+        "matching"
       ],
       "problems": [],
       "total_problems": 0,
@@ -53157,11 +53157,11 @@
       "tier": "HARD",
       "category": "Hard Graph",
       "keywords": [
-        "boruvka mst",
         "prim",
-        "cây khung",
+        "mst",
         "kruskal",
-        "mst"
+        "boruvka mst",
+        "cây khung"
       ],
       "problems": [
         {
@@ -53220,8 +53220,8 @@
       "tier": "HARD",
       "category": "Hard Geometry",
       "keywords": [
-        "convex hull",
-        "bao lồi"
+        "bao lồi",
+        "convex hull"
       ],
       "problems": [
         {
@@ -53269,11 +53269,11 @@
       "tier": "HARD",
       "category": "Other Hard",
       "keywords": [
-        "game",
-        "nim",
-        "trò chơi",
         "game theory",
-        "grundy"
+        "nim",
+        "grundy",
+        "game",
+        "trò chơi"
       ],
       "problems": [
         {
@@ -54859,11 +54859,11 @@
       "tier": "HARD",
       "category": "Other Hard",
       "keywords": [
-        "bs",
-        "parallel binary search",
-        "tìm kiếm nhị phân",
         "binary search",
-        "chặt nhị phân"
+        "tìm kiếm nhị phân",
+        "chặt nhị phân",
+        "bs",
+        "parallel binary search"
       ],
       "problems": [],
       "total_problems": 0,
@@ -54891,8 +54891,8 @@
       "keywords": [
         "convex hull trick",
         "cht",
-        "dp cht",
-        "bao lồi dp"
+        "bao lồi dp",
+        "dp cht"
       ],
       "problems": [
         {
@@ -54939,9 +54939,9 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "dp alien trick",
+        "wqs binary search",
         "alien trick",
-        "wqs binary search"
+        "dp alien trick"
       ],
       "problems": [],
       "total_problems": 0,
@@ -54954,8 +54954,8 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "2-sat",
-        "2sat"
+        "2sat",
+        "2-sat"
       ],
       "problems": [],
       "total_problems": 0,
@@ -54968,11 +54968,11 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "edmonds karp",
         "min cut",
         "max flow",
-        "flow",
         "luồng",
+        "flow",
+        "edmonds karp",
         "dinic"
       ],
       "problems": [
@@ -55034,12 +55034,12 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "maximum flow",
-        "edmonds karp",
         "min cut",
-        "max flow",
-        "flow",
+        "edmonds karp",
         "luồng",
+        "flow",
+        "maximum flow",
+        "max flow",
         "dinic"
       ],
       "problems": [],
@@ -55053,13 +55053,13 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "edmonds karp",
-        "mincost maxflow",
         "min cut",
-        "max flow",
-        "flow",
+        "edmonds karp",
         "luồng",
-        "dinic"
+        "flow",
+        "max flow",
+        "dinic",
+        "mincost maxflow"
       ],
       "problems": [],
       "total_problems": 0,
@@ -55072,12 +55072,12 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
+        "min cut",
         "flow with demand",
         "edmonds karp",
-        "min cut",
-        "max flow",
-        "flow",
         "luồng",
+        "flow",
+        "max flow",
         "dinic"
       ],
       "problems": [],
@@ -55169,10 +55169,10 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "segment tree",
+        "cây phân đoạn",
         "segtree",
-        "it",
-        "cây phân đoạn"
+        "segment tree",
+        "it"
       ],
       "problems": [],
       "total_problems": 0,
@@ -55224,14 +55224,14 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "persistent",
-        "persistent segment tree",
         "segtree",
-        "persistent tree",
-        "it",
-        "cây phân đoạn",
         "segment tree",
-        "persistent segtree"
+        "persistent segtree",
+        "it",
+        "persistent tree",
+        "cây phân đoạn",
+        "persistent segment tree",
+        "persistent"
       ],
       "problems": [
         {
@@ -55292,11 +55292,11 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "lichao segment tree",
         "segtree",
+        "segment tree",
         "it",
-        "cây phân đoạn",
-        "segment tree"
+        "lichao segment tree",
+        "cây phân đoạn"
       ],
       "problems": [],
       "total_problems": 0,
@@ -55374,8 +55374,8 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "cartesian tree",
-        "treap"
+        "treap",
+        "cartesian tree"
       ],
       "problems": [],
       "total_problems": 0,
@@ -55440,8 +55440,8 @@
       "tier": "INSANE",
       "category": "Advanced Insane Topics",
       "keywords": [
-        "interactive",
-        "tương tác"
+        "tương tác",
+        "interactive"
       ],
       "problems": [],
       "total_problems": 0,
