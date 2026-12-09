@@ -56,12 +56,15 @@
       </div>
 
       <!-- Sync Status & Links -->
-      <div class="flex items-center space-x-3">
+      <div class="flex items-center space-x-2 sm:space-x-3">
         <div id="sync-badge" class="hidden sm:inline-flex items-center px-3 py-1 rounded-full text-xs font-mono border bg-slate-900 border-slate-800">
           <span class="w-2 h-2 mr-2 rounded-full bg-slate-400"></span> Initializing...
         </div>
+        <button onclick="openProfileModal()" class="game-btn inline-flex items-center px-3 py-1.5 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 text-white border border-indigo-400/50 shadow-lg shadow-indigo-500/25 gap-1.5 cursor-pointer" title="Cập nhật thông tin cá nhân & đồng bộ Codeforces">
+          <span>⚙️</span> <span>Cập Nhật Thông Tin</span>
+        </button>
         <button onclick="resetCache()" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 hover:border-slate-700 transition-colors gap-1.5 cursor-pointer" title="Xóa cache và tải lại dữ liệu mới nhất từ hệ thống">
-          <span>🔄</span> <span>Reset Cache</span>
+          <span>🔄</span> <span class="hidden md:inline">Reset Cache</span>
         </button>
         <a id="excel-download-btn" href="./ICPC_OLP_Training_Deruck.xlsx" download class="hidden sm:inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 border border-emerald-700/60 transition-colors gap-1.5" title="Tải xuống Master Excel Workbook">
           <span>📊</span> <span>Excel Sheet</span>
@@ -152,8 +155,11 @@
     <!-- NAVIGATION TABS                            -->
     <!-- ========================================== -->
     <div class="flex items-center space-x-2 border-b border-slate-800 mb-6 overflow-x-auto pb-2 scrollbar-none">
-      <button class="tab-btn active px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap" data-tab="schedule">
-        📅 Lịch Huấn Luyện & Đấu Tập (8 Tuần - OLP & ICPC 2026)
+      <button class="tab-btn active px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap" data-tab="daily">
+        🎮 Daily Contest & Leo Rank (Elo)
+      </button>
+      <button class="tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-400 hover:text-white whitespace-nowrap" data-tab="schedule">
+        📅 Lịch Huấn Luyện (8 Tuần)
       </button>
       <button class="tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-400 hover:text-white whitespace-nowrap" data-tab="ladder16">
         🧗 Ladder 16 Tracker (1700 - 1799)
@@ -168,7 +174,7 @@
         🗺️ Curriculum Roadmap (VOI/ICPC)
       </button>
       <button class="tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-400 hover:text-white whitespace-nowrap" data-tab="exercises">
-        🎯 Tất Cả Bài Tập (700+)
+        🎯 Tất Cả Bài Tập (Khó → Dễ)
       </button>
       <button class="tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-400 hover:text-white whitespace-nowrap" data-tab="stats">
         📊 Thống Kê & Analytics
@@ -179,8 +185,15 @@
     <!-- TAB PANES                                  -->
     <!-- ========================================== -->
 
+    <!-- Pane 0: Daily Contest & Leo Rank (Elo) -->
+    <section id="tab-pane-daily">
+      <div id="daily-container">
+        <!-- Rendered via app.js -->
+      </div>
+    </section>
+
     <!-- Pane 1: Lịch Huấn Luyện (Schedule) -->
-    <section id="tab-pane-schedule">
+    <section id="tab-pane-schedule" style="display: none;">
       <div id="schedule-container">
         <!-- Rendered via app.js -->
       </div>
@@ -273,8 +286,69 @@
     </div>
   </footer>
 
+  <!-- ========================================== -->
+  <!-- PROFILE & SYNC MODAL                       -->
+  <!-- ========================================== -->
+  <div id="profile-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="glass-card rounded-2xl border border-indigo-500/40 max-w-lg w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+        <h3 class="text-lg font-extrabold text-white flex items-center gap-2">
+          <span>⚙️</span> Cập Nhật Thông Tin & Đồng Bộ
+        </h3>
+        <button onclick="closeProfileModal()" class="text-slate-400 hover:text-white text-lg font-bold cursor-pointer">✕</button>
+      </div>
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block text-slate-400 font-mono mb-1">Tên hiển thị</label>
+          <input id="cfg-display-name" type="text" placeholder="Deruck Phung" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono focus:outline-none focus:border-indigo-500">
+        </div>
+        <div>
+          <label class="block text-slate-400 font-mono mb-1">Codeforces Handle</label>
+          <div class="flex gap-2">
+            <input id="cfg-cf-handle" type="text" placeholder="DeruckLoveNewTechnology" class="flex-1 px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono focus:outline-none focus:border-indigo-500">
+            <button id="btn-sync-cf" onclick="syncCodeforcesLive()" class="game-btn px-3 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 font-bold cursor-pointer whitespace-nowrap">
+              ⚡ Sync CF Live
+            </button>
+          </div>
+          <p id="cf-sync-result" class="text-[11px] text-slate-400 mt-1 font-mono"></p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-slate-400 font-mono mb-1">Mục tiêu Rank</label>
+            <select id="cfg-target-rank" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono">
+              <option value="1200">Pupil (1200+)</option>
+              <option value="1400">Specialist (1400+)</option>
+              <option value="1600">Expert (1600+)</option>
+              <option value="1900">Candidate Master (1900+)</option>
+              <option value="2100">Master (2100+)</option>
+              <option value="2400">Grandmaster (2400+)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-slate-400 font-mono mb-1">Elo Game hiện tại</label>
+            <input id="cfg-elo-input" type="number" min="400" max="4000" step="10" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono focus:outline-none focus:border-indigo-500">
+          </div>
+        </div>
+        <div class="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex gap-2">
+            <button onclick="exportEloProfile()" class="game-btn px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-300 font-semibold cursor-pointer">💾 Xuất JSON</button>
+            <label class="game-btn px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-300 font-semibold cursor-pointer">
+              📥 Nhập JSON
+              <input type="file" accept=".json" onchange="importEloProfile(event)" class="hidden">
+            </label>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="closeProfileModal()" class="px-3 py-2 rounded-xl bg-slate-800 text-slate-300 font-semibold cursor-pointer">Hủy</button>
+            <button onclick="saveProfileModal()" class="game-btn px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold cursor-pointer">✅ Lưu Cập Nhật</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Scripts -->
   <script src="firebase-config.js"></script>
+  <script src="data/data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

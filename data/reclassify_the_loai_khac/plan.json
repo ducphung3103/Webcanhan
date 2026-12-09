@@ -1,0 +1,6267 @@
+{
+  "spreadsheet_id": "1YFx9kPEHf_OJk3snWNTh-OHWhbZpWEXorI7rlCzEm_o",
+  "prepared": "2026-10-26T02:40:46.227225+00:00",
+  "source_category": "Thể loại khác",
+  "source_sheet_id": 1883396470,
+  "drop_rows": [
+    103,
+    102,
+    101,
+    100,
+    99,
+    98,
+    97,
+    96,
+    95,
+    94,
+    93,
+    92,
+    91,
+    90,
+    89,
+    88,
+    87,
+    86,
+    85,
+    84,
+    83,
+    82,
+    81,
+    80,
+    79,
+    78,
+    77,
+    76,
+    75,
+    74,
+    73,
+    72,
+    71,
+    70,
+    69,
+    68,
+    67,
+    66,
+    65,
+    64,
+    63,
+    62,
+    61,
+    60,
+    59,
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    5
+  ],
+  "appends": {
+    "Brute Force": {
+      "sheet_id": 1883396462,
+      "current_used_rows": 13,
+      "grid_row_count": 100,
+      "new_rows_count": 4,
+      "rows": [
+        {
+          "name": "D&C",
+          "url": "",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Kiến thức"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "D&C"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "D&C"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Topic Chưa kĩ"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNote!B6"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "a922eefed7ed022c"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Next Round",
+          "url": "https://codeforces.com/problemset/problem/158/A",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Next Round"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/problemset/problem/158/A"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/problemset/problem/158/A"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/problemset/problem/158/A"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "C++ & STL: C++ & STL"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Phần 2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "numberValue": 800
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.\nMetadata đối chiếu: 2026-10-19"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "master_curated_problems.csv:88\nmaster_curated_problems.xlsx/Practice_Log:88"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Adhoc - Mathematic"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "f53acdde6e3e5f4e"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Biến đổi",
+          "url": "https://codeforces.com/group/nmC9tLKKuf/contest/565524/problem/C",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Biến đổi"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/group/nmC9tLKKuf/contest/565524/problem/C"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/group/nmC9tLKKuf/contest/565524/problem/C"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/group/nmC9tLKKuf/contest/565524/problem/C"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " Chia để trị"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!D127: Chia để trị"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B127"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "DP - Greedy"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "8785639cd962a926"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/backtrack_g",
+          "url": "https://oj.vnoi.info/problem/backtrack_g",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/backtrack_g"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/backtrack_g"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/backtrack_g"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/backtrack_g"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/backtrack_g"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!B2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "7cede05f8ab3bce1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "DP - Greedy": {
+      "sheet_id": 1883396463,
+      "current_used_rows": 139,
+      "grid_row_count": 149,
+      "new_rows_count": 21,
+      "rows": [
+        {
+          "name": "ChanLon",
+          "url": "https://oj.vnoi.info/problem/vopig",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "ChanLon"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vopig"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vopig"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/vopig"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B191"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Adhoc - Mathematic"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "de3d84074f54568e"
+              }
+            }
+          ]
+        },
+        {
+          "name": "ChonSo",
+          "url": "https://marisaoj.com/problem/591",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "ChonSo"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://marisaoj.com/problem/591"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://marisaoj.com/problem/591"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://marisaoj.com/problem/591"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Easy "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Easy"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E114: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!C114: Easy"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B114"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "5c0fc9942ac4ba4f"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dzumbus",
+          "url": "https://oj.vnoi.info/problem/coci1920_r1_dzumbus",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Dzumbus"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/coci1920_r1_dzumbus"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/coci1920_r1_dzumbus"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/coci1920_r1_dzumbus"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " Combine Subtree"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!D140: Combine Subtree"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!D140: Combine Subtree\nhttps://github.com/ducphung3103/COCI1920_Dzumbus/blob/main/Code"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 30,
+                  "format": {
+                    "link": {
+                      "uri": "https://github.com/ducphung3103/COCI1920_Dzumbus/blob/main/Code"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B140"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Graph - Tree"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "e19e4609f6a93a19"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B",
+          "url": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E25"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "c6aa94abebadb4b8"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://lqdoj.edu.vn/problem/23pttabgame",
+          "url": "https://lqdoj.edu.vn/problem/23pttabgame",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/23pttabgame"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/23pttabgame"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/23pttabgame"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/23pttabgame"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://lqdoj.edu.vn/problem/23pttabgame"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E108: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B108"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Adhoc - Mathematic"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "9caedd0efd77f959"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://lqdoj.edu.vn/problem/boat",
+          "url": "https://lqdoj.edu.vn/problem/boat",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/boat"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/boat"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/boat"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/boat"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://lqdoj.edu.vn/problem/boat"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E97: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B97"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Adhoc - Mathematic"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "6720842a290c7295"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://lqdoj.edu.vn/problem/olp4ck1c2b",
+          "url": "https://lqdoj.edu.vn/problem/olp4ck1c2b",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/olp4ck1c2b"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/olp4ck1c2b"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/olp4ck1c2b"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/olp4ck1c2b"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://lqdoj.edu.vn/problem/olp4ck1c2b"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "2025-04-30 00:00:00"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Làm đề!B15: 45777"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nLàm đề!A15"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Data Structure"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "a39fb3bc2acdbc4a"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://lqdoj.edu.vn/problem/olp4ck1d2c",
+          "url": "https://lqdoj.edu.vn/problem/olp4ck1d2c",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/olp4ck1d2c"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/olp4ck1d2c"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/olp4ck1d2c"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/olp4ck1d2c"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://lqdoj.edu.vn/problem/olp4ck1d2c"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "VOI"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Làm đề!B13: VOI"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nLàm đề!A13"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Adhoc - Mathematic"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "1fb00892588c89d6"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://marisaoj.com/problem/118",
+          "url": "https://marisaoj.com/problem/118",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://marisaoj.com/problem/118"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://marisaoj.com/problem/118"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://marisaoj.com/problem/118"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://marisaoj.com/problem/118"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://marisaoj.com/problem/118"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B176"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "271eb80aa28e22fa"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/cutseg",
+          "url": "https://oj.vnoi.info/problem/cutseg",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/cutseg"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/cutseg"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/cutseg"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/cutseg"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/cutseg"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B147"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "0c10d610ed92a385"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/fc085_growing",
+          "url": "https://oj.vnoi.info/problem/fc085_growing",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/fc085_growing"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/fc085_growing"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/fc085_growing"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/fc085_growing"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/fc085_growing"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E98: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B98"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Data Structure"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "4ffa3d99c128f30a"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/mtele",
+          "url": "https://oj.vnoi.info/problem/mtele",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/mtele"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/mtele"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/mtele"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/mtele"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/mtele"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B146"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Graph - Tree"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "bc2cf5e9de230f68"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/pvh5_e",
+          "url": "https://oj.vnoi.info/problem/pvh5_e",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/pvh5_e"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/pvh5_e"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/pvh5_e"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/pvh5_e"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/pvh5_e"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E28"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Data Structure"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "8f9d434b2470f2d9"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/vodoncay",
+          "url": "https://oj.vnoi.info/problem/vodoncay",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vodoncay"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vodoncay"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vodoncay"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vodoncay"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/vodoncay"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E102: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B102"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Data Structure"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "1387c60c3728b2b4"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/voi21_bonus",
+          "url": "https://oj.vnoi.info/problem/voi21_bonus",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/voi21_bonus"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/voi21_bonus"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/voi21_bonus"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/voi21_bonus"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/voi21_bonus"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "VOI"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Làm đề!B14: VOI"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nLàm đề!A14"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "4444b580e3d2a905"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/zabava",
+          "url": "https://oj.vnoi.info/problem/zabava",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/zabava"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/zabava"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/zabava"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/zabava"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/zabava"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B148"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "d49dadc8fd1552a1"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://sqrtoj.edu.vn/problem/006a",
+          "url": "https://sqrtoj.edu.vn/problem/006a",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://sqrtoj.edu.vn/problem/006a"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://sqrtoj.edu.vn/problem/006a"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://sqrtoj.edu.vn/problem/006a"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://sqrtoj.edu.vn/problem/006a"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://sqrtoj.edu.vn/problem/006a"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "2025-04-30 00:00:00"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Làm đề!B16: 45777"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nLàm đề!A16"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "b7a393f57c614b79"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://usaco.org/index.php?page=viewproblem2&cpid=972",
+          "url": "https://usaco.org/index.php?cpid=972&page=viewproblem2",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://usaco.org/index.php?page=viewproblem2&cpid=972"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://usaco.org/index.php?page=viewproblem2&cpid=972"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://usaco.org/index.php?cpid=972&page=viewproblem2"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://usaco.org/index.php?cpid=972&page=viewproblem2"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://usaco.org/index.php?cpid=972&page=viewproblem2"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E107: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B107"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Graph - Tree"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "0131ebed30304f02"
+              }
+            }
+          ]
+        },
+        {
+          "name": "LeoNUi",
+          "url": "https://marisaoj.com/problem/603",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "LeoNUi"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://marisaoj.com/problem/603"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://marisaoj.com/problem/603"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://marisaoj.com/problem/603"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E109: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B109"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "8480655600185dec"
+              }
+            }
+          ]
+        },
+        {
+          "name": "PVHOI4II",
+          "url": "https://lqdoj.edu.vn/problem/pvhoi4ii",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "PVHOI4II"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/pvhoi4ii"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/pvhoi4ii"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://lqdoj.edu.vn/problem/pvhoi4ii"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Thứ tự từ điển "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E17: true"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!C17: Thứ tự từ điển"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Tên khác ghi ở nguồn: PVHOI4II"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B17\nNo Type!B144"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "String"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "f1d63db19216f655"
+              }
+            }
+          ]
+        },
+        {
+          "name": "PVHOI5_Prob3",
+          "url": "https://oj.vnoi.info/problem/pvh5_c",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "PVHOI5_Prob3"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/pvh5_c"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/pvh5_c"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/pvh5_c"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B188"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "2d62e1fb64345392"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "Data Structure": {
+      "sheet_id": 1883396464,
+      "current_used_rows": 200,
+      "grid_row_count": 210,
+      "new_rows_count": 9,
+      "rows": [
+        {
+          "name": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C",
+          "url": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E105: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B105"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "5498e00c57049717"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://codeforces.com/gym/487590/problem/I",
+          "url": "https://codeforces.com/gym/487590/problem/I",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/gym/487590/problem/I"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/gym/487590/problem/I"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/gym/487590/problem/I"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/gym/487590/problem/I"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/gym/487590/problem/I"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E5: Heap"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B5"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "fd3eab69ce1714fe"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.chuyentin.pro/problem/q_pertree",
+          "url": "https://oj.chuyentin.pro/problem/q_pertree",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.chuyentin.pro/problem/q_pertree"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.chuyentin.pro/problem/q_pertree"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.chuyentin.pro/problem/q_pertree"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.chuyentin.pro/problem/q_pertree"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.chuyentin.pro/problem/q_pertree"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E22"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Graph - Tree"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "86a7f4190c0e6e8d"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/coci2021_r6_index",
+          "url": "https://oj.vnoi.info/problem/coci2021_r6_index",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/coci2021_r6_index"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/coci2021_r6_index"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/coci2021_r6_index"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/coci2021_r6_index"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/coci2021_r6_index"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E92: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B92"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "27d482211c16bf04"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/jupi",
+          "url": "https://oj.vnoi.info/problem/jupi",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/jupi"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/jupi"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/jupi"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/jupi"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/jupi"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E29"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "String"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "311571e89357cb3a"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/segtree_itds2",
+          "url": "https://oj.vnoi.info/problem/segtree_itds2",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/segtree_itds2"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/segtree_itds2"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/segtree_itds2"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/segtree_itds2"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/segtree_itds2"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!B4\nTODOLIST!B9"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "13bc4b85e64e06a9"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/sqrt_b",
+          "url": "https://oj.vnoi.info/problem/sqrt_b",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/sqrt_b"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/sqrt_b"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/sqrt_b"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/sqrt_b"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/sqrt_b"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E100: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B100"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "e80f399781711ed0"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/sqrt_e",
+          "url": "https://oj.vnoi.info/problem/sqrt_e",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/sqrt_e"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/sqrt_e"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/sqrt_e"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/sqrt_e"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/sqrt_e"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E21"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "dfadeb13019c04ca"
+              }
+            }
+          ]
+        },
+        {
+          "name": "MO2",
+          "url": "https://codeforces.com/group/qBfLcCMfjQ/contest/539345/problem/E",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "MO2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/group/qBfLcCMfjQ/contest/539345/problem/E"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/group/qBfLcCMfjQ/contest/539345/problem/E"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/group/qBfLcCMfjQ/contest/539345/problem/E"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Medium "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Medium"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!C161: Medium"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B161"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "6db06063e08531e6"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "Graph - Tree": {
+      "sheet_id": 1883396465,
+      "current_used_rows": 188,
+      "grid_row_count": 198,
+      "new_rows_count": 11,
+      "rows": [
+        {
+          "name": "https://marisaoj.com/problem/177",
+          "url": "https://marisaoj.com/problem/177",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://marisaoj.com/problem/177"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://marisaoj.com/problem/177"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://marisaoj.com/problem/177"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://marisaoj.com/problem/177"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://marisaoj.com/problem/177"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "2025-04-30 00:00:00"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Làm đề!B17: 45777"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nLàm đề!A17"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "88b97429e88f548f"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/lehoi",
+          "url": "https://oj.vnoi.info/problem/lehoi",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/lehoi"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/lehoi"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/lehoi"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/lehoi"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/lehoi"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E101: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B101"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "94e7c800007e7e57"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/nktrio",
+          "url": "https://oj.vnoi.info/problem/nktrio",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/nktrio"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/nktrio"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/nktrio"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/nktrio"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/nktrio"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B178"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "064aff8fb1e0cbfc"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/olp_ct21_detectf12",
+          "url": "https://oj.vnoi.info/problem/olp_ct21_detectf12",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/olp_ct21_detectf12"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/olp_ct21_detectf12"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/olp_ct21_detectf12"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/olp_ct21_detectf12"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/olp_ct21_detectf12"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B173"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "7ccabe96f4ce30b4"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/safenet2",
+          "url": "https://oj.vnoi.info/problem/safenet2",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/safenet2"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/safenet2"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/safenet2"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/safenet2"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/safenet2"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B180"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "7c60ea6838877dd3"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/vmtree",
+          "url": "https://oj.vnoi.info/problem/vmtree",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vmtree"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vmtree"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vmtree"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vmtree"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/vmtree"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E106: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B106"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "fba508055fe186a9"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/vmunch",
+          "url": "https://oj.vnoi.info/problem/vmunch",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vmunch"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vmunch"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vmunch"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vmunch"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/vmunch"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B171"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Brute Force"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "d46e4171358b5ccf"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/voi21_teamup",
+          "url": "https://oj.vnoi.info/problem/voi21_teamup",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/voi21_teamup"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/voi21_teamup"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/voi21_teamup"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/voi21_teamup"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/voi21_teamup"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E16"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "f9d661bd53094110"
+              }
+            }
+          ]
+        },
+        {
+          "name": "MATCH2",
+          "url": "https://oj.vnoi.info/problem/match2",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "MATCH2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/match2"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/match2"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/match2"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B185"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "6d327156e9ed545b"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Round Trip",
+          "url": "https://cses.fi/problemset/task/1669",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Round Trip"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://cses.fi/problemset/task/1669"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://cses.fi/problemset/task/1669"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://cses.fi/problemset/task/1669"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Metadata đối chiếu: 2026-10-19"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B184"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "76e3c75440cfecb2"
+              }
+            }
+          ]
+        },
+        {
+          "name": "VMWTREE",
+          "url": "https://oj.vnoi.info/problem/vmwtree",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "VMWTREE"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/vmwtree"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/vmwtree"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/vmwtree"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": " "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Tên khác ghi ở nguồn: VMWTREE"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E11\nNo Type!B167"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "63e4b9eafb3a5aec"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "Adhoc - Mathematic": {
+      "sheet_id": 1883396466,
+      "current_used_rows": 158,
+      "grid_row_count": 168,
+      "new_rows_count": 7,
+      "rows": [
+        {
+          "name": "Missing Number",
+          "url": "https://cses.fi/problemset/task/1083",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Missing Number"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://cses.fi/problemset/task/1083"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://cses.fi/problemset/task/1083"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://cses.fi/problemset/task/1083"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "C++ & STL: C++ & STL"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Phần 2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.\nMetadata đối chiếu: 2026-10-19"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "master_curated_problems.csv:90\nmaster_curated_problems.xlsx/Practice_Log:90"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Brute Force"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "a1ab5b29c59408ec"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Weird Algorithm",
+          "url": "https://cses.fi/problemset/task/1068",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Weird Algorithm"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://cses.fi/problemset/task/1068"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://cses.fi/problemset/task/1068"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://cses.fi/problemset/task/1068"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "C++ & STL: C++ & STL"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Phần 2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.\nMetadata đối chiếu: 2026-10-19"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "master_curated_problems.csv:89\nmaster_curated_problems.xlsx/Practice_Log:89"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Brute Force"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "4b352e7bf74758e5"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://atcoder.jp/contests/abc172/tasks/abc172_e",
+          "url": "https://atcoder.jp/contests/abc172/tasks/abc172_e",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://atcoder.jp/contests/abc172/tasks/abc172_e"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://atcoder.jp/contests/abc172/tasks/abc172_e"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://atcoder.jp/contests/abc172/tasks/abc172_e"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://atcoder.jp/contests/abc172/tasks/abc172_e"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://atcoder.jp/contests/abc172/tasks/abc172_e"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!B7"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "e3a78001200e4369"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.chuyentin.pro/problem/q_chand",
+          "url": "https://oj.chuyentin.pro/problem/q_chand",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.chuyentin.pro/problem/q_chand"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.chuyentin.pro/problem/q_chand"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.chuyentin.pro/problem/q_chand"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.chuyentin.pro/problem/q_chand"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.chuyentin.pro/problem/q_chand"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E23"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "d993ff9930a7c641"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.chuyentin.pro/problem/q_smgame",
+          "url": "https://oj.chuyentin.pro/problem/q_smgame",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.chuyentin.pro/problem/q_smgame"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.chuyentin.pro/problem/q_smgame"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.chuyentin.pro/problem/q_smgame"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.chuyentin.pro/problem/q_smgame"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.chuyentin.pro/problem/q_smgame"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E24"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "5fc934633a2c73d0"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/bedao_oi6_b",
+          "url": "https://oj.vnoi.info/problem/bedao_oi6_b",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/bedao_oi6_b"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/bedao_oi6_b"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/bedao_oi6_b"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/bedao_oi6_b"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/bedao_oi6_b"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E17"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Data Structure"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "537f9abbd39519be"
+              }
+            }
+          ]
+        },
+        {
+          "name": "PVHOI4_Prob1",
+          "url": "https://lqdoj.edu.vn/problem/pvhoi4i",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "PVHOI4_Prob1"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://lqdoj.edu.vn/problem/pvhoi4i"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://lqdoj.edu.vn/problem/pvhoi4i"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://lqdoj.edu.vn/problem/pvhoi4i"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "  | dellhiukiugi? "
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!E115: false"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "No Type!C157: dellhiukiugi?"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Tên khác ghi ở nguồn: PVHOI4i"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nNo Type!B115\nNo Type!B157"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "ebecbb6ed9081c62"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "String": {
+      "sheet_id": 1883396467,
+      "current_used_rows": 48,
+      "grid_row_count": 97,
+      "new_rows_count": 3,
+      "rows": [
+        {
+          "name": "Repetitions",
+          "url": "https://cses.fi/problemset/task/1069",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Repetitions"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://cses.fi/problemset/task/1069"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://cses.fi/problemset/task/1069"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://cses.fi/problemset/task/1069"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "C++ & STL: C++ & STL"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Phần 2"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.\nMetadata đối chiếu: 2026-10-19"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "master_curated_problems.csv:91\nmaster_curated_problems.xlsx/Practice_Log:91"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Brute Force"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "1ce661be060e626c"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://codeforces.com/gym/105262/problem/G",
+          "url": "https://codeforces.com/gym/105262/problem/G",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/gym/105262/problem/G"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/gym/105262/problem/G"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://codeforces.com/gym/105262/problem/G"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://codeforces.com/gym/105262/problem/G"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://codeforces.com/gym/105262/problem/G"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!E9"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "7487ba71eb9cf90a"
+              }
+            }
+          ]
+        },
+        {
+          "name": "https://oj.vnoi.info/problem/cf_edu1f",
+          "url": "https://oj.vnoi.info/problem/cf_edu1f",
+          "values": [
+            {
+              "userEnteredValue": {
+                "stringValue": "Bài tập"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/cf_edu1f"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/cf_edu1f"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "https://oj.vnoi.info/problem/cf_edu1f"
+              },
+              "textFormatRuns": [
+                {
+                  "startIndex": 0,
+                  "format": {
+                    "link": {
+                      "uri": "https://oj.vnoi.info/problem/cf_edu1f"
+                    }
+                  }
+                }
+              ],
+              "userEnteredFormat": {
+                "textFormat": {
+                  "link": {
+                    "uri": "https://oj.vnoi.info/problem/cf_edu1f"
+                  }
+                }
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "Google Sheet hiện có\nTODOLIST!B3\nTODOLIST!B8"
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": ""
+              }
+            },
+            {
+              "userEnteredValue": {
+                "stringValue": "47cbfc6ea84eb5df"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "index_sheet_id": 1883396461,
+  "index_updates": [
+    {
+      "row": 2,
+      "values": [
+        "Brute Force",
+        5,
+        11,
+        6,
+        5,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 3,
+      "values": [
+        "DP - Greedy",
+        41,
+        124,
+        78,
+        46,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 4,
+      "values": [
+        "Data Structure",
+        58,
+        147,
+        55,
+        92,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 5,
+      "values": [
+        "Graph - Tree",
+        57,
+        143,
+        66,
+        77,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 6,
+      "values": [
+        "Adhoc - Mathematic",
+        65,
+        100,
+        38,
+        62,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 7,
+      "values": [
+        "String",
+        14,
+        36,
+        16,
+        20,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 8,
+      "values": [
+        "Geometry",
+        15,
+        33,
+        12,
+        21,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 9,
+      "values": [
+        "Interactive - Output-only - Communicative",
+        3,
+        5,
+        0,
+        5,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    },
+    {
+      "row": 10,
+      "values": [
+        "Thể loại khác",
+        4,
+        0,
+        0,
+        0,
+        "Kiến thức trước, bài tập sau; lọc cột Loại. Bài chưa rõ độ khó nằm cuối nhóm."
+      ]
+    }
+  ],
+  "items_summary": {
+    "Brute Force": [
+      {
+        "name": "D&C",
+        "url": "",
+        "kind": "Kiến thức"
+      },
+      {
+        "name": "Next Round",
+        "url": "https://codeforces.com/problemset/problem/158/A",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "Biến đổi",
+        "url": "https://codeforces.com/group/nmC9tLKKuf/contest/565524/problem/C",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/backtrack_g",
+        "url": "https://oj.vnoi.info/problem/backtrack_g",
+        "kind": "Bài tập"
+      }
+    ],
+    "DP - Greedy": [
+      {
+        "name": "ChanLon",
+        "url": "https://oj.vnoi.info/problem/vopig",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "ChonSo",
+        "url": "https://marisaoj.com/problem/591",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "Dzumbus",
+        "url": "https://oj.vnoi.info/problem/coci1920_r1_dzumbus",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B",
+        "url": "https://codeforces.com/group/nmC9tLKKuf/contest/555960/problem/B",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://lqdoj.edu.vn/problem/23pttabgame",
+        "url": "https://lqdoj.edu.vn/problem/23pttabgame",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://lqdoj.edu.vn/problem/boat",
+        "url": "https://lqdoj.edu.vn/problem/boat",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://lqdoj.edu.vn/problem/olp4ck1c2b",
+        "url": "https://lqdoj.edu.vn/problem/olp4ck1c2b",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://lqdoj.edu.vn/problem/olp4ck1d2c",
+        "url": "https://lqdoj.edu.vn/problem/olp4ck1d2c",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://marisaoj.com/problem/118",
+        "url": "https://marisaoj.com/problem/118",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/cutseg",
+        "url": "https://oj.vnoi.info/problem/cutseg",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/fc085_growing",
+        "url": "https://oj.vnoi.info/problem/fc085_growing",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/mtele",
+        "url": "https://oj.vnoi.info/problem/mtele",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/pvh5_e",
+        "url": "https://oj.vnoi.info/problem/pvh5_e",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/vodoncay",
+        "url": "https://oj.vnoi.info/problem/vodoncay",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/voi21_bonus",
+        "url": "https://oj.vnoi.info/problem/voi21_bonus",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/zabava",
+        "url": "https://oj.vnoi.info/problem/zabava",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://sqrtoj.edu.vn/problem/006a",
+        "url": "https://sqrtoj.edu.vn/problem/006a",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://usaco.org/index.php?page=viewproblem2&cpid=972",
+        "url": "https://usaco.org/index.php?cpid=972&page=viewproblem2",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "LeoNUi",
+        "url": "https://marisaoj.com/problem/603",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "PVHOI4II",
+        "url": "https://lqdoj.edu.vn/problem/pvhoi4ii",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "PVHOI5_Prob3",
+        "url": "https://oj.vnoi.info/problem/pvh5_c",
+        "kind": "Bài tập"
+      }
+    ],
+    "Data Structure": [
+      {
+        "name": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C",
+        "url": "https://codeforces.com/group/qBfLcCMfjQ/contest/543794/problem/C",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://codeforces.com/gym/487590/problem/I",
+        "url": "https://codeforces.com/gym/487590/problem/I",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.chuyentin.pro/problem/q_pertree",
+        "url": "https://oj.chuyentin.pro/problem/q_pertree",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/coci2021_r6_index",
+        "url": "https://oj.vnoi.info/problem/coci2021_r6_index",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/jupi",
+        "url": "https://oj.vnoi.info/problem/jupi",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/segtree_itds2",
+        "url": "https://oj.vnoi.info/problem/segtree_itds2",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/sqrt_b",
+        "url": "https://oj.vnoi.info/problem/sqrt_b",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/sqrt_e",
+        "url": "https://oj.vnoi.info/problem/sqrt_e",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "MO2",
+        "url": "https://codeforces.com/group/qBfLcCMfjQ/contest/539345/problem/E",
+        "kind": "Bài tập"
+      }
+    ],
+    "Graph - Tree": [
+      {
+        "name": "https://marisaoj.com/problem/177",
+        "url": "https://marisaoj.com/problem/177",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/lehoi",
+        "url": "https://oj.vnoi.info/problem/lehoi",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/nktrio",
+        "url": "https://oj.vnoi.info/problem/nktrio",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/olp_ct21_detectf12",
+        "url": "https://oj.vnoi.info/problem/olp_ct21_detectf12",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/safenet2",
+        "url": "https://oj.vnoi.info/problem/safenet2",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/vmtree",
+        "url": "https://oj.vnoi.info/problem/vmtree",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/vmunch",
+        "url": "https://oj.vnoi.info/problem/vmunch",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/voi21_teamup",
+        "url": "https://oj.vnoi.info/problem/voi21_teamup",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "MATCH2",
+        "url": "https://oj.vnoi.info/problem/match2",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "Round Trip",
+        "url": "https://cses.fi/problemset/task/1669",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "VMWTREE",
+        "url": "https://oj.vnoi.info/problem/vmwtree",
+        "kind": "Bài tập"
+      }
+    ],
+    "Adhoc - Mathematic": [
+      {
+        "name": "Missing Number",
+        "url": "https://cses.fi/problemset/task/1083",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "Weird Algorithm",
+        "url": "https://cses.fi/problemset/task/1068",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://atcoder.jp/contests/abc172/tasks/abc172_e",
+        "url": "https://atcoder.jp/contests/abc172/tasks/abc172_e",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.chuyentin.pro/problem/q_chand",
+        "url": "https://oj.chuyentin.pro/problem/q_chand",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.chuyentin.pro/problem/q_smgame",
+        "url": "https://oj.chuyentin.pro/problem/q_smgame",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/bedao_oi6_b",
+        "url": "https://oj.vnoi.info/problem/bedao_oi6_b",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "PVHOI4_Prob1",
+        "url": "https://lqdoj.edu.vn/problem/pvhoi4i",
+        "kind": "Bài tập"
+      }
+    ],
+    "String": [
+      {
+        "name": "Repetitions",
+        "url": "https://cses.fi/problemset/task/1069",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://codeforces.com/gym/105262/problem/G",
+        "url": "https://codeforces.com/gym/105262/problem/G",
+        "kind": "Bài tập"
+      },
+      {
+        "name": "https://oj.vnoi.info/problem/cf_edu1f",
+        "url": "https://oj.vnoi.info/problem/cf_edu1f",
+        "kind": "Bài tập"
+      }
+    ]
+  }
+}

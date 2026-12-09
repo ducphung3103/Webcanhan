@@ -1,0 +1,815 @@
+{
+  "/gym/725886/problem/A": {
+    "title": "Problem - A - Codeforces",
+    "text": "DeruckLoveNewTechnology | Logout Home Top Catalog Contests Gym Problemset Groups Rating Edu API Calendar Help Contest Điều Kiện - Rẽ Nhánh Finished Contest Manager → Virtual participation Virtual contest is a way to take part in past contest, as close as possible to participation on time. It is supported only ICPC mode for virtual contests. If you've seen these problems, a virtual contest is not for you - solve these problems in the archive. If you just want to solve some problem from a contest, a virtual contest is not for you - solve this problem in the archive. Never use someone else's code, read the tutorials or communicate with other person during a virtual contest. → Clone Contest to Mashup You can clone this contest to a mashup. → Invitations You can invite users to this contest. It will become visible to them regardless of contest visibility. → Administration Currently, manager mode is enabled. It means that you have manager access to this mashup contest. Do you want to temporary disable manager mode? → Submit? Language: GNU GCC C11 5.1.0 GNU G++17 7.3.0 GNU G++20 13.2 (64 bit, winlibs) GNU G++23 14.2 (64 bit, msys2) C# 8, .NET Core 3.1 C# 10, .NET SDK 6.0 C# 13, .NET SDK 9 C# Mono 6.8 D DMD32 v2.105.0 F# 9, .NET SDK 9 Go 1.22.2 Haskell GHC 8.10.1 Java 21 64bit Java 8 32bit Kotlin 1.7.20 Kotlin 1.9.21 Kotlin 2.2.0 OCaml 4.02.1 Delphi 7 Free Pascal 3.2.2 PascalABC.NET 3.8.3 Perl 5.20.1 PHP 8.1.7 Python 2.7.18 Python 3.13.2 PyPy 2.7.13 (7.3.0) PyPy 3.6.9 (7.3.0) PyPy 3.10 (7.3.15, 64bit) Ruby 3.2.2 Rust 1.89.0 (2021) Rust 1.89.0 (2024) Scala 2.12.8 JavaScript V8 4.8.0 Node.js 15.8.0 (64bit) ZIP Choose file: → Contest materials New resource: Type: statements tutorial announcement discussion Language: English Russian Afrikaans Arabic Armenian Azerbaijani Belarusian Bengali Bosnian Bulgarian Catalan Chinese Croatian Czech Danish Dutch Estonian Filipino Finnish French Georgian German Greek Hebrew Hindi Hungarian Icelandic Indonesian Irish Italian Japanese Kazakh Korean Kyrgyz Latvian Lithuanian Macedonian Malay Mongolian Norwegian Persian Polish Portuguese Romanian Serbian Sinhala Slovak Slovene Spanish Swedish Tajik Tamil Thai Turkish Turkmen Ukrainian Urdu Uzbek Vietnamese other Name: File: URL: Problems Submit Code My Submissions Status Standings Adm. Edit Custom Invocation The problem statement has recently been changed. View the changes. × Statement is not available in English language Codeforces (c) Copyright 2010-2026 Mike Mirzayanov The only programming contests Web 2.0 platform Server time: Oct/21/2026 18:24:36 (k3). Desktop version, switch to mobile version. Privacy Policy | Terms and Conditions Supported by User lists Name",
+    "snippets": [],
+    "iframes": [],
+    "forms": [
+      {
+        "action": "/search",
+        "fields": [
+          {
+            "name": "query",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/gym/725886/virtual",
+        "fields": [
+          {
+            "name": "submit",
+            "type": "submit",
+            "value": "Start virtual contest",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/mashup/new",
+        "fields": [
+          {
+            "name": "isCloneContest",
+            "type": "hidden",
+            "value": "true",
+            "checked": false
+          },
+          {
+            "name": "contestDuration",
+            "type": "hidden",
+            "value": "120",
+            "checked": false
+          },
+          {
+            "name": "parentContestIdAndName",
+            "type": "hidden",
+            "value": "725886 - Contest Điều Kiện - Rẽ Nhánh",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/gym/725886/invitations",
+        "fields": []
+      },
+      {
+        "action": "#",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "toggleMashupManager",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "ftaa",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "bfaa",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "submitSolutionFormSubmitted",
+            "checked": false
+          },
+          {
+            "name": "submittedProblemIndex",
+            "type": "hidden",
+            "value": "A",
+            "checked": false
+          },
+          {
+            "name": "source",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "programTypeId",
+            "type": "select-one",
+            "value": "91"
+          },
+          {
+            "name": "sourceFile",
+            "type": "file",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "addResource",
+            "checked": false
+          },
+          {
+            "name": "previousUrl",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceType",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "resourceLanguage",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "resourceName",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceBytes",
+            "type": "file",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceUrl",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "deleteResources",
+            "checked": false
+          },
+          {
+            "name": "previousUrl",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceIds",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          }
+        ]
+      }
+    ]
+  },
+  "/gym/edit/653566": {
+    "title": "Editing training - Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30) - Codeforces",
+    "text": "DeruckLoveNewTechnology | Logout Home Top Catalog Contests Gym Problemset Groups Rating Edu API Calendar Help Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30) Finished Judgem. status:100% (0+12=12) Contest Manager → Virtual participation Virtual contest is a way to take part in past contest, as close as possible to participation on time. It is supported only ICPC mode for virtual contests. If you've seen these problems, a virtual contest is not for you - solve these problems in the archive. If you just want to solve some problem from a contest, a virtual contest is not for you - solve this problem in the archive. Never use someone else's code, read the tutorials or communicate with other person during a virtual contest. → Clone Contest to Mashup You can clone this contest to a mashup. → Invitations You can invite users to this contest. It will become visible to them regardless of contest visibility. → Administration Currently, manager mode is enabled. It means that you have manager access to this mashup contest. Do you want to temporary disable manager mode? → Contest materials New resource: Type: statements tutorial announcement discussion Language: English Russian Afrikaans Arabic Armenian Azerbaijani Belarusian Bengali Bosnian Bulgarian Catalan Chinese Croatian Czech Danish Dutch Estonian Filipino Finnish French Georgian German Greek Hebrew Hindi Hungarian Icelandic Indonesian Irish Italian Japanese Kazakh Korean Kyrgyz Latvian Lithuanian Macedonian Malay Mongolian Norwegian Persian Polish Portuguese Romanian Serbian Sinhala Slovak Slovene Spanish Swedish Tajik Tamil Thai Turkish Turkmen Ukrainian Urdu Uzbek Vietnamese other Name: File: URL: Problems Submit Code My Submissions Status Standings Adm. Edit Custom Invocation Allowed Programming Languages You can restrict programming languages participants can use to submit solutions. We recommend that you use this feature only if there are strong reasons to limit the languages of the contest. Allow all default languages (recommended) Language Groups Name Languages C GNU C11 C# C# 8 C# 10 C# 13 Mono C# C++ C++17 (GCC 7-32) C++20 (GCC 13-64) C++23 (GCC 14-64, msys2) D D Go Go Haskell Haskell Java Java 21 Java 8 JavaScript JavaScript Node.js Kotlin Kotlin 1.7 Kotlin 1.9 Kotlin 2.2 OСaml OCaml Pascal Delphi FPC PascalABC.NET Perl Perl PHP PHP Python Python 2 Python 3 PyPy 2 PyPy 3 PyPy 3-64 Ruby Ruby 3 Rust Rust 2021 Rust 2024 Scala Scala Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30) Training name (English): Training name (Russian): Contest format: ICPC IOI Start time: Contest will be available for virtual participation when over. Leave this field blank to allow virtual participation at any time Duration: Contest duration in minutes (or choose end time) Visibility: Private - visible for you only Protected - opened for coaches Public - opened for everyone Participation type: Persons only Persons and teams Teams only Freeze period: Standings freeze period in minutes Unfreeze time: Time when final results are available If the contest is not private, you cannot set some of the fields, and they will be set to default values: * no standings freezing * practice allowed: yes * virtual allowed: yes * out of competition allowed: no * self registration allowed: yes * can non-registered view the contest: yes * can participants view common status: yes * do not show tests * allow view submissions only to solvers * allow all programming languages * do not use time limits scaling policy Is practice allowed?: Is it allowed to solve contest problems unofficially after the end? Is virtual allowed?: Is it allowed to run contest as virtual after the end? Is out of competition allowed?: Is it allowed participate in contest out of competition? Is self-registration allowed?: Are participants allowed to register for the contest themselves? Can non-registered view the contest?: Can non-registered users and anonyms view contest standings, problems and other statistics? Can participants view common status?: If unchecked they will view only personal status Contest testdata policy: Do not show Show failed test of own submissions Show complete Allow view other submissions to: Nobody People who solved the problem Anyone Manage program languages: To manage allowed program languages click here Use time limits scaling policy?: The system will automatically adjust time limits for some languages. Recommended for use only for educational purpose. Allow statements?: Check it if you want to allow contestants view statements Allow standings?: Check it if contestants can view standings Season: 2026-2027 2025-2026 2024-2025 2023-2024 2022-2023 2021-2022 2020-2021 2019-2020 2018-2019 2017-2018 2016-2017 2015-2016 2014-2015 2013-2014 2012-2013 2011-2012 2010-2011 2009-2010 2008-2009 2007-2008 2006-2007 2005-2006 2004-2005 2003-2004 2002-2003 2001-2002 2000-2001 1999-2000 1998-1999 1997-1998 1996-1997 1995-1996 1991-1992 Contest type: Official ICPC Contest Official School Contest Opencup Contest School/University/City/Region Championship Training Camp Contest Official International Personal Contest Training Contest ICPC region: South Africa Region Arab Region Asia Dalian Region Asia Shanghai Region Asia Beijing Region Asia Phuket Region Asia Daejeon Region Asia Chengdu Region Asia Fukuoka Region Asia Kuala Lumpur Region Asia Dhaka Region Asia Fuzhou Region Asia Hsinchu Region Asia Tehran Region Asia Manila Region Asia Kanpur Region Asia Amritapuri Region Southeastern Europe Region Central Europe Region Southwestern Europe Region Northwestern Europe Region Northeastern Europe Region South America/North Region Mexico and Central America Region South America/Brazil Region Caribbean Region South America/South Region East Central NA Region South Central USA Region Rocky Mountain Region Southeast USA Region Greater NY Region Mid-Atlantic USA Region Mid-Central USA Region Northeast North America Region Pacific Northwest Region North Central NA Region Southern California Region South Pacific Region Country: Where the contest was held originally City: Where the contest was held originally Contest difficulty: 1 2 3 4 5 Reset Website URL: Official contest site URL Description (English): Description (Russian): Registration confirmation text (English): Registration confirmation text (Russian): Logo (English): Logo (Russian): Set duration End time: Codeforces (c) Copyright 2010-2026 Mike Mirzayanov The only programming contests Web 2.0 platform Server time: Oct/21/2026 18:24:39 (g1). Desktop version, switch to mobile version. Privacy Policy | Terms and Conditions Supported by User lists Name",
+    "snippets": [
+      "    Codeforces.addTimeZoneNotice($(\"input[name=startTime]\"));",
+      "        $(\"input[name=initialDatetime]\"),",
+      "        $(\"input[name=startDay]\"),",
+      "        $(\"input[name=startTime]\"),",
+      "        $(\"input[name=clientTimezoneOffset]\"));",
+      "    $('input[name=startDay]').datepick({",
+      "    $('input[name=startTime]').timeEntry({",
+      "                Codeforces.addTimeZoneNotice($(\"input[name=unfreezeTime]\"));",
+      "                $(\"input[name=initialUnfreezeTime]\"),",
+      "                $(\"input[name=unfreezeDay]\"),",
+      "                $(\"input[name=unfreezeTime]\"),",
+      "                $(\"input[name=clientTimezoneOffset]\"));",
+      "                $('input[name=unfreezeDay]').datepick({",
+      "                $('input[name=unfreezeTime]').timeEntry({",
+      "            var startDay = $(\"input[name=startDay]\").val();",
+      "            var startTime = $(\"input[name=startTime]\").val();",
+      "            if (!startDay || !startTime) {",
+      "                    clientTimezoneOffset: moment().utcOffset(Codeforces.getLocalUtcOffset()).utcOffset(),",
+      "                    startDay: startDay, startTime: startTime, difference: duration * 1000 * 60",
+      "                            facebox.find(\"input[name=clientTimezoneOffset]\"));",
+      "            Codeforces.addTimeZoneNotice(facebox.find(\"input[name=endTime]\"));",
+      "            facebox.find(\".contest-end-time-form\").submit(function () {",
+      "                var startDay = $(\"input[name=startDay]\").val();",
+      "                var startTime = $(\"input[name=startTime]\").val();",
+      "                        startDay: startDay, startTime: startTime, endDay: endDay, endTime: endTime"
+    ],
+    "iframes": [],
+    "forms": [
+      {
+        "action": "/search",
+        "fields": [
+          {
+            "name": "query",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/gym/653566/virtual",
+        "fields": [
+          {
+            "name": "submit",
+            "type": "submit",
+            "value": "Start virtual contest",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/mashup/new",
+        "fields": [
+          {
+            "name": "isCloneContest",
+            "type": "hidden",
+            "value": "true",
+            "checked": false
+          },
+          {
+            "name": "contestDuration",
+            "type": "hidden",
+            "value": "180",
+            "checked": false
+          },
+          {
+            "name": "parentContestIdAndName",
+            "type": "hidden",
+            "value": "653566 - Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/gym/653566/invitations",
+        "fields": []
+      },
+      {
+        "action": "#",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "toggleMashupManager",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "addResource",
+            "checked": false
+          },
+          {
+            "name": "previousUrl",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceType",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "resourceLanguage",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "resourceName",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceBytes",
+            "type": "file",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceUrl",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "deleteResources",
+            "checked": false
+          },
+          {
+            "name": "previousUrl",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceIds",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "deleteContest",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "restoreContest",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "contestEditFormSubmitted",
+            "type": "hidden",
+            "value": "true",
+            "checked": false
+          },
+          {
+            "name": "clientTimezoneOffset",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "englishName",
+            "type": "text",
+            "value": "Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+            "checked": false
+          },
+          {
+            "name": "russianName",
+            "type": "text",
+            "value": "Đề thị chọn HSG lớp 10 Đồng Nai (19h30 - 22h30)",
+            "checked": false
+          },
+          {
+            "name": "untaggedContestType",
+            "type": "select-one",
+            "value": "IOI"
+          },
+          {
+            "name": "initialDatetime",
+            "type": "hidden",
+            "value": "Nov/25/2025 06:30",
+            "checked": false
+          },
+          {
+            "name": "startDay",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "startTime",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "duration",
+            "type": "text",
+            "value": "180",
+            "checked": false
+          },
+          {
+            "name": "visibility",
+            "type": "select-one",
+            "value": "PRIVATE"
+          },
+          {
+            "name": "participationType",
+            "type": "select-one",
+            "value": "PERSONS_AND_TEAMS"
+          },
+          {
+            "name": "freezeDuration",
+            "type": "text",
+            "value": "0",
+            "checked": false
+          },
+          {
+            "name": "initialUnfreezeTime",
+            "type": "hidden",
+            "value": "Nov/25/2025 06:30",
+            "checked": false
+          },
+          {
+            "name": "unfreezeDay",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "unfreezeTime",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "allowedPractice",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "allowedVirtual",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "allowedOutOfCompetition",
+            "type": "checkbox",
+            "value": "on",
+            "checked": false
+          },
+          {
+            "name": "allowedSelfRegistration",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "allowedViewForNonRegistered",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "allowedCommonStatus",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "viewTestdataPolicy",
+            "type": "select-one",
+            "value": "NONE"
+          },
+          {
+            "name": "submitViewPolicy",
+            "type": "select-one",
+            "value": "NONE"
+          },
+          {
+            "name": "languages",
+            "type": "hidden",
+            "value": "true",
+            "checked": false
+          },
+          {
+            "name": "useProgramTypeExtraTimeFactors",
+            "type": "checkbox",
+            "value": "on",
+            "checked": false
+          },
+          {
+            "name": "allowedStatements",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "allowedStandings",
+            "type": "checkbox",
+            "value": "on",
+            "checked": true
+          },
+          {
+            "name": "season",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "contestType",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "icpcRegion",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "country",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "city",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "difficulty",
+            "type": "hidden",
+            "value": "0",
+            "checked": false
+          },
+          {
+            "name": "websiteUrl",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "englishDescription",
+            "type": "textarea",
+            "value": ""
+          },
+          {
+            "name": "russianDescription",
+            "type": "textarea",
+            "value": ""
+          },
+          {
+            "name": "englishRegistrationConfirmation",
+            "type": "textarea",
+            "value": ""
+          },
+          {
+            "name": "russianRegistrationConfirmation",
+            "type": "textarea",
+            "value": ""
+          },
+          {
+            "name": "englishLogo",
+            "type": "file",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "russianLogo",
+            "type": "file",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "initialEndDatetime",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "endDay",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "endTime",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      }
+    ]
+  },
+  "/gym/725886/problems/edit/4420638": {
+    "title": "Editing problem - Giới thiệu giới tính - Codeforces",
+    "text": "DeruckLoveNewTechnology | Logout Home Top Catalog Contests Gym Problemset Groups Rating Edu API Calendar Help Contest Điều Kiện - Rẽ Nhánh Finished Contest Manager → Virtual participation Virtual contest is a way to take part in past contest, as close as possible to participation on time. It is supported only ICPC mode for virtual contests. If you've seen these problems, a virtual contest is not for you - solve these problems in the archive. If you just want to solve some problem from a contest, a virtual contest is not for you - solve this problem in the archive. Never use someone else's code, read the tutorials or communicate with other person during a virtual contest. → Clone Contest to Mashup You can clone this contest to a mashup. → Invitations You can invite users to this contest. It will become visible to them regardless of contest visibility. → Administration Currently, manager mode is enabled. It means that you have manager access to this mashup contest. Do you want to temporary disable manager mode? → Contest materials New resource: Type: statements tutorial announcement discussion Language: English Russian Afrikaans Arabic Armenian Azerbaijani Belarusian Bengali Bosnian Bulgarian Catalan Chinese Croatian Czech Danish Dutch Estonian Filipino Finnish French Georgian German Greek Hebrew Hindi Hungarian Icelandic Indonesian Irish Italian Japanese Kazakh Korean Kyrgyz Latvian Lithuanian Macedonian Malay Mongolian Norwegian Persian Polish Portuguese Romanian Serbian Sinhala Slovak Slovene Spanish Swedish Tajik Tamil Thai Turkish Turkmen Ukrainian Urdu Uzbek Vietnamese other Name: File: URL: Problems Submit Code My Submissions Status Standings Adm. Edit Custom Invocation Giới thiệu giới tính Problem short name: Source problem: Enter problem code, problem name, contest name, tag to search or enter URL of the problem. In case of adding Polygon problem, ensure that codeforces user has at least read access. Also you can add all problems from the contest in the Polygon system. For this use contest uid starting with 5043. In this case, ensure that user with login `codeforces` is a manager of the contest and has access to all the problems. Problem name (English): Input file name: standard input Output file name: standard output Time Limit: (in milliseconds) Leave empty for default Memory Limit: (in megabytes) Leave empty for default Output only: Participants can only submit a zip-file containing answers Answers can be binary Codeforces (c) Copyright 2010-2026 Mike Mirzayanov The only programming contests Web 2.0 platform Server time: Oct/21/2026 18:24:41 (g1). Desktop version, switch to mobile version. Privacy Policy | Terms and Conditions Supported by User lists Name",
+    "snippets": [
+      "    $(\".deleteProblem\").click(function() {"
+    ],
+    "iframes": [],
+    "forms": [
+      {
+        "action": "/search",
+        "fields": [
+          {
+            "name": "query",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/gym/725886/virtual",
+        "fields": [
+          {
+            "name": "submit",
+            "type": "submit",
+            "value": "Start virtual contest",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/mashup/new",
+        "fields": [
+          {
+            "name": "isCloneContest",
+            "type": "hidden",
+            "value": "true",
+            "checked": false
+          },
+          {
+            "name": "contestDuration",
+            "type": "hidden",
+            "value": "120",
+            "checked": false
+          },
+          {
+            "name": "parentContestIdAndName",
+            "type": "hidden",
+            "value": "725886 - Contest Điều Kiện - Rẽ Nhánh",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "/gym/725886/invitations",
+        "fields": []
+      },
+      {
+        "action": "#",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "toggleMashupManager",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "addResource",
+            "checked": false
+          },
+          {
+            "name": "previousUrl",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceType",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "resourceLanguage",
+            "type": "select-one",
+            "value": ""
+          },
+          {
+            "name": "resourceName",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceBytes",
+            "type": "file",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceUrl",
+            "type": "text",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "deleteResources",
+            "checked": false
+          },
+          {
+            "name": "previousUrl",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "resourceIds",
+            "type": "hidden",
+            "value": "",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "action": "",
+        "fields": [
+          {
+            "name": "action",
+            "type": "hidden",
+            "value": "change",
+            "checked": false
+          },
+          {
+            "name": "hidden",
+            "type": "hidden",
+            "value": "false",
+            "checked": false
+          },
+          {
+            "name": "index",
+            "type": "text",
+            "value": "A",
+            "checked": false
+          },
+          {
+            "name": "problemQuery",
+            "type": "text",
+            "checked": false,
+            "source_sha256": "cf17566c04d8dcdfe96ec3516075951253ecd7a7e7b063ef62f3a5490a981020"
+          },
+          {
+            "name": "timeLimit",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "memoryLimit",
+            "type": "text",
+            "value": "",
+            "checked": false
+          },
+          {
+            "name": "outputOnly",
+            "type": "checkbox",
+            "value": "on",
+            "checked": false
+          },
+          {
+            "name": "outputOnlyAllowsBinary",
+            "type": "checkbox",
+            "value": "on",
+            "checked": false
+          }
+        ]
+      }
+    ]
+  }
+}

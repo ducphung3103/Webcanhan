@@ -1,0 +1,269 @@
+{
+  "newContestId": "726363",
+  "title": "Dashboard - Contest Vòng lặp và Mảng - Codeforces",
+  "englishName": "Contest Vòng lặp và Mảng",
+  "russianName": "Contest Vòng lặp và Mảng",
+  "duration": "120",
+  "visibility": "PRIVATE",
+  "problemCount": 6,
+  "statements": [
+    {
+      "index": "A",
+      "sourceLength": 532,
+      "newLength": 532,
+      "identical": true
+    },
+    {
+      "index": "B",
+      "sourceLength": 381,
+      "newLength": 381,
+      "identical": true
+    },
+    {
+      "index": "C",
+      "sourceLength": 419,
+      "newLength": 419,
+      "identical": true
+    },
+    {
+      "index": "D",
+      "sourceLength": 490,
+      "newLength": 490,
+      "identical": true
+    },
+    {
+      "index": "E",
+      "sourceLength": 386,
+      "newLength": 386,
+      "identical": true
+    },
+    {
+      "index": "F",
+      "sourceLength": 560,
+      "newLength": 560,
+      "identical": true
+    }
+  ],
+  "settings": [
+    {
+      "name": "contestEditFormSubmitted",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "clientTimezoneOffset",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishName",
+      "value": "Contest Vòng lặp và Mảng",
+      "checked": false
+    },
+    {
+      "name": "russianName",
+      "value": "Contest Vòng lặp và Mảng",
+      "checked": false
+    },
+    {
+      "name": "untaggedContestType",
+      "value": "ICPC",
+      "selected": [
+        "ICPC"
+      ]
+    },
+    {
+      "name": "initialDatetime",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startDay",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startTime",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "duration",
+      "value": "120",
+      "checked": false
+    },
+    {
+      "name": "visibility",
+      "value": "PRIVATE",
+      "selected": [
+        "PRIVATE"
+      ]
+    },
+    {
+      "name": "attachParentContest",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "participationType",
+      "value": "PERSONS_AND_TEAMS",
+      "selected": [
+        "PERSONS_AND_TEAMS"
+      ]
+    },
+    {
+      "name": "freezeDuration",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "initialUnfreezeTime",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeDay",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeTime",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "allowedPractice",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedVirtual",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedOutOfCompetition",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedSelfRegistration",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedViewForNonRegistered",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedCommonStatus",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "viewTestdataPolicy",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "submitViewPolicy",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "languages",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "useProgramTypeExtraTimeFactors",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedStatements",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedStandings",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "season",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "contestType",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "icpcRegion",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "country",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "city",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "difficulty",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "websiteUrl",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishDescription",
+      "value": ""
+    },
+    {
+      "name": "russianDescription",
+      "value": ""
+    },
+    {
+      "name": "englishRegistrationConfirmation",
+      "value": ""
+    },
+    {
+      "name": "russianRegistrationConfirmation",
+      "value": ""
+    },
+    {
+      "name": "englishLogo",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "russianLogo",
+      "value": "",
+      "checked": false
+    }
+  ],
+  "newContestInGroup": true,
+  "settingDifferences": [],
+  "verified": true
+}

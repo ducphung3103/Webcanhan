@@ -1,0 +1,56 @@
+{
+  "checked": 31,
+  "corrected": 6,
+  "changes": [
+    {
+      "id": "726152",
+      "before": "Contest C&aacute;c B&agrave;i To&aacute;n Truy Vấn",
+      "after": "Contest Các Bài Toán Truy Vấn",
+      "reason": "HTML entity encoding",
+      "problems": 5,
+      "settings_unchanged": true
+    },
+    {
+      "id": "725886",
+      "before": "Contest Điều Kiện - Rẽ Nh&aacute;nh",
+      "after": "Contest Điều Kiện - Rẽ Nhánh",
+      "reason": "HTML entity encoding",
+      "problems": 10,
+      "settings_unchanged": true
+    },
+    {
+      "id": "725883",
+      "before": "Contest Điều Kiện - Rẽ Nh&aacute;nh",
+      "after": "Contest Điều Kiện - Rẽ Nhánh",
+      "reason": "HTML entity encoding",
+      "problems": 4,
+      "settings_unchanged": true
+    },
+    {
+      "id": "671263",
+      "before": "Đề thi thử cho Th&agrave;nh",
+      "after": "Đề thi thử cho Thành",
+      "reason": "HTML entity encoding",
+      "problems": 4,
+      "settings_unchanged": true
+    },
+    {
+      "id": "653566",
+      "before": "Đề thị chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+      "after": "Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+      "reason": "Vietnamese spelling",
+      "problems": 4,
+      "settings_unchanged": true
+    },
+    {
+      "id": "614196",
+      "before": "Kiểm tra hẻ (giờ quỷ)",
+      "after": "Kiểm tra hè (giờ quỷ)",
+      "reason": "Vietnamese spelling",
+      "problems": 3,
+      "settings_unchanged": true
+    }
+  ],
+  "remaining_encoding_errors": [],
+  "skipped_deleted": 3
+}

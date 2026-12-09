@@ -1,0 +1,277 @@
+{
+  "rows": [
+    {
+      "id": "714128",
+      "list_name": "Bitwise_Bitmask",
+      "englishName": "Bitwise_Bitmask",
+      "russianName": "Bitwise_Bitmask",
+      "duration": "100000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "712197",
+      "list_name": "Đề thi thử 2",
+      "englishName": "Đề thi thử 2",
+      "russianName": "Đề thi thử 2",
+      "duration": "100000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "640562",
+      "list_name": "test",
+      "englishName": "test",
+      "russianName": "test",
+      "duration": "20000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "726363",
+      "list_name": "Contest Vòng lặp và Mảng",
+      "englishName": "Contest Vòng lặp và Mảng",
+      "russianName": "Contest Vòng lặp và Mảng",
+      "duration": "120",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "726152",
+      "list_name": "Contest Các Bài Toán Truy Vấn",
+      "englishName": "Contest Các Bài Toán Truy Vấn",
+      "russianName": "Contest Các Bài Toán Truy Vấn",
+      "duration": "120",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "725886",
+      "list_name": "Contest Điều Kiện - Rẽ Nhánh",
+      "englishName": "Contest Điều Kiện - Rẽ Nhánh",
+      "russianName": "Contest Điều Kiện - Rẽ Nhánh",
+      "duration": "120",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "725882",
+      "list_name": "Contest Nhập Xuất - Cơ Bản",
+      "englishName": "Contest Nhập Xuất - Cơ Bản",
+      "russianName": "Contest Nhập Xuất - Cơ Bản",
+      "duration": "120",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "715106",
+      "list_name": "UIT Algo Bootcamp 2026 - Fenwick Tree - Advanced",
+      "englishName": "UIT Algo Bootcamp 2026 - Fenwick Tree - Advanced",
+      "russianName": "UIT - Binary Index Tree Contest 2026",
+      "duration": "10000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "710123",
+      "list_name": "Đồ thị - Graph",
+      "englishName": "Đồ thị - Graph",
+      "russianName": "Đồ thị",
+      "duration": "20000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "708802",
+      "list_name": "Quy hoạch động",
+      "englishName": "Quy hoạch động",
+      "russianName": "Quy hoạch động",
+      "duration": "100000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "707329",
+      "list_name": "STL",
+      "englishName": "STL",
+      "russianName": "STL",
+      "duration": "10000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "694268",
+      "list_name": "Thi thử tuyển sinh 10",
+      "englishName": "Thi thử tuyển sinh 10",
+      "russianName": "Thi thử tuyển sinh 10",
+      "duration": "210",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "693235",
+      "list_name": "Số học",
+      "englishName": "Số học",
+      "russianName": "Số học",
+      "duration": "10080",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "693234",
+      "list_name": "Bitwise - Bitmask",
+      "englishName": "Bitwise - Bitmask",
+      "russianName": "Bitwise - Bitmask",
+      "duration": "10080",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "690867",
+      "list_name": "Backtrack - Đệ Quy - Quay lui",
+      "englishName": "Backtrack - Đệ Quy - Quay lui",
+      "russianName": "Backtrack - Đệ Quy - Quay lui",
+      "duration": "10320",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "671263",
+      "list_name": "Đề thi thử cho Thành",
+      "englishName": "Đề thi thử cho Thành",
+      "russianName": "Đề thi thử cho Thành",
+      "duration": "20000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "654397",
+      "list_name": "Đề thi thử 27-11-2025",
+      "englishName": "Đề thi thử 27-11-2025",
+      "russianName": "Đề thi thử 27-11-2025",
+      "duration": "180",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "653566",
+      "list_name": "Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+      "englishName": "Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+      "russianName": "Đề thi chọn HSG lớp 10 Đồng Nai (19h30 - 22h30)",
+      "duration": "180",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "653432",
+      "list_name": "Đề thi chọn đội tuyển HSG lớp 10 Đồng Nai năm học 2024 - 2025",
+      "englishName": "Đề thi chọn đội tuyển HSG lớp 10 Đồng Nai năm học 2024 - 2025",
+      "russianName": "Đề thi chọn đội tuyển HSG lớp 10 Đồng Nai năm học 2024 - 2025",
+      "duration": "180",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "638465",
+      "list_name": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Tháp",
+      "englishName": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Tháp",
+      "russianName": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Thaacute;p",
+      "duration": "200000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "638243",
+      "list_name": "Học Trò Con Rùa",
+      "englishName": "Học Trò Con Rùa",
+      "russianName": "Học trograve; con rugrave;a",
+      "duration": "100000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "625846",
+      "list_name": "Prime",
+      "englishName": "Prime",
+      "russianName": "Prime",
+      "duration": "180",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "624918",
+      "list_name": "Kiểm tra Day2",
+      "englishName": "Kiểm tra Day2",
+      "russianName": "Kiểm tra Day2",
+      "duration": "20000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "622551",
+      "list_name": "CP for Newbie",
+      "englishName": "CP for Newbie",
+      "russianName": "CP for Newbie",
+      "duration": "190000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "621660",
+      "list_name": "Đề test năng lực",
+      "englishName": "Đề test năng lực",
+      "russianName": "Đề test năng lực",
+      "duration": "150",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "614196",
+      "list_name": "Kiểm tra hè (giờ quỷ)",
+      "englishName": "Kiểm tra hè (giờ quỷ)",
+      "russianName": "Kiểm tra hè (giờ quỷ)",
+      "duration": "120",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "597999",
+      "list_name": "Kiểm tra hè lần 2",
+      "englishName": "Kiểm tra hè lần 2",
+      "russianName": "Đề thi thử OLP 30_4 lớp 10",
+      "duration": "120",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "581659",
+      "list_name": "Đồ thị",
+      "englishName": "Đồ thị",
+      "russianName": "Đồ thị",
+      "duration": "200000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "581110",
+      "list_name": "HSG Tỉnh Đồng Nai Bảng B 2025",
+      "englishName": "HSG Tỉnh Đồng Nai Bảng B 2025",
+      "russianName": "HSG Tỉnh Đồng Nai (bảng khocirc;ng chuyecirc;n)",
+      "duration": "527040",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    },
+    {
+      "id": "580766",
+      "list_name": "HSG Tỉnh Đồng Nai bảng A 2025",
+      "englishName": "HSG Tỉnh Đồng Nai bảng A 2025",
+      "russianName": "HSG Tỉnh Đồng Nai bảng A 2025",
+      "duration": "20000",
+      "visibility": "PRIVATE",
+      "encoding_errors": []
+    }
+  ],
+  "pagination": [],
+  "active_checked": 30,
+  "deleted_skipped": 4
+}

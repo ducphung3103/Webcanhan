@@ -1,0 +1,43 @@
+{
+  "owner": "DeruckLoveNewTechnology",
+  "checked": 31,
+  "skipped_deleted": 3,
+  "changes": [
+    {
+      "id": "726152",
+      "before": "Contest C&aacute;c B&agrave;i To&aacute;n Truy Vấn",
+      "after": "Contest Các Bài Toán Truy Vấn",
+      "reason": "HTML entity encoding"
+    },
+    {
+      "id": "725886",
+      "before": "Contest Điều Kiện - Rẽ Nh&aacute;nh",
+      "after": "Contest Điều Kiện - Rẽ Nhánh",
+      "reason": "HTML entity encoding"
+    },
+    {
+      "id": "725883",
+      "before": "Contest Điều Kiện - Rẽ Nh&aacute;nh",
+      "after": "Contest Điều Kiện - Rẽ Nhánh",
+      "reason": "HTML entity encoding"
+    },
+    {
+      "id": "671263",
+      "before": "Đề thi thử cho Th&agrave;nh",
+      "after": "Đề thi thử cho Thành",
+      "reason": "HTML entity encoding"
+    },
+    {
+      "id": "653566",
+      "before": "Đề thị chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+      "after": "Đề thi chọn HSG lớp 10 Đồng Nai (20h30 - 23h30)",
+      "reason": "Vietnamese spelling"
+    },
+    {
+      "id": "614196",
+      "before": "Kiểm tra hẻ (giờ quỷ)",
+      "after": "Kiểm tra hè (giờ quỷ)",
+      "reason": "Vietnamese spelling"
+    }
+  ]
+}

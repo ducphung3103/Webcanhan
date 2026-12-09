@@ -1,0 +1,1160 @@
+{
+  "spreadsheet_id": "1YFx9kPEHf_OJk3snWNTh-OHWhbZpWEXorI7rlCzEm_o",
+  "title": "Thử thách - 5 mức độ khó",
+  "sheet_id": 1883396472,
+  "is_update": true,
+  "prepared": "2026-10-26T02:37:53.382061+00:00",
+  "labels": [
+    "< 2100",
+    "2100 - 2299",
+    "2300 - 2499",
+    "2500 - 2699",
+    "2700+"
+  ],
+  "min_per_column": 30,
+  "columns": [
+    [
+      {
+        "url": "https://codeforces.com/problemset/problem/4/A",
+        "name": "Watermelon",
+        "rating": 800.0,
+        "source": "Brute Force!6"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/381/A",
+        "name": "Sereja and Dima",
+        "rating": 800.0,
+        "source": "Data Structure!60"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/231/A",
+        "name": "Team",
+        "rating": 800.0,
+        "source": "Adhoc - Mathematic!64"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/158/A",
+        "name": "Next Round",
+        "rating": 800.0,
+        "source": "Thể loại khác!50"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/500/A",
+        "name": "New Year Transportation",
+        "rating": 1000.0,
+        "source": "Graph - Tree!54"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1/A",
+        "name": "Theatre Square",
+        "rating": 1000.0,
+        "source": "Adhoc - Mathematic!65"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/706/B",
+        "name": "Interesting drink",
+        "rating": 1100.0,
+        "source": "Data Structure!61"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1382/B",
+        "name": "Sequential Nim",
+        "rating": 1100.0,
+        "source": "Adhoc - Mathematic!66"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/433/B",
+        "name": "Kuriyama Mirai's Stones",
+        "rating": 1200.0,
+        "source": "Data Structure!62"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1900/C",
+        "name": "Anji's Binary Tree",
+        "rating": 1300.0,
+        "source": "Adhoc - Mathematic!67"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/476/B",
+        "name": "Dreamoon and WiFi",
+        "rating": 1300.0,
+        "source": "Adhoc - Mathematic!68"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/230/B",
+        "name": "T-primes",
+        "rating": 1300.0,
+        "source": "Adhoc - Mathematic!69"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1197/C",
+        "name": "Array Splitting",
+        "rating": 1400.0,
+        "source": "DP - Greedy!36"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/279/B",
+        "name": "Books",
+        "rating": 1400.0,
+        "source": "Data Structure!63"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1201/C",
+        "name": "Maximum Median",
+        "rating": 1400.0,
+        "source": "Data Structure!64"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1355/D",
+        "name": "Game With Array",
+        "rating": 1400.0,
+        "source": "Adhoc - Mathematic!70"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/679/A",
+        "name": "Bear and Prime 100",
+        "rating": 1400.0,
+        "source": "Interactive - Output-only - Communicative!5"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/676/C",
+        "name": "Vasya and String",
+        "rating": 1500.0,
+        "source": "String!14"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1730/B",
+        "name": "Meeting on the Line",
+        "rating": 1600.0,
+        "source": "DP - Greedy!44"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1917/C",
+        "name": "Watering an Array",
+        "rating": 1600.0,
+        "source": "DP - Greedy!45"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1398/C",
+        "name": "Good Subarrays",
+        "rating": 1600.0,
+        "source": "Data Structure!79"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/780/B",
+        "name": "The Meeting Place Cannot Be Changed",
+        "rating": 1600.0,
+        "source": "Data Structure!80"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1407/C",
+        "name": "Chocolate Bunny",
+        "rating": 1600.0,
+        "source": "Interactive - Output-only - Communicative!6"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1520/F1",
+        "name": "Guess the K-th Zero (Easy version)",
+        "rating": 1600.0,
+        "source": "Interactive - Output-only - Communicative!7"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1118/D2",
+        "name": "Coffee and Coursework (Hard Version)",
+        "rating": 1700.0,
+        "source": "DP - Greedy!46"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/126/B",
+        "name": "Password",
+        "rating": 1700.0,
+        "source": "DP - Greedy!47"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/439/D",
+        "name": "Devu and his Brother",
+        "rating": 1700.0,
+        "source": "Data Structure!81"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1896/D",
+        "name": "Ones and Twos",
+        "rating": 1700.0,
+        "source": "Data Structure!82"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/339/D",
+        "name": "Xenia and Bit Operations",
+        "rating": 1700.0,
+        "source": "Data Structure!83"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/427/C",
+        "name": "Checkposts",
+        "rating": 1700.0,
+        "source": "Graph - Tree!67"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/295/B",
+        "name": "Greg and Graph",
+        "rating": 1700.0,
+        "source": "Graph - Tree!68"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1850/H",
+        "name": "The Third Letter",
+        "rating": 1700.0,
+        "source": "Adhoc - Mathematic!75"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/888/E",
+        "name": "Maximum Subsequence",
+        "rating": 1800.0,
+        "source": "Brute Force!7"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/148/D",
+        "name": "Bag of mice",
+        "rating": 1800.0,
+        "source": "DP - Greedy!48"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2005/C",
+        "name": "Lazy Narek",
+        "rating": 1800.0,
+        "source": "DP - Greedy!49"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/220/B",
+        "name": "Little Elephant and Array",
+        "rating": 1800.0,
+        "source": "Data Structure!84"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/706/D",
+        "name": "Vasiliy's Multiset",
+        "rating": 1800.0,
+        "source": "Data Structure!85"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1859/D",
+        "name": "Andrey and Escape from Capygrad",
+        "rating": 1800.0,
+        "source": "Adhoc - Mathematic!76"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/300/C",
+        "name": "Beautiful Numbers",
+        "rating": 1800.0,
+        "source": "Adhoc - Mathematic!77"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/471/D",
+        "name": "MUH and Cube Walls",
+        "rating": 1800.0,
+        "source": "String!19"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1036/C",
+        "name": "Classy Numbers",
+        "rating": 1900.0,
+        "source": "DP - Greedy!54"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1902/E",
+        "name": "Collapsing Strings",
+        "rating": 1900.0,
+        "source": "Data Structure!99"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/817/D",
+        "name": "Imbalanced Array",
+        "rating": 1900.0,
+        "source": "Data Structure!100"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/25/D",
+        "name": "Roads not only in Berland",
+        "rating": 1900.0,
+        "source": "Data Structure!101"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1902/D",
+        "name": "Robot Queries",
+        "rating": 1900.0,
+        "source": "Data Structure!102"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/20/C",
+        "name": "Dijkstra?",
+        "rating": 1900.0,
+        "source": "Graph - Tree!80"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/388/B",
+        "name": "Fox and Minimal path",
+        "rating": 1900.0,
+        "source": "Graph - Tree!81"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/817/E",
+        "name": "Choosing The Commander",
+        "rating": 2000.0,
+        "source": "Data Structure!103"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/118/E",
+        "name": "Bertown roads",
+        "rating": 2000.0,
+        "source": "Graph - Tree!82"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/777/E",
+        "name": "Hanoi Factory",
+        "rating": 2000.0,
+        "source": "Graph - Tree!83"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/340/E",
+        "name": "Iahub and Permutations",
+        "rating": 2000.0,
+        "source": "Adhoc - Mathematic!82"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/15/C",
+        "name": "Industrial Nim",
+        "rating": 2000.0,
+        "source": "Adhoc - Mathematic!83"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1900/D",
+        "name": "Small GCD",
+        "rating": 2000.0,
+        "source": "Adhoc - Mathematic!84"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/920/F",
+        "name": "SUM and REPLACE",
+        "rating": 2000.0,
+        "source": "Adhoc - Mathematic!85"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1200/E",
+        "name": "Compress Words",
+        "rating": 2000.0,
+        "source": "String!20"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/346/B",
+        "name": "Lucky Common Subsequence",
+        "rating": 2000.0,
+        "source": "String!21"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/432/D",
+        "name": "Prefixes and Suffixes",
+        "rating": 2000.0,
+        "source": "String!22"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1033/D",
+        "name": "Divisors",
+        "rating": 2000.0,
+        "source": "Interactive - Output-only - Communicative!8"
+      }
+    ],
+    [
+      {
+        "url": "https://codeforces.com/problemset/problem/1006/F",
+        "name": "Xor-Paths",
+        "rating": 2100.0,
+        "source": "Brute Force!10"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/319/C",
+        "name": "Kalila and Dimna in the Logging Industry",
+        "rating": 2100.0,
+        "source": "DP - Greedy!55"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1900/E",
+        "name": "Transitive Graph",
+        "rating": 2100.0,
+        "source": "DP - Greedy!56"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1187/E",
+        "name": "Tree Painting",
+        "rating": 2100.0,
+        "source": "DP - Greedy!57"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1896/E",
+        "name": "Permutation Sorting",
+        "rating": 2100.0,
+        "source": "Data Structure!104"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1207/F",
+        "name": "Remainder Problem",
+        "rating": 2100.0,
+        "source": "Data Structure!105"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/372/C",
+        "name": "Watching Fireworks is Fun",
+        "rating": 2100.0,
+        "source": "Data Structure!106"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/321/C",
+        "name": "Ciel the Commander",
+        "rating": 2100.0,
+        "source": "Graph - Tree!84"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/609/E",
+        "name": "Minimum spanning tree for each edge",
+        "rating": 2100.0,
+        "source": "Graph - Tree!85"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/936/B",
+        "name": "Sleepy Game",
+        "rating": 2100.0,
+        "source": "Graph - Tree!86"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/343/D",
+        "name": "Water Tree",
+        "rating": 2100.0,
+        "source": "Graph - Tree!87"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1265/E",
+        "name": "Beautiful Mirrors",
+        "rating": 2100.0,
+        "source": "Adhoc - Mathematic!86"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/768/E",
+        "name": "Game of Stones",
+        "rating": 2100.0,
+        "source": "Adhoc - Mathematic!87"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/354/C",
+        "name": "Vasya and Beautiful Arrays",
+        "rating": 2100.0,
+        "source": "Adhoc - Mathematic!88"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/166/B",
+        "name": "Polygons",
+        "rating": 2100.0,
+        "source": "Geometry!21"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/165/E",
+        "name": "Compatible Numbers",
+        "rating": 2200.0,
+        "source": "DP - Greedy!58"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/833/B",
+        "name": "The Bakery",
+        "rating": 2200.0,
+        "source": "DP - Greedy!59"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/86/D",
+        "name": "Powerful array",
+        "rating": 2200.0,
+        "source": "Data Structure!107"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/570/D",
+        "name": "Tree Requests",
+        "rating": 2200.0,
+        "source": "Data Structure!108"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1470/D",
+        "name": "Strange Housing",
+        "rating": 2200.0,
+        "source": "Graph - Tree!88"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/474/F",
+        "name": "Ant colony",
+        "rating": 2100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/52/C",
+        "name": "Circular RMQ",
+        "rating": 2200.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/617/E",
+        "name": "XOR and Favorite Number",
+        "rating": 2200.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1486/D",
+        "name": "Max Median",
+        "rating": 2100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/208/E",
+        "name": "Blood Cousins",
+        "rating": 2100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/628/D",
+        "name": "Magic Numbers",
+        "rating": 2200.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/519/E",
+        "name": "A and B and Lecture Rooms",
+        "rating": 2100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/559/C",
+        "name": "Gerald and Giant Chess",
+        "rating": 2200.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/837/D",
+        "name": "Round Subset",
+        "rating": 2100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1312/E",
+        "name": "Array Shrinking",
+        "rating": 2100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      }
+    ],
+    [
+      {
+        "url": "https://codeforces.com/problemset/problem/1699/D",
+        "name": "Almost Triple Deletions",
+        "rating": 2300.0,
+        "source": "DP - Greedy!60"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1228/E",
+        "name": "Another Filling the Grid",
+        "rating": 2300.0,
+        "source": "DP - Greedy!61"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/891/C",
+        "name": "Envy",
+        "rating": 2300.0,
+        "source": "DP - Greedy!62"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2180/E",
+        "name": "No Effect XOR",
+        "rating": 2300.0,
+        "source": "DP - Greedy!63"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1198/D",
+        "name": "Rectangle Painting 1",
+        "rating": 2300.0,
+        "source": "DP - Greedy!64"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/713/C",
+        "name": "Sonya and Problem Wihtout a Legend",
+        "rating": 2300.0,
+        "source": "DP - Greedy!65"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/786/B",
+        "name": "Legacy",
+        "rating": 2300.0,
+        "source": "Data Structure!109"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/817/F",
+        "name": "MEX Queries",
+        "rating": 2300.0,
+        "source": "Data Structure!110"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/600/E",
+        "name": "Lomsat gelral",
+        "rating": 2300.0,
+        "source": "Graph - Tree!89"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/825/E",
+        "name": "Minimal Labels",
+        "rating": 2300.0,
+        "source": "Graph - Tree!90"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1706/E",
+        "name": "Qpwoeirut and Vertices",
+        "rating": 2300.0,
+        "source": "Graph - Tree!91"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1748/E",
+        "name": "Yet Another Array Counting Problem",
+        "rating": 2300.0,
+        "source": "Graph - Tree!92"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/451/E",
+        "name": "Devu and Flowers",
+        "rating": 2300.0,
+        "source": "Adhoc - Mathematic!89"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/845/G",
+        "name": "Shortest Path Problem?",
+        "rating": 2300.0,
+        "source": "Adhoc - Mathematic!90"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/438/D",
+        "name": "The Child and Sequence",
+        "rating": 2300.0,
+        "source": "Adhoc - Mathematic!91"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/808/G",
+        "name": "Anthem of Berland",
+        "rating": 2300.0,
+        "source": "String!23"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/449/D",
+        "name": "Jzzhu and Numbers",
+        "rating": 2400.0,
+        "source": "DP - Greedy!70"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2176/F",
+        "name": "Omega Numbers",
+        "rating": 2400.0,
+        "source": "DP - Greedy!71"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1083/E",
+        "name": "The Fair Nut and Rectangles",
+        "rating": 2400.0,
+        "source": "DP - Greedy!72"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/915/F",
+        "name": "Imbalance Value of a Tree",
+        "rating": 2400.0,
+        "source": "Data Structure!113"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1093/E",
+        "name": "Intersection of Permutations",
+        "rating": 2400.0,
+        "source": "Data Structure!114"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1000/F",
+        "name": "One Occurrence",
+        "rating": 2400.0,
+        "source": "Data Structure!115"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/962/F",
+        "name": "Simple Cycles Edges",
+        "rating": 2400.0,
+        "source": "Data Structure!116"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1051/F",
+        "name": "The Shortest Statement",
+        "rating": 2400.0,
+        "source": "Data Structure!117"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1139/E",
+        "name": "Maximize Mex",
+        "rating": 2400.0,
+        "source": "Graph - Tree!100"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1082/G",
+        "name": "Petya and Graph",
+        "rating": 2400.0,
+        "source": "Graph - Tree!101"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/342/E",
+        "name": "Xenia and Tree",
+        "rating": 2400.0,
+        "source": "Graph - Tree!102"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/24/D",
+        "name": "Broken robot",
+        "rating": 2400.0,
+        "source": "Adhoc - Mathematic!100"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1045/B",
+        "name": "Space Isaac",
+        "rating": 2400.0,
+        "source": "String!24"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/710/F",
+        "name": "String Set Queries",
+        "rating": 2400.0,
+        "source": "Interactive - Output-only - Communicative!9"
+      }
+    ],
+    [
+      {
+        "url": "https://codeforces.com/problemset/problem/1305/F",
+        "name": "Kuroni and the Punishment",
+        "rating": 2500.0,
+        "source": "DP - Greedy!73"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1859/E",
+        "name": "Maximum Monogonosity",
+        "rating": 2500.0,
+        "source": "DP - Greedy!74"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1120/D",
+        "name": "Power Tree",
+        "rating": 2500.0,
+        "source": "DP - Greedy!75"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/868/F",
+        "name": "Yet Another Minimization Problem",
+        "rating": 2500.0,
+        "source": "DP - Greedy!76"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/813/F",
+        "name": "Bipartite Checking",
+        "rating": 2500.0,
+        "source": "Data Structure!118"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1986/G2",
+        "name": "Permutation Problem (Hard Version)",
+        "rating": 2500.0,
+        "source": "Data Structure!119"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2026/E",
+        "name": "Best Subsequence",
+        "rating": 2500.0,
+        "source": "Graph - Tree!103"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/963/D",
+        "name": "Frequency of String",
+        "rating": 2500.0,
+        "source": "String!25"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/321/E",
+        "name": "Ciel and Gondolas",
+        "rating": 2600.0,
+        "source": "DP - Greedy!77"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1416/D",
+        "name": "Graph and Queries",
+        "rating": 2600.0,
+        "source": "Data Structure!120"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/940/F",
+        "name": "Machine Learning",
+        "rating": 2600.0,
+        "source": "Data Structure!121"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1957/F1",
+        "name": "Frequency Mismatch (Easy Version)",
+        "rating": 2600.0,
+        "source": "String!26"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/622/F",
+        "name": "The Sum of the k-th Powers",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/55/D",
+        "name": "Beautiful numbers",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/896/C",
+        "name": "Willem, Chtholly and Seniorious",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/508/D",
+        "name": "Tanya and Password",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/3/D",
+        "name": "Least Cost Bracket Sequence",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/840/D",
+        "name": "Destiny",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/911/G",
+        "name": "Mass Change Queries",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1100/F",
+        "name": "Ivan and Burgers",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2152/F",
+        "name": "Triple Attack",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2129/D",
+        "name": "Permutation Blackhole",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1208/F",
+        "name": "Bits And Pieces",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1375/E",
+        "name": "Inversion SwapSort",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2109/C3",
+        "name": "Hacking Numbers (Hard Version)",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/631/E",
+        "name": "Product Sum",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/547/D",
+        "name": "Mike and Fish",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/741/C",
+        "name": "Arpa’s overnight party and Mehrdad’s silent entering",
+        "rating": 2600.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/484/E",
+        "name": "Sign on Fence",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1559/D2",
+        "name": "Mocha and Diana (Hard Version)",
+        "rating": 2500.0,
+        "source": "Codeforces problemset (bổ sung)"
+      }
+    ],
+    [
+      {
+        "url": "https://codeforces.com/problemset/problem/1856/E2",
+        "name": "PermuTree (hard version)",
+        "rating": 2700.0,
+        "source": "DP - Greedy!78"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1118/F2",
+        "name": "Tree Cutting (Hard Version)",
+        "rating": 2700.0,
+        "source": "DP - Greedy!79"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/13/E",
+        "name": "Holes",
+        "rating": 2700.0,
+        "source": "Data Structure!122"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1215/F",
+        "name": "Radio Stations",
+        "rating": 2700.0,
+        "source": "Graph - Tree!104"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1292/D",
+        "name": "Chaotic V.",
+        "rating": 2700.0,
+        "source": "Adhoc - Mathematic!101"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1957/F2",
+        "name": "Frequency Mismatch (Hard Version)",
+        "rating": 2700.0,
+        "source": "String!27"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/163/E",
+        "name": "e-Government",
+        "rating": 2800.0,
+        "source": "DP - Greedy!80"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/613/D",
+        "name": "Kingdom and its Cities",
+        "rating": 2800.0,
+        "source": "DP - Greedy!81"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/671/D",
+        "name": "Roads in Yusland",
+        "rating": 2900.0,
+        "source": "Data Structure!123"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/117/E",
+        "name": "Tree or not Tree",
+        "rating": 2900.0,
+        "source": "Graph - Tree!105"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/487/E",
+        "name": "Tourists",
+        "rating": 3200.0,
+        "source": "Data Structure!124"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1284/G",
+        "name": "Seollal",
+        "rating": 3300.0,
+        "source": "DP - Greedy!82"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1137/F",
+        "name": "Matches Are Not a Child's Play",
+        "rating": 3400.0,
+        "source": "Data Structure!125"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/10/D",
+        "name": "LCIS",
+        "rating": 2800.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/383/E",
+        "name": "Vowels",
+        "rating": 2700.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/932/F",
+        "name": "Escape Through Leaf",
+        "rating": 2700.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2152/G",
+        "name": "Query Jungle",
+        "rating": 2900.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/741/D",
+        "name": "Arpa’s letter-marked tree and Mehrdad’s Dokhtar-kosh paths",
+        "rating": 2900.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/455/D",
+        "name": "Serega and Fun",
+        "rating": 2700.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/526/F",
+        "name": "Pudding Monsters",
+        "rating": 3000.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/19/D",
+        "name": "Points",
+        "rating": 2800.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1270/G",
+        "name": "Subset with Zero Sum",
+        "rating": 2700.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2101/E",
+        "name": "Kia Bakes a Cake",
+        "rating": 3100.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/555/E",
+        "name": "Case of Computer Network",
+        "rating": 2800.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1442/D",
+        "name": "Sum",
+        "rating": 2800.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2115/D",
+        "name": "Gellyfish and Forget-Me-Not",
+        "rating": 2900.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/2127/F",
+        "name": "Hamed and AghaBalaSar",
+        "rating": 2800.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/1746/F",
+        "name": "Kazaee",
+        "rating": 2800.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/906/D",
+        "name": "Power Tower",
+        "rating": 2700.0,
+        "source": "Codeforces problemset (bổ sung)"
+      },
+      {
+        "url": "https://codeforces.com/problemset/problem/739/E",
+        "name": "Gosha is hunting",
+        "rating": 3000.0,
+        "source": "Codeforces problemset (bổ sung)"
+      }
+    ]
+  ],
+  "gap_fill_report": {
+    "2100 - 2299": {
+      "needed": 10,
+      "added": 10,
+      "names": [
+        "Ant colony",
+        "Circular RMQ",
+        "XOR and Favorite Number",
+        "Max Median",
+        "Blood Cousins",
+        "Magic Numbers",
+        "A and B and Lecture Rooms",
+        "Gerald and Giant Chess",
+        "Round Subset",
+        "Array Shrinking"
+      ]
+    },
+    "2500 - 2699": {
+      "needed": 18,
+      "added": 18,
+      "names": [
+        "The Sum of the k-th Powers",
+        "Beautiful numbers",
+        "Willem, Chtholly and Seniorious",
+        "Tanya and Password",
+        "Least Cost Bracket Sequence",
+        "Destiny",
+        "Mass Change Queries",
+        "Ivan and Burgers",
+        "Triple Attack",
+        "Permutation Blackhole",
+        "Bits And Pieces",
+        "Inversion SwapSort",
+        "Hacking Numbers (Hard Version)",
+        "Product Sum",
+        "Mike and Fish",
+        "Arpa’s overnight party and Mehrdad’s silent entering",
+        "Sign on Fence",
+        "Mocha and Diana (Hard Version)"
+      ]
+    },
+    "2700+": {
+      "needed": 17,
+      "added": 17,
+      "names": [
+        "LCIS",
+        "Vowels",
+        "Escape Through Leaf",
+        "Query Jungle",
+        "Arpa’s letter-marked tree and Mehrdad’s Dokhtar-kosh paths",
+        "Serega and Fun",
+        "Pudding Monsters",
+        "Points",
+        "Subset with Zero Sum",
+        "Kia Bakes a Cake",
+        "Case of Computer Network",
+        "Sum",
+        "Gellyfish and Forget-Me-Not",
+        "Hamed and AghaBalaSar",
+        "Kazaee",
+        "Power Tower",
+        "Gosha is hunting"
+      ]
+    }
+  }
+}

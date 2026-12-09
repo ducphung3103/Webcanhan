@@ -1,0 +1,56 @@
+{
+  "Brute Force": {
+    "Kiến thức": 5,
+    "Bài tập": 11
+  },
+  "DP - Greedy": {
+    "Kiến thức": 41,
+    "Tài liệu": 5,
+    "Bài tập": 124,
+    "Contest": 1
+  },
+  "Data Structure": {
+    "Kiến thức": 58,
+    "Tài liệu": 3,
+    "Bài tập": 147,
+    "Contest": 3
+  },
+  "Graph - Tree": {
+    "Kiến thức": 57,
+    "Tài liệu": 7,
+    "Bài tập": 143,
+    "Contest": 3
+  },
+  "Adhoc - Mathematic": {
+    "Kiến thức": 65,
+    "Tài liệu": 2,
+    "Bài tập": 100,
+    "Contest": 2
+  },
+  "String": {
+    "Kiến thức": 14,
+    "Tài liệu": 1,
+    "Bài tập": 36,
+    "Contest": 2
+  },
+  "Geometry": {
+    "Kiến thức": 15,
+    "Tài liệu": 1,
+    "Bài tập": 33
+  },
+  "Interactive - Output-only - Communicative": {
+    "Kiến thức": 3,
+    "Bài tập": 5
+  },
+  "Thể loại khác": {
+    "Kiến thức": 4,
+    "Tài liệu": 43,
+    "Contest": 38
+  },
+  "_totals": {
+    "original_occurrences": 325,
+    "original_unique": 267,
+    "added_problems": 332,
+    "records": 972
+  }
+}

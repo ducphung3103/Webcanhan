@@ -1,0 +1,83 @@
+{
+  "old_contest_id": 725880,
+  "new_contest_id": 726363,
+  "name": "Contest Vòng lặp và Mảng",
+  "duration_minutes": 120,
+  "old_contest_deleted": true,
+  "old_removed_from_group": true,
+  "new_added_to_group": true,
+  "name_edit_save_verified": true,
+  "source_statements_identical": [
+    {
+      "index": "A",
+      "sourceLength": 532,
+      "newLength": 532,
+      "identical": true
+    },
+    {
+      "index": "B",
+      "sourceLength": 381,
+      "newLength": 381,
+      "identical": true
+    },
+    {
+      "index": "C",
+      "sourceLength": 419,
+      "newLength": 419,
+      "identical": true
+    },
+    {
+      "index": "D",
+      "sourceLength": 490,
+      "newLength": 490,
+      "identical": true
+    },
+    {
+      "index": "E",
+      "sourceLength": 386,
+      "newLength": 386,
+      "identical": true
+    },
+    {
+      "index": "F",
+      "sourceLength": 560,
+      "newLength": 560,
+      "identical": true
+    }
+  ],
+  "statements_after_deletion": [
+    {
+      "index": "A",
+      "length": 532,
+      "available": true
+    },
+    {
+      "index": "B",
+      "length": 381,
+      "available": true
+    },
+    {
+      "index": "C",
+      "length": 419,
+      "available": true
+    },
+    {
+      "index": "D",
+      "length": 490,
+      "available": true
+    },
+    {
+      "index": "E",
+      "length": 386,
+      "available": true
+    },
+    {
+      "index": "F",
+      "length": 560,
+      "available": true
+    }
+  ],
+  "configuration_differences": [],
+  "gym_url": "https://codeforces.com/gym/726363",
+  "group_url": "https://codeforces.com/group/cHYZzIqli0/contest/726363"
+}

@@ -14,11 +14,12 @@ const state = {
     exercises: [],
     materials: [],
     roadmap_nodes: [],
+    knowledge_topics: [],
     accounts: {},
     projects: [],
     stats: {}
   },
-  activeTab: "schedule", // Default to the 7-Week Training Schedule!
+  activeTab: "daily", // Default to Daily Contest & Leo Rank (Elo)
   
   // Schedule Filters
   scheduleFilters: {
@@ -77,6 +78,7 @@ const el = {
   statSchedulePct: document.getElementById("stat-schedule-pct"),
   
   // Containers
+  dailyContainer: document.getElementById("daily-container"),
   scheduleContainer: document.getElementById("schedule-container"),
   ladder16Container: document.getElementById("ladder16-container"),
   hardContainer: document.getElementById("hard-container"),
@@ -103,13 +105,26 @@ async function initApp() {
 
   try {
     showSyncStatus("syncing", "Đang tải dữ liệu...");
-    const cacheBuster = `?_t=${Date.now()}`;
-    const res = await fetch(`./data/data.json${cacheBuster}`, {
-      cache: "no-store",
-      headers: { "Cache-Control": "no-cache", "Pragma": "no-cache" }
-    });
-    if (!res.ok) throw new Error(`HTTP error ${res.status}`);
-    const json = await res.json();
+    let json = null;
+    try {
+      const cacheBuster = `?_t=${Date.now()}`;
+      const res = await fetch(`./data/data.json${cacheBuster}`, {
+        cache: "no-store",
+        headers: { "Cache-Control": "no-cache", "Pragma": "no-cache" }
+      });
+      if (res.ok) {
+        json = await res.json();
+      }
+    } catch (fetchErr) {
+      console.warn("[App] fetch(data.json) failed, trying offline window.__CP_DATA__:", fetchErr);
+    }
+
+    if (!json && window.__CP_DATA__) {
+      json = window.__CP_DATA__;
+    }
+    if (!json) {
+      throw new Error("Không tìm thấy dữ liệu từ data.json hoặc data.js");
+    }
 
     state.data.schedule = json.schedule || [];
     state.data.ladder16 = json.ladder16 || [];
@@ -118,10 +133,11 @@ async function initApp() {
     state.data.exercises = json.exercises || [];
     state.data.materials = json.materials || [];
     state.data.roadmap_nodes = json.roadmap_nodes || [];
+    state.data.knowledge_topics = json.knowledge_topics || [];
     state.data.accounts = json.accounts || {};
     state.data.projects = json.projects || [];
     state.data.stats = json.stats || {};
-    state.dataSource = "static";
+    state.dataSource = window.location && window.location.protocol === "file:" ? "offline-bundle" : "static";
     showSyncStatus("live", "🟢 Dữ liệu Đã Cập Nhật");
 
     // Initialize local solved set
@@ -283,7 +299,7 @@ function setupEventListeners() {
 }
 
 function renderTabContent() {
-  const tabs = ["schedule", "ladder16", "hard", "tricks", "roadmap", "exercises", "stats"];
+  const tabs = ["daily", "schedule", "ladder16", "hard", "tricks", "roadmap", "exercises", "stats"];
   tabs.forEach(t => {
     const pane = document.getElementById(`tab-pane-${t}`);
     if (pane) {
@@ -291,7 +307,8 @@ function renderTabContent() {
     }
   });
 
-  if (state.activeTab === "schedule") renderSchedule();
+  if (state.activeTab === "daily") renderDailyContest();
+  else if (state.activeTab === "schedule") renderSchedule();
   else if (state.activeTab === "ladder16") renderLadder16();
   else if (state.activeTab === "hard") renderHardProblems();
   else if (state.activeTab === "tricks") renderTricks();
@@ -1070,21 +1087,36 @@ function renderExercises() {
     return true;
   });
 
+  if (state.filters.sortBy === "rating-desc") {
+    filtered.sort((a, b) => (b.rating || 0) - (a.rating || 0) || String(a.title || "").localeCompare(String(b.title || "")));
+  } else if (state.filters.sortBy === "rating-asc") {
+    filtered.sort((a, b) => (a.rating || 0) - (b.rating || 0) || String(a.title || "").localeCompare(String(b.title || "")));
+  } else if (state.filters.sortBy === "title") {
+    filtered.sort((a, b) => String(a.title || "").localeCompare(String(b.title || "")));
+  }
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / state.filters.pageSize));
+  if (state.filters.page > totalPages) state.filters.page = totalPages;
+
   if (el.problemCountText) {
-    el.problemCountText.textContent = `Hiển thị ${filtered.length} / ${exercises.length} bài tập.`;
+    el.problemCountText.textContent = `Hiển thị ${filtered.length} / ${exercises.length} bài tập (Trang ${state.filters.page}/${totalPages}).`;
   }
 
   const start = (state.filters.page - 1) * state.filters.pageSize;
   const pageItems = filtered.slice(start, start + state.filters.pageSize);
 
-  el.exercisesContainer.innerHTML = pageItems.map(p => `
-    <div class="glass-card rounded-xl p-4 border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+  el.exercisesContainer.innerHTML = pageItems.map((p, idx) => {
+    const key = p.id || p.url;
+    const isSolved = p.solved || state.solvedProblems.has(key);
+    const rank = getCfRank(p.rating || 1500);
+    return `
+    <div class="glass-card rounded-xl p-4 border ${isSolved ? 'border-emerald-500/40 bg-emerald-950/10' : 'border-slate-800'} hover:border-slate-700 transition-all flex flex-col justify-between">
       <div>
         <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-mono font-bold text-slate-400">${p.id || 'EX'}</span>
+          <span class="text-xs font-mono font-bold text-slate-400">#${start + idx + 1} &bull; ${p.id || 'EX'}</span>
           <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">${p.platform || 'CP'}</span>
         </div>
-        <h4 class="text-sm font-bold text-white mb-2 line-clamp-1">
+        <h4 class="text-sm font-bold text-white mb-2 line-clamp-2">
           <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-400 transition-colors">${p.title || p.url}</a>
         </h4>
         <div class="flex flex-wrap gap-1 mb-3">
@@ -1092,12 +1124,884 @@ function renderExercises() {
         </div>
       </div>
       <div class="pt-2 border-t border-slate-800/80 flex items-center justify-between text-xs">
-        <span class="text-amber-400 font-mono font-medium">${p.rating ? `Rating: ${p.rating}` : (p.difficulty || 'Normal')}</span>
-        ${p.solved ? '<span class="text-emerald-400 font-semibold">✅ Solved</span>' : '<span class="text-slate-500">Unsolved</span>'}
+        <span class="font-mono font-bold px-2 py-0.5 rounded" style="color:${rank.color}; background:${rank.bg}; border:1px solid ${rank.border}">
+          ${p.rating ? `Rating ${p.rating}` : (p.difficulty || 'Normal')}
+        </span>
+        <button onclick="toggleExerciseSolved('${String(key).replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-lg font-semibold transition-colors cursor-pointer ${isSolved ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'bg-slate-800 hover:bg-slate-700 text-slate-300'}">
+          ${isSolved ? '✅ Đã AC' : '⬜ Đánh dấu AC'}
+        </button>
       </div>
     </div>
-  `).join('');
+  `;
+  }).join('');
+
+  if (el.paginationContainer) {
+    if (totalPages <= 1) {
+      el.paginationContainer.innerHTML = "";
+    } else {
+      el.paginationContainer.innerHTML = `
+        <div class="flex items-center justify-center gap-2 flex-wrap">
+          <button onclick="setExercisePage(${state.filters.page - 1})" ${state.filters.page <= 1 ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-900 border border-slate-800 text-slate-300 disabled:opacity-40 hover:bg-slate-800 cursor-pointer">← Trước</button>
+          <span class="text-xs font-mono text-slate-400 px-3">Trang ${state.filters.page} / ${totalPages}</span>
+          <button onclick="setExercisePage(${state.filters.page + 1})" ${state.filters.page >= totalPages ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-900 border border-slate-800 text-slate-300 disabled:opacity-40 hover:bg-slate-800 cursor-pointer">Sau →</button>
+        </div>
+      `;
+    }
+  }
 }
+
+window.setExercisePage = function(page) {
+  state.filters.page = Math.max(1, page);
+  renderExercises();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
+window.toggleExerciseSolved = function(key) {
+  if (state.solvedProblems.has(key)) {
+    state.solvedProblems.delete(key);
+  } else {
+    state.solvedProblems.add(key);
+  }
+  localStorage.setItem("cp_solved_problems", JSON.stringify([...state.solvedProblems]));
+  renderExercises();
+};
+
+// ==========================================
+// 🎮 TAB 0: DAILY CONTEST & LEO RANK (ELO 800+)
+// ==========================================
+const ELO_STORAGE_KEY = "cp_elo_profile_v1";
+
+const CF_RANKS = [
+  { min: 3000, name: "Legendary Grandmaster", short: "LGM", color: "#ef4444", bg: "rgba(239,68,68,0.18)", border: "rgba(239,68,68,0.5)" },
+  { min: 2600, name: "International Grandmaster", short: "IGM", color: "#ef4444", bg: "rgba(239,68,68,0.15)", border: "rgba(239,68,68,0.4)" },
+  { min: 2400, name: "Grandmaster", short: "GM", color: "#f87171", bg: "rgba(248,113,113,0.15)", border: "rgba(248,113,113,0.4)" },
+  { min: 2300, name: "International Master", short: "IM", color: "#fb923c", bg: "rgba(251,146,60,0.15)", border: "rgba(251,146,60,0.4)" },
+  { min: 2100, name: "Master", short: "M", color: "#fbbf24", bg: "rgba(251,191,36,0.15)", border: "rgba(251,191,36,0.4)" },
+  { min: 1900, name: "Candidate Master", short: "CM", color: "#c084fc", bg: "rgba(192,132,252,0.15)", border: "rgba(192,132,252,0.4)" },
+  { min: 1600, name: "Expert", short: "EX", color: "#60a5fa", bg: "rgba(96,165,250,0.15)", border: "rgba(96,165,250,0.4)" },
+  { min: 1400, name: "Specialist", short: "SP", color: "#22d3ee", bg: "rgba(34,211,238,0.15)", border: "rgba(34,211,238,0.4)" },
+  { min: 1200, name: "Pupil", short: "PU", color: "#4ade80", bg: "rgba(74,222,128,0.15)", border: "rgba(74,222,128,0.4)" },
+  { min: 0,    name: "Newbie", short: "NB", color: "#94a3b8", bg: "rgba(148,163,184,0.15)", border: "rgba(148,163,184,0.35)" }
+];
+
+function getCfRank(rating) {
+  const r = Number(rating) || 800;
+  for (const tier of CF_RANKS) {
+    if (r >= tier.min) return tier;
+  }
+  return CF_RANKS[CF_RANKS.length - 1];
+}
+
+function getNextCfRank(rating) {
+  const r = Number(rating) || 800;
+  const asc = [...CF_RANKS].reverse();
+  for (const tier of asc) {
+    if (tier.min > r) return tier;
+  }
+  return null;
+}
+
+function getTodayDateStr() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, "0");
+  const d = String(now.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+function loadEloProfile() {
+  const raw = localStorage.getItem(ELO_STORAGE_KEY);
+  if (raw) {
+    try {
+      const parsed = JSON.parse(raw);
+      return {
+        elo: typeof parsed.elo === "number" ? parsed.elo : 800,
+        peakElo: typeof parsed.peakElo === "number" ? parsed.peakElo : 800,
+        streak: parsed.streak || 0,
+        lastContestDate: parsed.lastContestDate || null,
+        history: Array.isArray(parsed.history) ? parsed.history : [],
+        learnedKnowledge: Array.isArray(parsed.learnedKnowledge) ? parsed.learnedKnowledge : [],
+        displayName: parsed.displayName || "Deruck Phung",
+        cfHandle: parsed.cfHandle || "DeruckLoveNewTechnology",
+        targetRank: parsed.targetRank || 1900,
+        xp: typeof parsed.xp === "number" ? parsed.xp : 0,
+        claimedQuests: parsed.claimedQuests || {},
+        blindMode: Boolean(parsed.blindMode),
+        revealedHints: parsed.revealedHints || {},
+        cfLiveStats: parsed.cfLiveStats || null,
+        currentContest: parsed.currentContest || null,
+        settings: Object.assign({ count: 5, mode: "elo-scaled", onlyCodeforces: true }, parsed.settings || {})
+      };
+    } catch (e) {
+      console.warn("Invalid ELO profile in storage, resetting:", e);
+    }
+  }
+  return {
+    elo: 800,
+    peakElo: 800,
+    streak: 0,
+    lastContestDate: null,
+    history: [],
+    learnedKnowledge: [],
+    displayName: "Deruck Phung",
+    cfHandle: "DeruckLoveNewTechnology",
+    targetRank: 1900,
+    xp: 0,
+    claimedQuests: {},
+    blindMode: false,
+    revealedHints: {},
+    cfLiveStats: null,
+    currentContest: null,
+    settings: { count: 5, mode: "elo-scaled", onlyCodeforces: true }
+  };
+}
+
+function saveEloProfile(profile) {
+  localStorage.setItem(ELO_STORAGE_KEY, JSON.stringify(profile));
+}
+
+function seededRng(seedStr) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < seedStr.length; i++) {
+    h ^= seedStr.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return function() {
+    h += 0x6D2B79F5;
+    let t = Math.imul(h ^ (h >>> 15), 1 | h);
+    t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function getEligiblePool(onlyCodeforces) {
+  const nonProb = ["discuss.codechef", "youtube.com", "drive.google", "docs.google", "github.com", "notion.so", "wikipedia.org", "cp-algorithms.com", "vnoi.info/wiki", "usaco.guide"];
+  return (state.data.exercises || []).filter(ex => {
+    if (!ex.url) return false;
+    const u = ex.url.toLowerCase();
+    if (nonProb.some(bad => u.includes(bad))) return false;
+    if (onlyCodeforces && ex.platform !== "Codeforces") return false;
+    return (ex.rating || 0) >= 800;
+  });
+}
+
+function buildTargetRatings(elo, count, mode) {
+  const targets = [];
+  if (mode === "boss-hard") {
+    const minR = 1900;
+    const maxR = 2700;
+    for (let i = 0; i < count; i++) {
+      const r = count === 1 ? minR : minR + ((maxR - minR) * i) / (count - 1);
+      targets.push(Math.round(r / 100) * 100);
+    }
+    return targets;
+  }
+  if (mode === "open-ladder") {
+    const minR = 800;
+    const maxR = 2600;
+    for (let i = 0; i < count; i++) {
+      const r = count === 1 ? minR : minR + ((maxR - minR) * i) / (count - 1);
+      targets.push(Math.round(r / 100) * 100);
+    }
+    return targets;
+  }
+  // elo-scaled: gentle warm-up + steady climb + 1-2 hard stretch slots at the end
+  const base = Math.max(800, Math.round(elo / 100) * 100);
+  const startR = Math.max(800, base - 100);
+  const maxHard = Math.min(3200, base + 800);
+  for (let i = 0; i < count; i++) {
+    const t = count === 1 ? 0 : i / (count - 1);
+    // Curve slightly upward for the last 1-2 hard slots
+    const r = startR + (maxHard - startR) * Math.pow(t, 1.15);
+    targets.push(Math.min(3300, Math.round(r / 100) * 100));
+  }
+  return targets;
+}
+
+function generateDailyContest(profile, seedOffset = 0) {
+  const today = getTodayDateStr();
+  const { count, mode, onlyCodeforces } = profile.settings;
+  const pool = getEligiblePool(onlyCodeforces);
+  const rng = seededRng(`${today}|offset=${seedOffset}|mode=${mode}|cf=${onlyCodeforces}|n=${count}`);
+  const targets = buildTargetRatings(profile.elo, count, mode);
+
+  const usedUrls = new Set();
+  const picked = [];
+
+  for (const target of targets) {
+    let candidates = [];
+    // Prefer unsolved problems within ±100 of target first; if none, use full rated pool within ±100, then widen
+    for (let tol = 0; tol <= 200; tol += 100) {
+      candidates = pool.filter(p => !usedUrls.has(p.url) && !p.solved && !state.solvedProblems.has(p.id || p.url) && Math.abs((p.rating || 1500) - target) <= tol);
+      if (candidates.length > 0) break;
+    }
+    if (!candidates.length) {
+      for (let tol = 0; tol <= 1500; tol += 100) {
+        candidates = pool.filter(p => !usedUrls.has(p.url) && Math.abs((p.rating || 1500) - target) <= tol);
+        if (candidates.length > 0) break;
+      }
+    }
+    if (!candidates.length) {
+      candidates = pool.filter(p => !usedUrls.has(p.url));
+    }
+    if (!candidates.length) break;
+    const choice = candidates[Math.floor(rng() * candidates.length)];
+    usedUrls.add(choice.url);
+    picked.push({
+      id: choice.id || choice.url,
+      title: choice.title || choice.url,
+      url: choice.url,
+      platform: choice.platform || "CP",
+      rating: choice.rating || 1500,
+      tags: choice.tags || [],
+      status: "pending" // 'pending' | 'ac' | 'wa'
+    });
+  }
+
+  // Sort strictly Easy -> Hard (khó dần giống contest!)
+  picked.sort((a, b) => (a.rating || 0) - (b.rating || 0));
+
+  // Inject 1-2 new knowledge topics onto the hardest 1-2 problems of the day
+  const allTopics = state.data.knowledge_topics || [];
+  const learnedSet = new Set(profile.learnedKnowledge || []);
+  let candidateTopics = allTopics.filter(t => !learnedSet.has(t.topic_id));
+  if (candidateTopics.length < 2) candidateTopics = [...allTopics];
+  // Prefer intermediate/advanced topics (chapter >= 07) for hard contest problems
+  const advTopics = candidateTopics.filter(t => {
+    const ch = parseInt(String(t.topic_id || "0").split(".")[0], 10);
+    return !isNaN(ch) && ch >= 7;
+  });
+  const topicPool = advTopics.length >= 2 ? advTopics : candidateTopics;
+
+  const numKnowledgeSlots = picked.length >= 5 ? 2 : 1;
+  const chosenTopics = [];
+  const usedTopicIds = new Set();
+  for (let k = 0; k < numKnowledgeSlots && topicPool.length > 0; k++) {
+    const avail = topicPool.filter(t => !usedTopicIds.has(t.topic_id));
+    if (!avail.length) break;
+    const tChoice = avail[Math.floor(rng() * avail.length)];
+    usedTopicIds.add(tChoice.topic_id);
+    chosenTopics.push(tChoice);
+  }
+
+  // Attach chosen topics to the hardest 1-2 problems (end of sorted array)
+  for (let k = 0; k < chosenTopics.length; k++) {
+    const probIdx = picked.length - 1 - k;
+    if (probIdx < 0) break;
+    const topicObj = chosenTopics[k];
+    const topicProbs = (topicObj.problems || []).filter(tp => tp.url);
+    const hardTopicProb = topicProbs.find(tp => (tp.rating || 0) >= 1700) || topicProbs[0] || null;
+    picked[probIdx].knowledgeSpot = {
+      topic_id: topicObj.topic_id,
+      topic: topicObj.topic,
+      focus: hardTopicProb ? hardTopicProb.focus : "Nắm vững kỹ thuật cốt lõi và nhận diện dấu hiệu áp dụng trong bài khó.",
+      sampleId: hardTopicProb ? hardTopicProb.id : null,
+      sampleTitle: hardTopicProb ? hardTopicProb.title : null,
+      sampleUrl: hardTopicProb ? hardTopicProb.url : null,
+      sampleRating: hardTopicProb ? hardTopicProb.rating : null,
+      samplePlatform: hardTopicProb ? hardTopicProb.platform : null
+    };
+  }
+
+  return {
+    date: today,
+    seedOffset,
+    count: picked.length,
+    mode,
+    startedAt: Date.now(),
+    submitted: false,
+    problems: picked
+  };
+}
+
+function expectedScore(elo, problemRating) {
+  return 1 / (1 + Math.pow(10, (problemRating - elo) / 400));
+}
+
+function computeContestEloOutcome(currentElo, problems, historyCount) {
+  if (!problems || !problems.length) {
+    return { delta: 0, newElo: currentElo, performance: currentElo, solvedCount: 0 };
+  }
+  let actual = 0;
+  let expected = 0;
+  let solvedCount = 0;
+  for (const p of problems) {
+    const s = p.status === "ac" ? 1 : 0;
+    actual += s;
+    if (s === 1) solvedCount++;
+    expected += expectedScore(currentElo, p.rating || 1500);
+  }
+  const K = historyCount < 5 ? 80 : 56;
+  let delta = Math.round(K * (actual - expected));
+  // Bonus +15 if swept all problems in contest!
+  if (solvedCount === problems.length && problems.length >= 4) {
+    delta += 15;
+  }
+  const newElo = Math.max(400, currentElo + delta);
+
+  // Performance rating via binary search
+  let perf = currentElo;
+  const ratings = problems.map(p => p.rating || 1500);
+  if (solvedCount === 0) {
+    perf = Math.max(400, Math.min(...ratings) - 250);
+  } else if (solvedCount === problems.length) {
+    perf = Math.max(...ratings) + 250;
+  } else {
+    let lo = 400, hi = 3600;
+    for (let it = 0; it < 30; it++) {
+      const mid = (lo + hi) / 2;
+      const sumE = ratings.reduce((acc, r) => acc + expectedScore(mid, r), 0);
+      if (sumE < actual) lo = mid;
+      else hi = mid;
+    }
+    perf = Math.round((lo + hi) / 2);
+  }
+
+  return { delta: newElo - currentElo, newElo, performance: perf, solvedCount };
+}
+
+let dailyTimerInterval = null;
+
+function formatDuration(sec) {
+  const s = Math.max(0, Math.floor(sec));
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const rem = s % 60;
+  return [h, m, rem].map(v => String(v).padStart(2, "0")).join(":");
+}
+
+function buildEloChartSvg(profile) {
+  const points = [{ idx: 0, elo: 800, label: "Start" }];
+  profile.history.forEach((h, i) => {
+    points.push({ idx: i + 1, elo: h.eloAfter, label: h.date });
+  });
+
+  const W = 540, H = 170, padX = 36, padY = 20;
+  const elos = points.map(p => p.elo);
+  const minE = Math.min(700, ...elos) - 80;
+  const maxE = Math.max(1300, ...elos) + 80;
+  const spanE = Math.max(200, maxE - minE);
+
+  const coords = points.map((p, i) => {
+    const x = points.length === 1 ? W / 2 : padX + (i / (points.length - 1)) * (W - 2 * padX);
+    const y = H - padY - ((p.elo - minE) / spanE) * (H - 2 * padY);
+    return { x, y, ...p };
+  });
+
+  const polyPoints = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+  const bands = [
+    { r: 1200, c: "#4ade80", name: "Pupil 1200" },
+    { r: 1400, c: "#22d3ee", name: "Spec 1400" },
+    { r: 1600, c: "#60a5fa", name: "Expert 1600" },
+    { r: 1900, c: "#c084fc", name: "CM 1900" },
+    { r: 2100, c: "#fbbf24", name: "Master 2100" },
+    { r: 2400, c: "#f87171", name: "GM 2400" }
+  ].filter(b => b.r >= minE && b.r <= maxE);
+
+  return `
+    <svg viewBox="0 0 ${W} ${H}" class="w-full h-44 overflow-visible">
+      ${bands.map(b => {
+        const y = H - padY - ((b.r - minE) / spanE) * (H - 2 * padY);
+        return `
+          <line x1="${padX}" y1="${y.toFixed(1)}" x2="${W - padX}" y2="${y.toFixed(1)}" stroke="${b.c}" stroke-opacity="0.25" stroke-dasharray="4 4" />
+          <text x="${padX - 4}" y="${(y + 3).toFixed(1)}" text-anchor="end" fill="${b.c}" font-size="9" font-family="monospace">${b.r}</text>
+        `;
+      }).join("")}
+      ${coords.length > 1 ? `<polyline fill="none" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${polyPoints}" />` : ""}
+      ${coords.map(c => {
+        const tier = getCfRank(c.elo);
+        return `
+          <circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="4.5" fill="${tier.color}" stroke="#0b0f19" stroke-width="1.5">
+            <title>${c.label}: ${c.elo} (${tier.name})</title>
+          </circle>
+        `;
+      }).join("")}
+    </svg>
+  `;
+}
+
+function renderDailyContest() {
+  if (!el.dailyContainer) return;
+  if (!(state.data.exercises || []).length) {
+    el.dailyContainer.innerHTML = `<div class="text-center py-12 text-slate-500 font-mono">Đang tải dữ liệu bài tập...</div>`;
+    return;
+  }
+
+  const profile = loadEloProfile();
+  const today = getTodayDateStr();
+  const hasKnowledgeSpot = profile.currentContest && (profile.currentContest.problems || []).some(p => p.knowledgeSpot);
+  if (!profile.currentContest || profile.currentContest.date !== today || (!hasKnowledgeSpot && (state.data.knowledge_topics || []).length > 0)) {
+    const nextOffset = profile.currentContest && profile.currentContest.date === today ? profile.currentContest.seedOffset : 0;
+    profile.currentContest = generateDailyContest(profile, nextOffset);
+    saveEloProfile(profile);
+  }
+
+  const contest = profile.currentContest;
+  const rank = getCfRank(profile.elo);
+  const nextRank = getNextCfRank(profile.elo);
+  const prevTierMin = rank.min;
+  const nextTierMin = nextRank ? nextRank.min : 3200;
+  const progressPct = nextRank ? Math.min(100, Math.max(0, Math.round(((profile.elo - prevTierMin) / (nextTierMin - prevTierMin)) * 100))) : 100;
+
+  const preview = computeContestEloOutcome(profile.elo, contest.problems, profile.history.length);
+  const deltaSign = preview.delta >= 0 ? "+" : "";
+  const deltaColor = preview.delta > 0 ? "text-emerald-400" : (preview.delta < 0 ? "text-rose-400" : "text-slate-400");
+
+  // Personal Leaderboard sorted by Performance desc, then solvedCount desc
+  const leaderboard = [...profile.history].sort((a, b) => (b.performance - a.performance) || (b.solvedCount - a.solvedCount) || (b.delta - a.delta));
+  const bestPerf = leaderboard.length ? leaderboard[0].performance : profile.elo;
+
+  el.dailyContainer.innerHTML = `
+    <!-- Top Gamified Elo & Rank Banner -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-6">
+      <!-- Elo Profile Card -->
+      <div class="glass-card rounded-2xl p-5 border border-slate-800 lg:col-span-2">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black font-mono text-xl border shadow-lg" style="color:${rank.color}; background:${rank.bg}; border-color:${rank.border}">
+              ${rank.short}
+            </div>
+            <div>
+              <div class="text-xs font-mono text-slate-400">RANK CODEFORCES CÁ NHÂN</div>
+              <div class="text-2xl font-black tracking-tight flex items-center gap-2" style="color:${rank.color}">
+                ${rank.name}
+                <span class="text-white font-mono text-xl">(${profile.elo})</span>
+              </div>
+              <div class="text-xs text-slate-400 mt-0.5">
+                Khởi đầu: <span class="font-mono text-slate-300">800</span> &bull;
+                Đỉnh cao (Peak): <span class="font-mono text-amber-400 font-bold">${profile.peakElo}</span> &bull;
+                Chuỗi ngày: <span class="font-mono text-emerald-400 font-bold">🔥 ${profile.streak}</span>
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-3 py-1.5 rounded-xl text-xs font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">⭐ ${profile.xp || 0} XP</span>
+            <button onclick="openProfileModal()" class="game-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600/25 hover:bg-indigo-600/40 text-indigo-200 border border-indigo-500/40 cursor-pointer">⚙️ Cập nhật & Sync CF</button>
+            <button onclick="exportEloProfile()" class="game-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 cursor-pointer">💾 Sao lưu</button>
+            <button onclick="resetEloProfile()" class="game-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-950/60 hover:bg-rose-900/70 text-rose-300 border border-rose-800/60 cursor-pointer">↺ Reset 800</button>
+          </div>
+        </div>
+
+        <!-- Progress bar to next rank -->
+        <div class="mb-4">
+          <div class="flex justify-between text-xs font-mono mb-1.5">
+            <span class="text-slate-400">Tiến trình lên hạng tiếp theo</span>
+            <span style="color:${nextRank ? nextRank.color : '#ef4444'}">
+              ${nextRank ? `${nextRank.name} (${nextRank.min}) — còn ${nextRank.min - profile.elo} Elo` : '🏆 Đã chạm đỉnh Legendary Grandmaster!'}
+            </span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-slate-900 border border-slate-800 overflow-hidden">
+            <div class="h-full rounded-full transition-all duration-500" style="width:${progressPct}%; background:${rank.color}"></div>
+          </div>
+        </div>
+
+        <!-- Elo Chart -->
+        <div class="bg-slate-950/60 rounded-xl p-3 border border-slate-800/80">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400 mb-1">
+            <span>📈 Biểu đồ leo Rank (${profile.history.length} contest đã nộp)</span>
+            <span>Performance kỷ lục: <strong class="text-amber-400">${bestPerf}</strong></span>
+          </div>
+          ${buildEloChartSvg(profile)}
+        </div>
+      </div>
+
+      <!-- Rank Ladder Tiers Card -->
+      <div class="glass-card rounded-2xl p-5 border border-slate-800 flex flex-col justify-between">
+        <div>
+          <h3 class="text-sm font-bold text-white mb-3 flex items-center justify-between">
+            <span>🏅 Thang Rank Codeforces</span>
+            <span class="text-[11px] font-mono text-slate-400">Scale 800 → 3000+</span>
+          </h3>
+          <div class="space-y-1.5 max-h-64 overflow-y-auto pr-1">
+            ${CF_RANKS.map(tier => {
+              const isCurrent = tier.name === rank.name;
+              const unlocked = profile.peakElo >= tier.min;
+              return `
+                <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-mono border ${isCurrent ? 'bg-slate-800/90 border-indigo-500/60 shadow' : 'bg-slate-950/40 border-slate-800/60'}">
+                  <span class="flex items-center gap-2 font-semibold" style="color:${tier.color}">
+                    <span>${isCurrent ? '👉' : (unlocked ? '✅' : '🔒')}</span>
+                    <span>${tier.name}</span>
+                  </span>
+                  <span class="text-slate-400">${tier.min}+</span>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gamified Quests & Arcade Mode Selector -->
+    ${(() => {
+      const acCount = contest.problems.filter(p => p.status === "ac").length;
+      const hardKnowledgeDone = contest.problems.some(p => p.knowledgeSpot && (p.status === "ac" || (profile.learnedKnowledge || []).includes(p.knowledgeSpot.topic_id)));
+      const quests = [
+        { id: `q1-${today}`, title: "First Blood Hôm Nay", desc: "AC ít nhất 1 bài trong Contest", reward: 15, eloBonus: 5, done: acCount >= 1 },
+        { id: `q2-${today}`, title: "Thợ Săn Kiến Thức", desc: "AC hoặc học 1 bài 🧠 Kiến thức mới", reward: 25, eloBonus: 10, done: hardKnowledgeDone },
+        { id: `q3-${today}`, title: "Chiến Binh Bền Bỉ", desc: "Hoàn tất nộp Contest hôm nay", reward: 20, eloBonus: 8, done: Boolean(contest.submitted) }
+      ];
+      const badges = [
+        { icon: "🩸", name: "First Blood", ok: profile.history.length >= 1 },
+        { icon: "🔥", name: "Streak 3+", ok: profile.streak >= 3 },
+        { icon: "💚", name: "Pupil 1200", ok: profile.peakElo >= 1200 },
+        { icon: "🩵", name: "Spec 1400", ok: profile.peakElo >= 1400 },
+        { icon: "💙", name: "Expert 1600", ok: profile.peakElo >= 1600 },
+        { icon: "🧠", name: "Học 5+ Chủ đề", ok: (profile.learnedKnowledge || []).length >= 5 }
+      ];
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-6">
+          <div class="glass-card rounded-2xl p-5 border border-slate-800 lg:col-span-2">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-extrabold text-white flex items-center gap-2">🎯 Nhiệm Vụ Thử Thách Hôm Nay (Nhận +XP & +Elo Bonus)</h3>
+              <span class="text-[11px] font-mono text-slate-400">Handle: <strong class="text-amber-300">${profile.cfHandle}</strong></span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${quests.map(q => {
+                const claimed = Boolean((profile.claimedQuests || {})[q.id]);
+                return `
+                  <div class="p-3.5 rounded-xl bg-slate-950/70 border ${claimed ? 'border-emerald-500/40' : (q.done ? 'border-emerald-400 quest-ready' : 'border-slate-800')} flex flex-col justify-between gap-2.5">
+                    <div>
+                      <div class="text-xs font-bold text-white flex items-center justify-between">
+                        <span>${q.title}</span>
+                        <span class="text-[10px] font-mono text-amber-300">+${q.reward}XP / +${q.eloBonus}Elo</span>
+                      </div>
+                      <p class="text-[11px] text-slate-400 mt-1">${q.desc}</p>
+                    </div>
+                    <button onclick="claimDailyQuest('${q.id}', ${q.reward}, ${q.eloBonus})" ${!q.done || claimed ? 'disabled' : ''} class="game-btn w-full py-1.5 rounded-lg text-xs font-bold cursor-pointer ${claimed ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : (q.done ? 'bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow' : 'bg-slate-900 text-slate-500 border border-slate-800 opacity-60')}">
+                      ${claimed ? '✅ Đã nhận thưởng' : (q.done ? '🎁 Nhận Thưởng Ngay' : '⏳ Chưa đạt')}
+                    </button>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-5 border border-slate-800">
+            <h3 class="text-sm font-extrabold text-white mb-3">🏆 Huy Hiệu Thành Tựu</h3>
+            <div class="grid grid-cols-3 gap-2">
+              ${badges.map(b => `
+                <div class="p-2 rounded-xl text-center border ${b.ok ? 'bg-indigo-950/50 border-indigo-500/50 text-white' : 'bg-slate-950/50 border-slate-800/70 text-slate-500 opacity-60'}">
+                  <div class="text-lg">${b.icon}</div>
+                  <div class="text-[10px] font-mono font-semibold mt-0.5 truncate">${b.name}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+    })()}
+
+    <!-- Daily Contest Arena -->
+    <div class="glass-card rounded-2xl p-5 sm:p-6 border border-slate-800 mb-6">
+      <!-- Quick Arcade Mode Buttons Row -->
+      <div class="flex flex-wrap items-center gap-2 pb-4 mb-4 border-b border-slate-800/80">
+        <span class="text-xs font-mono text-slate-400 mr-1">🕹️ Chế độ chơi:</span>
+        <button onclick="selectArcadeMode(3, 'elo-scaled')" class="game-btn px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${profile.settings.count === 3 && profile.settings.mode === 'elo-scaled' ? 'bg-cyan-500/25 border-cyan-400 text-cyan-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">⚡ Speedrun (3 bài)</button>
+        <button onclick="selectArcadeMode(5, 'elo-scaled')" class="game-btn px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${profile.settings.count === 5 && profile.settings.mode === 'elo-scaled' ? 'bg-indigo-500/25 border-indigo-400 text-indigo-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">🎯 Standard Div.2 (5 bài)</button>
+        <button onclick="selectArcadeMode(8, 'open-ladder')" class="game-btn px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${profile.settings.count === 8 ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">🔥 Marathon (8 bài)</button>
+        <button onclick="selectArcadeMode(4, 'boss-hard')" class="game-btn px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${profile.settings.mode === 'boss-hard' ? 'bg-rose-500/25 border-rose-400 text-rose-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">🧠 Boss Kiến Thức (1900+)</button>
+        <button onclick="toggleBlindMode()" class="game-btn ml-auto px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${profile.blindMode ? 'bg-purple-600/30 border-purple-400 text-purple-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">
+          ${profile.blindMode ? '🙈 Blind Mode: BẬT (Giấu Tag/Rating)' : '👁️ Blind Mode: TẮT'}
+        </button>
+      </div>
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-800">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap mb-1">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-mono bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 font-bold">
+              📅 Daily Contest • ${contest.date} (Lần #${contest.seedOffset + 1})
+            </span>
+            <span id="daily-contest-timer" class="px-2.5 py-0.5 rounded-full text-xs font-mono bg-slate-900 text-amber-300 border border-slate-700">
+              ⏱️ ${formatDuration((Date.now() - contest.startedAt) / 1000)}
+            </span>
+            ${contest.submitted ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">✅ Đã nộp & tính Elo</span>' : ''}
+          </div>
+          <h2 class="text-xl font-extrabold text-white">Đề Thi Random Hôm Nay (Sắp Xếp Khó Dần A → ${String.fromCharCode(64 + contest.problems.length)})</h2>
+          <p class="text-xs text-slate-400 mt-1">
+            Dự kiến nếu nộp ngay: <span class="font-mono font-bold text-white">${preview.solvedCount}/${contest.problems.length} AC</span> &bull;
+            Performance: <span class="font-mono font-bold text-amber-400">${preview.performance}</span> &bull;
+            Biến động Elo: <span class="font-mono font-bold ${deltaColor}">${deltaSign}${preview.delta}</span>
+          </p>
+        </div>
+
+        <!-- Contest Controls -->
+        <div class="flex flex-wrap items-center gap-2">
+          <select onchange="updateDailySetting('count', Number(this.value))" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-slate-200 font-mono">
+            ${[4, 5, 6, 8].map(n => `<option value="${n}" ${profile.settings.count === n ? 'selected' : ''}>${n} bài / ngày</option>`).join("")}
+          </select>
+          <select onchange="updateDailySetting('mode', this.value)" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-slate-200 font-mono">
+            <option value="elo-scaled" ${profile.settings.mode === 'elo-scaled' ? 'selected' : ''}>Theo Elo hiện tại (${profile.elo})</option>
+            <option value="open-ladder" ${profile.settings.mode === 'open-ladder' ? 'selected' : ''}>Toàn dải (800 → 2600)</option>
+            <option value="boss-hard" ${profile.settings.mode === 'boss-hard' ? 'selected' : ''}>Boss Kiến Thức (1900+)</option>
+          </select>
+          <button onclick="updateDailySetting('onlyCodeforces', ${!profile.settings.onlyCodeforces})" class="px-3 py-2 rounded-xl text-xs font-mono border cursor-pointer ${profile.settings.onlyCodeforces ? 'bg-indigo-600/20 border-indigo-500/50 text-indigo-300' : 'bg-slate-900 border-slate-700 text-slate-300'}">
+            ${profile.settings.onlyCodeforces ? '🎯 Chỉ Codeforces' : '🌐 Mọi nền tảng'}
+          </button>
+          <button onclick="rerollDailyContest()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white border border-slate-600 cursor-pointer">
+            🎲 Random Contest Mới
+          </button>
+          <button onclick="submitDailyContest()" ${contest.submitted ? 'disabled' : ''} class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 disabled:opacity-40 text-white shadow-lg shadow-emerald-600/25 cursor-pointer">
+            🏁 Nộp Contest & Tính Elo
+          </button>
+        </div>
+      </div>
+
+      <!-- Contest Problems Table -->
+      ${(() => {
+        const spots = contest.problems.filter(p => p.knowledgeSpot).map((p, i) => ({ letter: String.fromCharCode(65 + contest.problems.indexOf(p)), ...p.knowledgeSpot }));
+        const totalTopics = (state.data.knowledge_topics || []).length || 95;
+        const learnedCount = (profile.learnedKnowledge || []).length;
+        if (!spots.length) return "";
+        return `
+          <div class="mt-4 mb-2 p-4 rounded-xl bg-gradient-to-r from-indigo-950/60 via-purple-950/40 to-slate-900/70 border border-indigo-500/30">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+              <div class="text-xs font-bold text-indigo-300 flex items-center gap-2">
+                <span>🧠 KIẾN THỨC MỚI HÔM NAY (CHÈN VÀO ${spots.length} BÀI KHÓ CUỐI CONTEST)</span>
+              </div>
+              <span class="text-[11px] font-mono text-purple-300">Đã tích lũy: <strong>${learnedCount} / ${totalTopics}</strong> chủ đề</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              ${spots.map(sp => {
+                const isLearned = (profile.learnedKnowledge || []).includes(sp.topic_id);
+                return `
+                  <div class="p-3 rounded-lg bg-slate-950/70 border ${isLearned ? 'border-emerald-500/40' : 'border-purple-500/30'} flex flex-col justify-between gap-2">
+                    <div>
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-bold text-white">Bài ${sp.letter}: <span class="text-purple-300">[${sp.topic_id}] ${sp.topic}</span></span>
+                      </div>
+                      <p class="text-[11px] text-slate-300 mt-1 leading-relaxed">💡 <strong>Trọng tâm:</strong> ${sp.focus}</p>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 pt-1 border-t border-slate-800/80">
+                      ${sp.sampleUrl ? `<a href="${sp.sampleUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-cyan-300 hover:underline truncate">📘 Bài mẫu: ${sp.sampleTitle}${sp.sampleRating ? ` (${sp.sampleRating})` : ''} ↗</a>` : '<span></span>'}
+                      <button onclick="toggleKnowledgeLearned('${sp.topic_id}')" class="px-2.5 py-1 rounded text-[11px] font-semibold shrink-0 cursor-pointer ${isLearned ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'bg-purple-600/25 hover:bg-purple-600/40 text-purple-200 border border-purple-500/40'}">
+                        ${isLearned ? '✅ Đã nắm' : '📖 Đánh dấu đã học'}
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      })()}
+      <div class="divide-y divide-slate-800/80 mt-2">
+        ${contest.problems.map((p, idx) => {
+          const letter = String.fromCharCode(65 + idx);
+          const pRank = getCfRank(p.rating);
+          const pExp = Math.round(expectedScore(profile.elo, p.rating) * 100);
+          const ks = p.knowledgeSpot;
+          return `
+            <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-start sm:items-center gap-3.5">
+                <div class="w-9 h-9 rounded-xl ${ks ? 'bg-purple-950/70 border-purple-500/50 text-purple-300' : 'bg-slate-900 border-slate-700 text-indigo-400'} border flex items-center justify-center font-mono font-black shrink-0">
+                  ${letter}
+                </div>
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-white hover:text-indigo-400 transition-colors">
+                      ${p.title}
+                    </a>
+                    <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">${p.platform}</span>
+                    ${(!profile.blindMode || (profile.revealedHints || {})[p.id]) ? `
+                      <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded" style="color:${pRank.color}; background:${pRank.bg}; border:1px solid ${pRank.border}">
+                        ${p.rating}
+                      </span>
+                      <span class="text-[11px] font-mono text-slate-500" title="Xác suất AC kỳ vọng ở Elo ${profile.elo}">(${pExp}% kỳ vọng)</span>
+                    ` : `<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-500 border border-slate-800">🔒 Blind Rating</span>`}
+                    ${ks ? `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/40">🧠 Kiến thức mới: ${ks.topic_id}</span>` : ''}
+                  </div>
+                  <div class="flex flex-wrap gap-1 mt-1">
+                    ${(!profile.blindMode || (profile.revealedHints || {})[p.id]) ? (p.tags || []).slice(0, 4).map(t => `<span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800">${t}</span>`).join("") : '<span class="text-[10px] text-slate-500 font-mono">🙈 Tag đang ẩn (bấm 💡 Mở Gợi ý để xem)</span>'}
+                  </div>
+                  ${ks ? `<div class="text-[11px] text-purple-200/90 mt-1.5 bg-purple-950/30 border border-purple-500/20 rounded-lg px-2.5 py-1">🧠 <strong>${ks.topic}</strong> — ${ks.focus}${ks.sampleUrl ? ` (<a href="${ks.sampleUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline">Bài mẫu luyện kèm: ${ks.sampleTitle} ↗</a>)` : ''}</div>` : ''}
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0 flex-wrap">
+                ${profile.blindMode && !(profile.revealedHints || {})[p.id] ? `<button onclick="revealProblemHint('${String(p.id).replace(/'/g, "\\'")}')" class="game-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-500/15 border border-amber-500/40 text-amber-300 cursor-pointer">💡 Gợi ý</button>` : ''}
+                ${!contest.submitted ? `<button onclick="rerollSingleProblem(${idx})" class="game-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 cursor-pointer" title="Đổi riêng bài này">🎲 Đổi bài</button>` : ''}
+                <button onclick="setDailyProblemStatus(${idx}, 'ac')" class="game-btn px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer transition-all ${p.status === 'ac' ? 'bg-emerald-500/25 border-emerald-500 text-emerald-300' : 'bg-slate-900 border-slate-700 text-slate-400 hover:text-white'}">
+                  ✅ AC
+                </button>
+                <button onclick="setDailyProblemStatus(${idx}, 'wa')" class="game-btn px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer transition-all ${p.status === 'wa' ? 'bg-rose-500/25 border-rose-500 text-rose-300' : 'bg-slate-900 border-slate-700 text-slate-400 hover:text-white'}">
+                  ❌ Chưa AC
+                </button>
+                <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="game-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600/20 hover:bg-indigo-600/40 text-indigo-300 border border-indigo-500/40">
+                  Mở đề ↗
+                </a>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    </div>
+
+    <!-- Personal Leaderboard (Competing Against Yourself) -->
+    <div class="glass-card rounded-2xl p-5 sm:p-6 border border-slate-800">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <h3 class="text-lg font-extrabold text-white">🏆 Bảng Xếp Hạng Với Chính Bản Thân (Hall of Fame)</h3>
+          <p class="text-xs text-slate-400">So sánh phong độ (Performance Rating), số bài AC và mức tăng Elo qua từng ngày luyện tập.</p>
+        </div>
+        <span class="text-xs font-mono text-slate-400">${leaderboard.length} phiên đấu</span>
+      </div>
+
+      ${leaderboard.length === 0 ? `
+        <div class="text-center py-8 bg-slate-950/50 rounded-xl border border-dashed border-slate-800 text-slate-400 text-sm">
+          Chưa có phiên contest nào được nộp. Hãy giải các bài ở trên, bấm <strong>✅ AC</strong> và nhấn <strong>🏁 Nộp Contest & Tính Elo</strong> để ghi danh lên bảng xếp hạng của chính bạn!
+        </div>
+      ` : `
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs font-mono">
+            <thead class="text-slate-400 border-b border-slate-800">
+              <tr>
+                <th class="py-2.5 px-3">Hạng</th>
+                <th class="py-2.5 px-3">Ngày</th>
+                <th class="py-2.5 px-3">Kết quả</th>
+                <th class="py-2.5 px-3">Performance</th>
+                <th class="py-2.5 px-3">Elo Trước → Sau</th>
+                <th class="py-2.5 px-3">Thời gian</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/60">
+              ${leaderboard.map((h, i) => {
+                const medal = i === 0 ? "🥇" : (i === 1 ? "🥈" : (i === 2 ? "🥉" : `#${i + 1}`));
+                const pRank = getCfRank(h.performance);
+                const afterRank = getCfRank(h.eloAfter);
+                const dSign = h.delta >= 0 ? "+" : "";
+                const dCol = h.delta > 0 ? "text-emerald-400" : (h.delta < 0 ? "text-rose-400" : "text-slate-400");
+                return `
+                  <tr class="hover:bg-slate-900/50">
+                    <td class="py-2.5 px-3 font-bold text-white">${medal}</td>
+                    <td class="py-2.5 px-3 text-slate-300">${h.date}</td>
+                    <td class="py-2.5 px-3 text-white font-semibold">${h.solvedCount} / ${h.totalProblems} AC</td>
+                    <td class="py-2.5 px-3 font-bold" style="color:${pRank.color}">${h.performance} (${pRank.short})</td>
+                    <td class="py-2.5 px-3">
+                      <span class="text-slate-400">${h.eloBefore}</span> →
+                      <span class="font-bold" style="color:${afterRank.color}">${h.eloAfter}</span>
+                      <span class="${dCol} ml-1">(${dSign}${h.delta})</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-slate-400">${formatDuration(h.durationSec || 0)}</td>
+                  </tr>
+                `;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+      `}
+    </div>
+  `;
+
+  if (dailyTimerInterval) clearInterval(dailyTimerInterval);
+  if (!contest.submitted) {
+    dailyTimerInterval = setInterval(() => {
+      const timerEl = document.getElementById("daily-contest-timer");
+      if (timerEl) {
+        timerEl.textContent = `⏱️ ${formatDuration((Date.now() - contest.startedAt) / 1000)}`;
+      }
+    }, 1000);
+  }
+}
+
+window.setDailyProblemStatus = function(idx, newStatus) {
+  const profile = loadEloProfile();
+  if (!profile.currentContest || profile.currentContest.submitted) return;
+  const prob = profile.currentContest.problems[idx];
+  if (!prob) return;
+  prob.status = prob.status === newStatus ? "pending" : newStatus;
+  if (prob.status === "ac") {
+    state.solvedProblems.add(prob.id || prob.url);
+    localStorage.setItem("cp_solved_problems", JSON.stringify([...state.solvedProblems]));
+  }
+  saveEloProfile(profile);
+  renderDailyContest();
+};
+
+window.updateDailySetting = function(key, val) {
+  const profile = loadEloProfile();
+  profile.settings[key] = val;
+  profile.currentContest = generateDailyContest(profile, (profile.currentContest?.seedOffset || 0) + 1);
+  saveEloProfile(profile);
+  renderDailyContest();
+};
+
+window.rerollDailyContest = function() {
+  const profile = loadEloProfile();
+  const nextOffset = (profile.currentContest?.seedOffset || 0) + 1;
+  profile.currentContest = generateDailyContest(profile, nextOffset);
+  saveEloProfile(profile);
+  renderDailyContest();
+  showToast("🎲 Đã random bộ đề contest mới (khó dần)!");
+};
+
+window.submitDailyContest = function() {
+  const profile = loadEloProfile();
+  const contest = profile.currentContest;
+  if (!contest || contest.submitted) return;
+
+  const outcome = computeContestEloOutcome(profile.elo, contest.problems, profile.history.length);
+  const durationSec = Math.round((Date.now() - contest.startedAt) / 1000);
+  const today = getTodayDateStr();
+
+  if (profile.lastContestDate !== today) {
+    const yesterday = new Date();
+    yesterday.setDate(yesterday.getDate() - 1);
+    const yStr = `${yesterday.getFullYear()}-${String(yesterday.getMonth() + 1).padStart(2, "0")}-${String(yesterday.getDate()).padStart(2, "0")}`;
+    profile.streak = (profile.lastContestDate === yStr) ? profile.streak + 1 : 1;
+    profile.lastContestDate = today;
+  }
+
+  profile.history.push({
+    id: `${today}-${Date.now()}`,
+    date: today,
+    mode: contest.mode,
+    solvedCount: outcome.solvedCount,
+    totalProblems: contest.problems.length,
+    eloBefore: profile.elo,
+    eloAfter: outcome.newElo,
+    delta: outcome.delta,
+    performance: outcome.performance,
+    durationSec
+  });
+
+  profile.elo = outcome.newElo;
+  profile.peakElo = Math.max(profile.peakElo, outcome.newElo);
+  contest.submitted = true;
+  saveEloProfile(profile);
+  renderDailyContest();
+
+  const dSign = outcome.delta >= 0 ? "+" : "";
+  showToast(`🏁 Đã nộp! Elo: ${outcome.newElo} (${dSign}${outcome.delta}) | Perf: ${outcome.performance}`);
+};
+
+window.exportEloProfile = function() {
+  const profile = loadEloProfile();
+  const blob = new Blob([JSON.stringify(profile, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `cp_elo_backup_${getTodayDateStr()}.json`;
+  a.click();
+  showToast("💾 Đã tải xuống file sao lưu Elo!");
+};
+
+window.toggleKnowledgeLearned = function(topicId) {
+  const profile = loadEloProfile();
+  const list = profile.learnedKnowledge || [];
+  const idx = list.indexOf(topicId);
+  if (idx >= 0) {
+    list.splice(idx, 1);
+  } else {
+    list.push(topicId);
+    showToast(`🧠 Đã đánh dấu nắm vững chủ đề ${topicId}!`);
+  }
+  profile.learnedKnowledge = list;
+  saveEloProfile(profile);
+  renderDailyContest();
+};
+
+window.resetEloProfile = function() {
+  if (!confirm("Bạn có chắc muốn reset Elo về 800 và xóa lịch sử bảng xếp hạng?")) return;
+  localStorage.removeItem(ELO_STORAGE_KEY);
+  renderDailyContest();
+  showToast("↺ Đã reset Elo về 800 (Newbie)!");
+};
 
 // ==========================================
 // 📊 TAB 7: STATS (EXISTING)
@@ -1125,6 +2029,197 @@ function renderStats() {
     </div>
   `;
 }
+
+window.selectArcadeMode = function(count, mode) {
+  const profile = loadEloProfile();
+  profile.settings.count = count;
+  profile.settings.mode = mode;
+  profile.currentContest = generateDailyContest(profile, (profile.currentContest?.seedOffset || 0) + 1);
+  saveEloProfile(profile);
+  renderDailyContest();
+  showToast(`🕹️ Đã chuyển sang chế độ ${mode === 'boss-hard' ? 'Boss Kiến Thức (1900+)' : `${count} bài`}!`);
+};
+
+window.toggleBlindMode = function() {
+  const profile = loadEloProfile();
+  profile.blindMode = !profile.blindMode;
+  saveEloProfile(profile);
+  renderDailyContest();
+  showToast(profile.blindMode ? "🙈 Đã bật Blind Mode (giấu Tag & Rating)!" : "👁️ Đã tắt Blind Mode!");
+};
+
+window.revealProblemHint = function(probId) {
+  const profile = loadEloProfile();
+  profile.revealedHints = profile.revealedHints || {};
+  profile.revealedHints[probId] = true;
+  saveEloProfile(profile);
+  renderDailyContest();
+};
+
+window.rerollSingleProblem = function(idx) {
+  const profile = loadEloProfile();
+  const contest = profile.currentContest;
+  if (!contest || contest.submitted || !contest.problems[idx]) return;
+  const oldProb = contest.problems[idx];
+  const usedUrls = new Set(contest.problems.map(p => p.url));
+  const pool = getEligiblePool(profile.settings.onlyCodeforces);
+  let candidates = pool.filter(p => !usedUrls.has(p.url) && Math.abs((p.rating || 1500) - (oldProb.rating || 1500)) <= 100);
+  if (!candidates.length) candidates = pool.filter(p => !usedUrls.has(p.url));
+  if (!candidates.length) return;
+  const pick = candidates[Math.floor(Math.random() * candidates.length)];
+  contest.problems[idx] = {
+    id: pick.id || pick.url,
+    title: pick.title || pick.url,
+    url: pick.url,
+    platform: pick.platform || "CP",
+    rating: pick.rating || 1500,
+    tags: pick.tags || [],
+    status: "pending",
+    knowledgeSpot: oldProb.knowledgeSpot || null
+  };
+  contest.problems.sort((a, b) => (a.rating || 0) - (b.rating || 0));
+  saveEloProfile(profile);
+  renderDailyContest();
+  showToast(`🎲 Đã đổi bài mới thay cho ${oldProb.title}!`);
+};
+
+window.claimDailyQuest = function(questId, xpReward, eloBonus) {
+  const profile = loadEloProfile();
+  profile.claimedQuests = profile.claimedQuests || {};
+  if (profile.claimedQuests[questId]) return;
+  profile.claimedQuests[questId] = true;
+  profile.xp = (profile.xp || 0) + xpReward;
+  profile.elo = Math.max(400, profile.elo + eloBonus);
+  profile.peakElo = Math.max(profile.peakElo, profile.elo);
+  saveEloProfile(profile);
+  renderDailyContest();
+  showToast(`🎁 Nhận thưởng thành công: +${xpReward} XP & +${eloBonus} Elo!`);
+};
+
+window.openProfileModal = function() {
+  const modal = document.getElementById("profile-modal");
+  if (!modal) return;
+  const profile = loadEloProfile();
+  const nameEl = document.getElementById("cfg-display-name");
+  const handleEl = document.getElementById("cfg-cf-handle");
+  const targetEl = document.getElementById("cfg-target-rank");
+  const eloEl = document.getElementById("cfg-elo-input");
+  const resEl = document.getElementById("cf-sync-result");
+  if (nameEl) nameEl.value = profile.displayName || "Deruck Phung";
+  if (handleEl) handleEl.value = profile.cfHandle || "DeruckLoveNewTechnology";
+  if (targetEl) targetEl.value = String(profile.targetRank || 1900);
+  if (eloEl) eloEl.value = String(profile.elo || 800);
+  if (resEl) resEl.textContent = profile.cfLiveStats ? `Lần sync gần nhất: ${profile.cfLiveStats.handle} (CF Rating: ${profile.cfLiveStats.rating}, Max: ${profile.cfLiveStats.maxRating})` : "";
+  modal.classList.remove("hidden");
+  modal.classList.add("flex");
+};
+
+window.closeProfileModal = function() {
+  const modal = document.getElementById("profile-modal");
+  if (!modal) return;
+  modal.classList.add("hidden");
+  modal.classList.remove("flex");
+};
+
+window.saveProfileModal = function() {
+  const profile = loadEloProfile();
+  const nameEl = document.getElementById("cfg-display-name");
+  const handleEl = document.getElementById("cfg-cf-handle");
+  const targetEl = document.getElementById("cfg-target-rank");
+  const eloEl = document.getElementById("cfg-elo-input");
+  if (nameEl && nameEl.value.trim()) profile.displayName = nameEl.value.trim();
+  if (handleEl && handleEl.value.trim()) profile.cfHandle = handleEl.value.trim();
+  if (targetEl) profile.targetRank = Number(targetEl.value) || 1900;
+  if (eloEl && !isNaN(Number(eloEl.value))) {
+    profile.elo = Math.max(400, Number(eloEl.value));
+    profile.peakElo = Math.max(profile.peakElo, profile.elo);
+  }
+  saveEloProfile(profile);
+  closeProfileModal();
+  renderDailyContest();
+  showToast("✅ Đã lưu thông tin cá nhân mới!");
+};
+
+window.syncCodeforcesLive = async function() {
+  const handleEl = document.getElementById("cfg-cf-handle");
+  const resEl = document.getElementById("cf-sync-result");
+  const btn = document.getElementById("btn-sync-cf");
+  const handle = (handleEl ? handleEl.value.trim() : "") || "DeruckLoveNewTechnology";
+  if (btn) btn.disabled = true;
+  if (resEl) resEl.textContent = `⏳ Đang đồng bộ Codeforces API cho ${handle}...`;
+  try {
+    const [infoRes, subRes] = await Promise.all([
+      fetch(`https://codeforces.com/api/user.info?handles=${encodeURIComponent(handle)}`),
+      fetch(`https://codeforces.com/api/user.status?handle=${encodeURIComponent(handle)}&from=1&count=300`)
+    ]);
+    const infoJson = await infoRes.json();
+    const subJson = await subRes.json();
+    if (infoJson.status !== "OK") throw new Error(infoJson.comment || "Không tìm thấy handle Codeforces");
+    const user = infoJson.result[0];
+    const profile = loadEloProfile();
+    profile.cfHandle = user.handle || handle;
+    profile.cfLiveStats = {
+      handle: user.handle,
+      rating: user.rating || 0,
+      maxRating: user.maxRating || 0,
+      rank: user.rank || "unrated",
+      syncedAt: new Date().toISOString()
+    };
+
+    let newlyMarked = 0;
+    if (subJson.status === "OK" && Array.isArray(subJson.result)) {
+      const acSet = new Set();
+      subJson.result.forEach(s => {
+        if (s.verdict === "OK" && s.problem && s.problem.contestId && s.problem.index) {
+          acSet.add(`CF-${s.problem.contestId}${s.problem.index}`);
+          acSet.add(`${s.problem.contestId}/${s.problem.index}`);
+        }
+      });
+      if (profile.currentContest && !profile.currentContest.submitted) {
+        profile.currentContest.problems.forEach(p => {
+          const matched = acSet.has(p.id) || [...acSet].some(k => k.includes("/") && (p.url || "").includes(k));
+          if (matched && p.status !== "ac") {
+            p.status = "ac";
+            newlyMarked++;
+          }
+        });
+      }
+      if (el.statSolvedCf && acSet.size > 0) {
+        el.statSolvedCf.textContent = `${Math.max(Number(el.statSolvedCf.textContent) || 615, acSet.size / 2)}`;
+      }
+    }
+
+    saveEloProfile(profile);
+    if (resEl) resEl.textContent = `✅ Sync OK: ${user.handle} | Rating: ${user.rating || "Unrated"} (Max: ${user.maxRating || 0}) | Tự động chấm ${newlyMarked} bài AC!`;
+    renderDailyContest();
+    showToast(`⚡ Đã đồng bộ Codeforces (${user.handle})!`);
+  } catch (err) {
+    console.error("CF Sync failed:", err);
+    if (resEl) resEl.textContent = `❌ Lỗi sync: ${err.message}`;
+    showToast(`❌ Lỗi đồng bộ CF: ${err.message}`, "error");
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+};
+
+window.importEloProfile = function(event) {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(String(reader.result));
+      if (typeof parsed.elo !== "number") throw new Error("File JSON không hợp lệ");
+      localStorage.setItem(ELO_STORAGE_KEY, JSON.stringify(parsed));
+      closeProfileModal();
+      renderDailyContest();
+      showToast("📥 Đã khôi phục dữ liệu Elo & Bảng xếp hạng thành công!");
+    } catch (err) {
+      showToast(`❌ Lỗi nhập JSON: ${err.message}`, "error");
+    }
+  };
+  reader.readAsText(file);
+};
 
 // Start application
 document.addEventListener("DOMContentLoaded", initApp);

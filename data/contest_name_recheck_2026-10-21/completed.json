@@ -1,0 +1,35 @@
+{
+  "verified": true,
+  "checked": 30,
+  "corrected": 3,
+  "changes": [
+    {
+      "id": "638465",
+      "field": "russianName",
+      "before": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Thaacute;p",
+      "after": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Tháp",
+      "problems": 1,
+      "all_other_fields_unchanged": true
+    },
+    {
+      "id": "638243",
+      "field": "russianName",
+      "before": "Học trograve; con rugrave;a",
+      "after": "Học trò con rùa",
+      "problems": 8,
+      "all_other_fields_unchanged": true
+    },
+    {
+      "id": "581110",
+      "field": "russianName",
+      "before": "HSG Tỉnh Đồng Nai (bảng khocirc;ng chuyecirc;n)",
+      "after": "HSG Tỉnh Đồng Nai (bảng không chuyên)",
+      "problems": 5,
+      "all_other_fields_unchanged": true
+    }
+  ],
+  "primary_names_and_membership_unchanged": true,
+  "final_names_checked": 30,
+  "remaining_detected_encoding_errors": [],
+  "final_read_errors": []
+}

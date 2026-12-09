@@ -1,0 +1,1563 @@
+{
+  "checked": "2026-10-19",
+  "problems": {
+    "CSES-1646": {
+      "name": "Static Range Sum Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 46448
+    },
+    "CSES-1652": {
+      "name": "Forest Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 25398
+    },
+    "CF-433B": {
+      "name": "Kuriyama Mirai's Stones",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dp",
+        "implementation",
+        "sortings"
+      ],
+      "rating": 1200,
+      "solved_count": 58600
+    },
+    "CF-1398C": {
+      "name": "Good Subarrays",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "dp",
+        "math"
+      ],
+      "rating": 1600,
+      "solved_count": 40685
+    },
+    "VNOI-qmax": {
+      "name": "Giá trị lớn nhất",
+      "source": "https://oj.vnoi.info/problem/qmax",
+      "status": "official_page",
+      "checked": "2026-10-19",
+      "editorial_url": "https://oj.vnoi.info/problem/qmax/editorial"
+    },
+    "DMOJ-dmopc14c2p4": {
+      "name": "DMOPC '14 Contest 2 P4 - Deforestation",
+      "source": "https://dmoj.ca/contest/dmopc14c2",
+      "checked": "2026-10-19",
+      "status": "indexed_official_page",
+      "reason": "Name/ID confirmed in web-indexed official page; direct page access was blocked or unavailable."
+    },
+    "CSES-1640": {
+      "name": "Sum of Two Values",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 60163
+    },
+    "CF-279B": {
+      "name": "Books",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "brute force",
+        "implementation",
+        "two pointers"
+      ],
+      "rating": 1400,
+      "solved_count": 81325
+    },
+    "CF-676C": {
+      "name": "Vasya and String",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "dp",
+        "strings",
+        "two pointers"
+      ],
+      "rating": 1500,
+      "solved_count": 24072
+    },
+    "CSES-1660": {
+      "name": "Subarray Sums I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 35712
+    },
+    "CF-381A": {
+      "name": "Sereja and Dima",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "greedy",
+        "implementation",
+        "two pointers"
+      ],
+      "rating": 800,
+      "solved_count": 97170
+    },
+    "CF-706B": {
+      "name": "Interesting drink",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "dp",
+        "implementation"
+      ],
+      "rating": 1100,
+      "solved_count": 92701
+    },
+    "CSES-1620": {
+      "name": "Factory Machines",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 34599
+    },
+    "CF-1118D2": {
+      "name": "Coffee and Coursework (Hard Version)",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "greedy"
+      ],
+      "rating": 1700,
+      "solved_count": 7025
+    },
+    "CF-230B": {
+      "name": "T-primes",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "rating": 1300,
+      "solved_count": 102578
+    },
+    "CSES-1081": {
+      "name": "Common Divisors",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 17374
+    },
+    "CSES-1095": {
+      "name": "Exponentiation",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 29472
+    },
+    "CSES-1645": {
+      "name": "Nearest Smaller Values",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 26922
+    },
+    "VNOI-c11pairs": {
+      "name": "Đếm cặp",
+      "source": "https://oj.vnoi.info/problem/c11pairs",
+      "status": "official_page",
+      "checked": "2026-10-19",
+      "editorial_url": "https://oj.vnoi.info/problem/c11pairs/editorial"
+    },
+    "CSES-1676": {
+      "name": "Road Construction",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 23797
+    },
+    "CF-25D": {
+      "name": "Roads not only in Berland",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "rating": 1900,
+      "solved_count": 17143
+    },
+    "VNOI-ioibin": {
+      "name": "Các thùng nước",
+      "source": "https://oj.vnoi.info/problem/ioibin",
+      "status": "official_page",
+      "checked": "2026-10-19",
+      "editorial_url": "https://oj.vnoi.info/problem/ioibin/editorial"
+    },
+    "CSES-1633": {
+      "name": "Dice Combinations",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 94891
+    },
+    "CSES-1158": {
+      "name": "Book Shop",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 59997
+    },
+    "CSES-1145": {
+      "name": "Increasing Subsequence",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 34511
+    },
+    "VNOI-qbstr": {
+      "name": "Xâu con chung dài nhất",
+      "source": "https://oj.vnoi.info/problem/qbstr",
+      "status": "official_page",
+      "checked": "2026-10-19",
+      "editorial_url": "https://oj.vnoi.info/problem/qbstr/editorial"
+    },
+    "CSES-1192": {
+      "name": "Counting Rooms",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 66203
+    },
+    "CSES-1667": {
+      "name": "Message Route",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 50308
+    },
+    "CSES-1679": {
+      "name": "Course Schedule",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 27992
+    },
+    "CF-500A": {
+      "name": "New Year Transportation",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "implementation"
+      ],
+      "rating": 1000,
+      "solved_count": 65916
+    },
+    "CSES-1753": {
+      "name": "String Matching",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 14058
+    },
+    "CF-1200E": {
+      "name": "Compress Words",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "brute force",
+        "hashing",
+        "implementation",
+        "string suffix structures",
+        "strings"
+      ],
+      "rating": 2000,
+      "solved_count": 10244
+    },
+    "CSES-1688": {
+      "name": "Company Queries II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 20843
+    },
+    "CSES-1671": {
+      "name": "Shortest Routes I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 41682
+    },
+    "CF-20C": {
+      "name": "Dijkstra?",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ],
+      "rating": 1900,
+      "solved_count": 51301
+    },
+    "CSES-1195": {
+      "name": "Flight Discount",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 27756
+    },
+    "CSES-1675": {
+      "name": "Road Reparation",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 21847
+    },
+    "CSES-1682": {
+      "name": "Flight Routes Check",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 18912
+    },
+    "CF-427C": {
+      "name": "Checkposts",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "two pointers"
+      ],
+      "rating": 1700,
+      "solved_count": 18233
+    },
+    "CF-118E": {
+      "name": "Bertown roads",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ],
+      "rating": 2000,
+      "solved_count": 9372
+    },
+    "CSES-1649": {
+      "name": "Dynamic Range Minimum Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 29979
+    },
+    "CSES-1651": {
+      "name": "Range Update Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 24779
+    },
+    "CSES-1735": {
+      "name": "Range Updates and Sums",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 7503
+    },
+    "CF-339D": {
+      "name": "Xenia and Bit Operations",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "trees"
+      ],
+      "rating": 1700,
+      "solved_count": 35112
+    },
+    "VNOI-qmax2": {
+      "name": "Giá trị lớn nhất ver2",
+      "source": "https://oj.vnoi.info/problem/qmax2",
+      "status": "official_page",
+      "checked": "2026-10-19",
+      "editorial_url": "https://oj.vnoi.info/problem/qmax2/editorial"
+    },
+    "DMOJ-dmopc15c1p6": {
+      "name": "DMOPC '15 Contest 1 P6 - Lelei and Contest",
+      "source": "https://dmoj.ca/problem/dmopc15c1p6",
+      "checked": "2026-10-19",
+      "status": "indexed_official_page",
+      "reason": "Name/ID confirmed in web-indexed official page; direct page access was blocked or unavailable.",
+      "editorial_url": "https://dmoj.ca/problem/dmopc15c1p6/editorial"
+    },
+    "CSES-1137": {
+      "name": "Subtree Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 13957
+    },
+    "CSES-1133": {
+      "name": "Tree Distances II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 19872
+    },
+    "CF-1187E": {
+      "name": "Tree Painting",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "rating": 2100,
+      "solved_count": 12821
+    },
+    "CF-600E": {
+      "name": "Lomsat gelral",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "trees"
+      ],
+      "rating": 2300,
+      "solved_count": 20084
+    },
+    "CSES-2220": {
+      "name": "Counting Numbers",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 14143
+    },
+    "CF-1036C": {
+      "name": "Classy Numbers",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "combinatorics",
+        "dp"
+      ],
+      "rating": 1900,
+      "solved_count": 14946
+    },
+    "CSES-1097": {
+      "name": "Removal Game",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 26914
+    },
+    "CF-165E": {
+      "name": "Compatible Numbers",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ],
+      "rating": 2200,
+      "solved_count": 10439
+    },
+    "CSES-1098": {
+      "name": "Nim Game II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 4524
+    },
+    "CSES-1715": {
+      "name": "Creating Strings II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 10513
+    },
+    "CF-86D": {
+      "name": "Powerful array",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "implementation",
+        "math",
+        "two pointers"
+      ],
+      "rating": 2200,
+      "solved_count": 18252
+    },
+    "SPOJ-COT2": {
+      "name": "Count on a tree II",
+      "source": "https://www.spoj.com/ranks/COT2/",
+      "checked": "2026-10-19",
+      "status": "indexed_official_page",
+      "reason": "Name/ID confirmed in web-indexed official page; direct page access was blocked or unavailable."
+    },
+    "CSES-2134": {
+      "name": "Path Queries II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 4753
+    },
+    "CF-343D": {
+      "name": "Water Tree",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ],
+      "rating": 2100,
+      "solved_count": 7538
+    },
+    "CSES-2079": {
+      "name": "Finding a Centroid",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 8779
+    },
+    "CSES-2080": {
+      "name": "Fixed-Length Paths I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 4430
+    },
+    "CF-321E": {
+      "name": "Ciel and Gondolas",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dp"
+      ],
+      "rating": 2600,
+      "solved_count": 6892
+    },
+    "CSES-2084": {
+      "name": "Monster Game I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1441
+    },
+    "CSES-1696": {
+      "name": "School Dance",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 5516
+    },
+    "CF-1139E": {
+      "name": "Maximize Mex",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "flows",
+        "graph matchings",
+        "graphs"
+      ],
+      "rating": 2400,
+      "solved_count": 2555
+    },
+    "CSES-1722": {
+      "name": "Fibonacci Numbers",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 8365
+    },
+    "CSES-2417": {
+      "name": "Counting Coprime Pairs",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 5268
+    },
+    "CSES-2195": {
+      "name": "Convex Hull",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 4041
+    },
+    "DMOJ-cco15p2": {
+      "name": "CCO '15 P2 - Artskjid",
+      "source": "https://dmoj.ca/problem/cco15p2",
+      "checked": "2026-10-19",
+      "status": "indexed_official_page",
+      "reason": "Name/ID confirmed in web-indexed official page; direct page access was blocked or unavailable."
+    },
+    "CF-1083E": {
+      "name": "The Fair Nut and Rectangles",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "dp",
+        "geometry"
+      ],
+      "rating": 2400,
+      "solved_count": 6127
+    },
+    "OJUZ-IOI16-aliens": {
+      "name": "Aliens",
+      "source": "https://oj.uz/problem/view/IOI16_aliens",
+      "status": "official_page",
+      "checked": "2026-10-19"
+    },
+    "CSES-1694": {
+      "name": "Download Speed",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 6267
+    },
+    "CSES-1695": {
+      "name": "Police Chase",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 5008
+    },
+    "CF-1082G": {
+      "name": "Petya and Graph",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "flows",
+        "graphs"
+      ],
+      "rating": 2400,
+      "solved_count": 2942
+    },
+    "CSES-1684": {
+      "name": "Giant Pizza",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 6523
+    },
+    "CF-1215F": {
+      "name": "Radio Stations",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "2-sat"
+      ],
+      "rating": 2700,
+      "solved_count": 1335
+    },
+    "CSES-1737": {
+      "name": "Range Queries and Copies",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 3878
+    },
+    "VNOI-kquery": {
+      "name": "K-query",
+      "source": "https://oj.vnoi.info/problem/kquery",
+      "status": "official_page",
+      "checked": "2026-10-19",
+      "editorial_url": "https://oj.vnoi.info/problem/kquery/editorial"
+    },
+    "CSES-2073": {
+      "name": "Substring Reversals",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1636
+    },
+    "CSES-1732": {
+      "name": "Finding Borders",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 10382
+    },
+    "CSES-2105": {
+      "name": "Distinct Substrings",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2191
+    },
+    "CF-1520F1": {
+      "name": "Guess the K-th Zero (Easy version)",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "interactive"
+      ],
+      "rating": 1600,
+      "solved_count": 15306
+    },
+    "CF-1470D": {
+      "name": "Strange Housing",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graph matchings",
+        "graphs",
+        "greedy"
+      ],
+      "rating": 2200,
+      "solved_count": 4334
+    },
+    "CF-4A": {
+      "name": "Watermelon",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "rating": 800,
+      "solved_count": 742486
+    },
+    "CF-231A": {
+      "name": "Team",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "brute force",
+        "greedy"
+      ],
+      "rating": 800,
+      "solved_count": 462877
+    },
+    "CF-158A": {
+      "name": "Next Round",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "rating": 800,
+      "solved_count": 344502
+    },
+    "CSES-1068": {
+      "name": "Weird Algorithm",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 181950
+    },
+    "CSES-1083": {
+      "name": "Missing Number",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 156952
+    },
+    "CSES-1069": {
+      "name": "Repetitions",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 136239
+    },
+    "CSES-1662": {
+      "name": "Subarray Divisibility",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 29435
+    },
+    "CSES-1141": {
+      "name": "Playlist",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 40183
+    },
+    "CSES-1085": {
+      "name": "Array Division",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 27894
+    },
+    "CF-1201C": {
+      "name": "Maximum Median",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "rating": 1400,
+      "solved_count": 37789
+    },
+    "CSES-1713": {
+      "name": "Counting Divisors",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 27067
+    },
+    "CSES-1712": {
+      "name": "Exponentiation II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 20529
+    },
+    "CSES-1644": {
+      "name": "Maximum Subarray Sum II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 14190
+    },
+    "CF-817D": {
+      "name": "Imbalanced Array",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "sortings"
+      ],
+      "rating": 1900,
+      "solved_count": 7038
+    },
+    "CSES-1666": {
+      "name": "Building Roads",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 57982
+    },
+    "CSES-1634": {
+      "name": "Minimizing Coins",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 82062
+    },
+    "CSES-1638": {
+      "name": "Grid Paths I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 66418
+    },
+    "CSES-1639": {
+      "name": "Edit Distance",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 44189
+    },
+    "CSES-1193": {
+      "name": "Labyrinth",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 47123
+    },
+    "CSES-1668": {
+      "name": "Building Teams",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 47479
+    },
+    "CSES-1680": {
+      "name": "Longest Flight Route",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 20581
+    },
+    "CSES-1681": {
+      "name": "Game Routes",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 22354
+    },
+    "CSES-1733": {
+      "name": "Finding Periods",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 7449
+    },
+    "MARISA-237": {
+      "name": "Prefix",
+      "native_rating": 1200,
+      "status": "indexed_official_page",
+      "checked": "2026-10-19",
+      "source": "https://marisaoj.com/problem/237",
+      "reason": "Official page indexed by web search; live requests blocked by HTTP 403",
+      "live_access": "403 Client Error: Forbidden for url: https://marisaoj.com/problem/237",
+      "live_checked": "2026-10-19"
+    },
+    "CSES-1687": {
+      "name": "Company Queries I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 22298
+    },
+    "CSES-1135": {
+      "name": "Distance Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 18772
+    },
+    "CSES-1136": {
+      "name": "Counting Paths",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 11947
+    },
+    "CSES-1672": {
+      "name": "Shortest Routes II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 33570
+    },
+    "CSES-1683": {
+      "name": "Planets and Kingdoms",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 15512
+    },
+    "CSES-2076": {
+      "name": "Necessary Roads",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2440
+    },
+    "CSES-2077": {
+      "name": "Necessary Cities",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2257
+    },
+    "CSES-1143": {
+      "name": "Hotel Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 18128
+    },
+    "CSES-1648": {
+      "name": "Dynamic Range Sum Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 33224
+    },
+    "CSES-1144": {
+      "name": "Salary Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 11730
+    },
+    "CSES-1739": {
+      "name": "Forest Queries II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 5257
+    },
+    "CSES-1132": {
+      "name": "Tree Distances I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 24335
+    },
+    "CSES-1139": {
+      "name": "Distinct Colors",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 10806
+    },
+    "CF-570D": {
+      "name": "Tree Requests",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ],
+      "rating": 2200,
+      "solved_count": 9641
+    },
+    "CSES-1079": {
+      "name": "Binomial Coefficients",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 12736
+    },
+    "CSES-1716": {
+      "name": "Distributing Apples",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 10032
+    },
+    "CSES-1717": {
+      "name": "Christmas Party",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 8389
+    },
+    "CF-300C": {
+      "name": "Beautiful Numbers",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "brute force",
+        "combinatorics"
+      ],
+      "rating": 1800,
+      "solved_count": 12961
+    },
+    "CSES-1653": {
+      "name": "Elevator Rides",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 16114
+    },
+    "CSES-1690": {
+      "name": "Hamiltonian Flights",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 9704
+    },
+    "CSES-2189": {
+      "name": "Point Location Test",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 8858
+    },
+    "CSES-2190": {
+      "name": "Line Segment Intersection",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 5268
+    },
+    "CSES-2191": {
+      "name": "Polygon Area",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 6029
+    },
+    "CSES-2193": {
+      "name": "Polygon Lattice Points",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2747
+    },
+    "CSES-1740": {
+      "name": "Intersection Points",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2435
+    },
+    "CSES-1628": {
+      "name": "Meet in the Middle",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 8602
+    },
+    "CSES-1623": {
+      "name": "Apple Division",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 49936
+    },
+    "CF-888E": {
+      "name": "Maximum Subsequence",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "bitmasks",
+        "divide and conquer",
+        "meet-in-the-middle"
+      ],
+      "rating": 1800,
+      "solved_count": 10156
+    },
+    "CF-1006F": {
+      "name": "Xor-Paths",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "meet-in-the-middle"
+      ],
+      "rating": 2100,
+      "solved_count": 7542
+    },
+    "CSES-1734": {
+      "name": "Distinct Values Queries",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 8523
+    },
+    "CF-220B": {
+      "name": "Little Elephant and Array",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "constructive algorithms",
+        "data structures"
+      ],
+      "rating": 1800,
+      "solved_count": 13790
+    },
+    "CF-321C": {
+      "name": "Ciel the Commander",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "divide and conquer",
+        "greedy",
+        "trees"
+      ],
+      "rating": 2100,
+      "solved_count": 10113
+    },
+    "CSES-2081": {
+      "name": "Fixed-Length Paths II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2192
+    },
+    "CSES-2086": {
+      "name": "Subarray Squares",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1802
+    },
+    "CF-868F": {
+      "name": "Yet Another Minimization Problem",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "divide and conquer",
+        "dp"
+      ],
+      "rating": 2500,
+      "solved_count": 5767
+    },
+    "CSES-2087": {
+      "name": "Houses and Schools",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 977
+    },
+    "CSES-2088": {
+      "name": "Knuth Division",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1158
+    },
+    "CSES-2129": {
+      "name": "Task Assignment",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1143
+    },
+    "CF-487E": {
+      "name": "Tourists",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ],
+      "rating": 3200,
+      "solved_count": 3148
+    },
+    "CF-962F": {
+      "name": "Simple Cycles Edges",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ],
+      "rating": 2400,
+      "solved_count": 1721
+    },
+    "CSES-1723": {
+      "name": "Graph Paths I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 4264
+    },
+    "CSES-1725": {
+      "name": "Dice Probability",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 3745
+    },
+    "CSES-1726": {
+      "name": "Moving Robots",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1952
+    },
+    "CF-1265E": {
+      "name": "Beautiful Mirrors",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "dp",
+        "math",
+        "probabilities"
+      ],
+      "rating": 2100,
+      "solved_count": 4857
+    },
+    "CSES-2194": {
+      "name": "Minimum Euclidean Distance",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2438
+    },
+    "CF-166B": {
+      "name": "Polygons",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "geometry",
+        "sortings"
+      ],
+      "rating": 2100,
+      "solved_count": 3414
+    },
+    "CSES-1099": {
+      "name": "Stair Game",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 3083
+    },
+    "CSES-2207": {
+      "name": "Grundy's Game",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2161
+    },
+    "CF-15C": {
+      "name": "Industrial Nim",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "games"
+      ],
+      "rating": 2000,
+      "solved_count": 3064
+    },
+    "OJUZ-POI11-met": {
+      "name": "Meteors",
+      "source": "https://oj.uz/problem/view/POI11_met",
+      "status": "official_page",
+      "checked": "2026-10-19"
+    },
+    "CF-780B": {
+      "name": "The Meeting Place Cannot Be Changed",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search"
+      ],
+      "rating": 1600,
+      "solved_count": 13910
+    },
+    "CF-439D": {
+      "name": "Devu and his Brother",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "binary search",
+        "sortings",
+        "ternary search",
+        "two pointers"
+      ],
+      "rating": 1700,
+      "solved_count": 7390
+    },
+    "CSES-2085": {
+      "name": "Monster Game II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1270
+    },
+    "CF-319C": {
+      "name": "Kalila and Dimna in the Logging Industry",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "dp",
+        "geometry"
+      ],
+      "rating": 2100,
+      "solved_count": 7091
+    },
+    "CSES-1711": {
+      "name": "Distinct Routes",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 3891
+    },
+    "CSES-2130": {
+      "name": "Distinct Routes II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 752
+    },
+    "CF-1033D": {
+      "name": "Divisors",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "interactive",
+        "math",
+        "number theory"
+      ],
+      "rating": 2000,
+      "solved_count": 2692
+    },
+    "CSES-3396": {
+      "name": "Next Prime",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2930
+    },
+    "CSES-2072": {
+      "name": "Cut and Paste",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1853
+    },
+    "CF-1137F": {
+      "name": "Matches Are Not a Child's Play ",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "trees"
+      ],
+      "rating": 3400,
+      "solved_count": 541
+    },
+    "CF-117E": {
+      "name": "Tree or not Tree",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "graphs",
+        "implementation",
+        "trees"
+      ],
+      "rating": 2900,
+      "solved_count": 476
+    },
+    "CSES-1731": {
+      "name": "Word Combinations",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 7450
+    },
+    "CSES-2102": {
+      "name": "Finding Patterns",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2468
+    },
+    "CSES-2103": {
+      "name": "Counting Patterns",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 2333
+    },
+    "CSES-2104": {
+      "name": "Pattern Positions",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1975
+    },
+    "CSES-2108": {
+      "name": "Substring Order I",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1497
+    },
+    "CSES-2109": {
+      "name": "Substring Order II",
+      "source": "https://cses.fi/problemset/",
+      "status": "official_index",
+      "checked": "2026-10-19",
+      "solved_count": 1017
+    },
+    "MARISA-639": {
+      "name": "Gene bank",
+      "native_rating": 2200,
+      "status": "indexed_official_page",
+      "checked": "2026-10-19",
+      "source": "https://marisaoj.com/problem/639",
+      "reason": "Official page indexed by web search; live requests blocked by HTTP 403",
+      "live_access": "403 Client Error: Forbidden for url: https://marisaoj.com/problem/639",
+      "live_checked": "2026-10-19"
+    },
+    "CF-1355D": {
+      "name": "Game With Array",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "status": "official_api",
+      "checked": "2026-10-19",
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "rating": 1400,
+      "solved_count": 19271
+    }
+  },
+  "errors": []
+}

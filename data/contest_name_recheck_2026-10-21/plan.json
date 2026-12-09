@@ -1,0 +1,23 @@
+{
+  "checked": 30,
+  "changes": [
+    {
+      "id": "638465",
+      "field": "russianName",
+      "before": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Thaacute;p",
+      "after": "Đề thi chọn Đội tuyển HSGQG tỉnh Tiền Giang - Đồng Tháp"
+    },
+    {
+      "id": "638243",
+      "field": "russianName",
+      "before": "Học trograve; con rugrave;a",
+      "after": "Học trò con rùa"
+    },
+    {
+      "id": "581110",
+      "field": "russianName",
+      "before": "HSG Tỉnh Đồng Nai (bảng khocirc;ng chuyecirc;n)",
+      "after": "HSG Tỉnh Đồng Nai (bảng không chuyên)"
+    }
+  ]
+}

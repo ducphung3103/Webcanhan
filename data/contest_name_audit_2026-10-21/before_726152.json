@@ -1,0 +1,285 @@
+{
+  "id": "726152",
+  "fields": [
+    {
+      "name": "contestEditFormSubmitted",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "clientTimezoneOffset",
+      "type": "hidden",
+      "value": "420",
+      "checked": false
+    },
+    {
+      "name": "englishName",
+      "type": "text",
+      "value": "Contest C&aacute;c B&agrave;i To&aacute;n Truy Vấn",
+      "checked": false
+    },
+    {
+      "name": "russianName",
+      "type": "text",
+      "value": "Contest C&aacute;c B&agrave;i To&aacute;n Truy Vấn",
+      "checked": false
+    },
+    {
+      "name": "untaggedContestType",
+      "type": "select-one",
+      "value": "ICPC",
+      "selected": [
+        "ICPC"
+      ]
+    },
+    {
+      "name": "initialDatetime",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startDay",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startTime",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "duration",
+      "type": "text",
+      "value": "120",
+      "checked": false
+    },
+    {
+      "name": "visibility",
+      "type": "select-one",
+      "value": "PRIVATE",
+      "selected": [
+        "PRIVATE"
+      ]
+    },
+    {
+      "name": "participationType",
+      "type": "select-one",
+      "value": "PERSONS_AND_TEAMS",
+      "selected": [
+        "PERSONS_AND_TEAMS"
+      ]
+    },
+    {
+      "name": "freezeDuration",
+      "type": "text",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "initialUnfreezeTime",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeDay",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeTime",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "allowedPractice",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedVirtual",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedOutOfCompetition",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedSelfRegistration",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedViewForNonRegistered",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedCommonStatus",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "viewTestdataPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "submitViewPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "languages",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "useProgramTypeExtraTimeFactors",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedStatements",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedStandings",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "season",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "contestType",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "icpcRegion",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "country",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "city",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "difficulty",
+      "type": "hidden",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "websiteUrl",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "russianLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    }
+  ],
+  "problems": [
+    {
+      "index": "A",
+      "name": "Truy vấn số",
+      "editLink": "/gym/726152/problems/edit/4423220"
+    },
+    {
+      "index": "B",
+      "name": "Truy vấn trên đoạn",
+      "editLink": "/gym/726152/problems/edit/4423221"
+    },
+    {
+      "index": "C",
+      "name": "Truy vấn đoạn k",
+      "editLink": "/gym/726152/problems/edit/4423222"
+    },
+    {
+      "index": "D",
+      "name": "Truy vấn nguyên tố",
+      "editLink": "/gym/726152/problems/edit/4423223"
+    },
+    {
+      "index": "E",
+      "name": "Truy vấn tổng nâng cao",
+      "editLink": "/gym/726152/problems/edit/4423224"
+    }
+  ],
+  "dashboardTitle": "Dashboard - Contest Các Bài Toán Truy Vấn - Codeforces"
+}

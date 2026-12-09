@@ -1,0 +1,134 @@
+{
+  "DP - Greedy": [
+    [
+      "DP nhập môn",
+      "QHĐ cơ bản"
+    ],
+    [
+      "DP trên cây cơ bản",
+      "QHĐ trên cây"
+    ],
+    [
+      "Topo sort, DP trên DAG",
+      "QHĐ trên DAG"
+    ],
+    [
+      "Bitmask DP và SOS DP",
+      "DP SOS",
+      "QHĐ bitmask"
+    ],
+    [
+      "Convex Hull Trick, Li Chao Tree",
+      "LichaoTree",
+      "QHĐ bao lồi"
+    ],
+    [
+      "Digit DP",
+      "QHĐ chữ số"
+    ],
+    [
+      "Divide-and-conquer optimization",
+      "QHĐ chia để trị"
+    ],
+    [
+      "Aliens trick / WQS",
+      "Alien Trick"
+    ],
+    [
+      "Knuth optimization",
+      "QHĐ Knuth"
+    ]
+  ],
+  "Data Structure": [
+    [
+      "Sparse Table / RMQ",
+      "Sparse Table"
+    ],
+    [
+      "Chia căn",
+      "Chia căn (sqrt decomposition)"
+    ]
+  ],
+  "Graph - Tree": [
+    [
+      "DFS, BFS, flood fill",
+      "DFS/BFS"
+    ],
+    [
+      "Binary lifting và LCA",
+      "LCA"
+    ],
+    [
+      "Euler tour trên cây",
+      "Euler Tour"
+    ],
+    [
+      "Khớp và cầu",
+      "Khớp cầu"
+    ],
+    [
+      "2-SAT",
+      "2SAT"
+    ],
+    [
+      "Bridge tree, block-cut tree",
+      "Bridge Tree"
+    ],
+    [
+      "Centroid decomposition — phân tách trọng tâm",
+      "Centroid",
+      "Centroid Decomposition / Sack"
+    ],
+    [
+      "Đường đi/chu trình Euler",
+      "Chu trình Euler"
+    ],
+    [
+      "HLD — phân tách nặng nhẹ",
+      "Heavy-Light Decomposition"
+    ],
+    [
+      "Min-cost max-flow",
+      "Luồng với chi phí nhỏ nhất"
+    ]
+  ],
+  "Adhoc - Mathematic": [
+    [
+      "Ước chung lớn nhất, bội chung nhỏ nhất",
+      "Euclid tính gcd, tính lcm"
+    ],
+    [
+      "Sàng Eratosthenes",
+      "Sàng nguyên tố"
+    ],
+    [
+      "Ma trận và lũy thừa ma trận",
+      "Nhân ma trận"
+    ]
+  ],
+  "String": [
+    [
+      "Suffix Array + LCP",
+      "Suffix Array"
+    ],
+    [
+      "Suffix Automaton, suffix tree, Eertree",
+      "Suffix Tree/Automaton"
+    ]
+  ],
+  "Geometry": [
+    [
+      "Convex hull, rotating calipers",
+      "Bao lồi (convex hull)"
+    ]
+  ],
+  "_total_duplicate_rows_removed": 30,
+  "_hide_tabs": [
+    "Danh sách Thuật toán",
+    "TODOLIST",
+    "Note",
+    "No Type",
+    "Làm đề",
+    "Template / Contest"
+  ]
+}

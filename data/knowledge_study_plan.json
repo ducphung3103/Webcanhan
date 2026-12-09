@@ -1,0 +1,1997 @@
+[
+  {
+    "topic_id": "01.1",
+    "topic": "Ngôn ngữ của lập luận — N",
+    "problems": [
+      {
+        "problem_id": "CF-4A",
+        "relation": "P",
+        "focus": "Phát biểu điều kiện cần và đủ; xét biên nhỏ nhất."
+      },
+      {
+        "problem_id": "CF-231A",
+        "relation": "D",
+        "focus": "Diễn đạt mệnh đề và đếm các đối tượng thỏa điều kiện."
+      },
+      {
+        "problem_id": "CF-1A",
+        "relation": "D",
+        "focus": "Chứng minh công thức làm tròn lên từ giới hạn phủ kín."
+      }
+    ]
+  },
+  {
+    "topic_id": "01.2",
+    "topic": "Phân tích thuật toán — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1081",
+        "relation": "D",
+        "focus": "Đổi thứ tự đếm bội; phân tích tổng điều hòa."
+      },
+      {
+        "problem_id": "LC-unionfind",
+        "relation": "D",
+        "focus": "Cài DSU và phân biệt cận khấu hao với cận từng thao tác."
+      },
+      {
+        "problem_id": "CF-86D",
+        "relation": "D",
+        "focus": "Phân tích số lần dịch con trỏ và chi phí add/remove của Mo."
+      }
+    ]
+  },
+  {
+    "topic_id": "01.3",
+    "topic": "Những công cụ chứng minh hay tái sử dụng — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1629",
+        "relation": "D",
+        "focus": "Chứng minh chọn lịch kết thúc sớm bằng exchange argument."
+      },
+      {
+        "problem_id": "CF-25D",
+        "relation": "D",
+        "focus": "Bất biến số component và số cạnh cần thêm/bỏ."
+      },
+      {
+        "problem_id": "CSES-1644",
+        "relation": "D",
+        "focus": "Dominance và chứng minh mỗi chỉ số vào/ra deque tối đa một lần."
+      }
+    ]
+  },
+  {
+    "topic_id": "02.1",
+    "topic": "Kiểu dữ liệu và tính đúng đắn — N",
+    "problems": [
+      {
+        "problem_id": "LC-many_aplusb_128bit",
+        "relation": "D",
+        "focus": "Đọc/ghi và cộng số nguyên 128-bit."
+      },
+      {
+        "problem_id": "CSES-1620",
+        "relation": "D",
+        "focus": "Tránh tràn tổng sản lượng và phép nhân khi kiểm tra nhị phân."
+      },
+      {
+        "problem_id": "CSES-2189",
+        "relation": "D",
+        "focus": "Cross product chính xác, không dùng epsilon cho tọa độ nguyên."
+      }
+    ]
+  },
+  {
+    "topic_id": "02.2",
+    "topic": "STL và tổ chức bộ nhớ — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1091",
+        "relation": "D",
+        "focus": "Multiset, upper_bound và xóa đúng một phần tử trùng."
+      },
+      {
+        "problem_id": "LC-associative_array",
+        "relation": "D",
+        "focus": "Map/hash map với khóa lớn; cân nhắc độ phức tạp và bộ nhớ."
+      },
+      {
+        "problem_id": "LC-ordered_set",
+        "relation": "D",
+        "focus": "Predecessor/successor, rank và kth trên tập có thứ tự."
+      }
+    ]
+  },
+  {
+    "topic_id": "02.3",
+    "topic": "Bit và xử lý theo word — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1745",
+        "relation": "D",
+        "focus": "Bitset shift/OR cho tập tổng có thể đạt."
+      },
+      {
+        "problem_id": "LC-matrix_product_mod_2",
+        "relation": "D",
+        "focus": "Tích vô hướng theo word bằng AND và popcount parity."
+      },
+      {
+        "problem_id": "LC-system_of_linear_equations_mod_2",
+        "relation": "D",
+        "focus": "Khử Gauss F2 bằng XOR theo các word."
+      }
+    ]
+  },
+  {
+    "topic_id": "03.1",
+    "topic": "Tổng tích lũy và rời rạc hóa — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1646",
+        "relation": "D",
+        "focus": "Prefix sum và biên truy vấn 1-based."
+      },
+      {
+        "problem_id": "CSES-1652",
+        "relation": "D",
+        "focus": "Prefix sum 2D và bù trừ bốn góc."
+      },
+      {
+        "problem_id": "CF-1398C",
+        "relation": "D",
+        "focus": "Biến đổi điều kiện đoạn thành đếm cặp prefix bằng nhau."
+      }
+    ]
+  },
+  {
+    "topic_id": "03.2",
+    "topic": "Hai con trỏ và cấu trúc đơn điệu — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1640",
+        "relation": "D",
+        "focus": "Hai con trỏ sau sắp xếp, giữ chỉ số ban đầu."
+      },
+      {
+        "problem_id": "CSES-1645",
+        "relation": "D",
+        "focus": "Monotonic stack và chính sách xử lý giá trị bằng nhau."
+      },
+      {
+        "problem_id": "CSES-1644",
+        "relation": "D",
+        "focus": "Deque trên prefix sum với cửa sổ độ dài cho phép."
+      }
+    ]
+  },
+  {
+    "topic_id": "03.3",
+    "topic": "Tìm kiếm và sắp xếp — N/C",
+    "problems": [
+      {
+        "problem_id": "CF-706B",
+        "relation": "D",
+        "focus": "Upper_bound để đếm số phần tử không vượt một ngưỡng."
+      },
+      {
+        "problem_id": "CSES-1620",
+        "relation": "D",
+        "focus": "Binary search on answer với predicate đơn điệu."
+      },
+      {
+        "problem_id": "CF-780B",
+        "relation": "D",
+        "focus": "Tối ưu hàm một chiều lồi; so sánh ternary với feasibility search."
+      }
+    ]
+  },
+  {
+    "topic_id": "04.1",
+    "topic": "Họ lập luận greedy — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1629",
+        "relation": "D",
+        "focus": "Greedy theo thời điểm kết thúc và chứng minh trao đổi."
+      },
+      {
+        "problem_id": "CSES-1630",
+        "relation": "D",
+        "focus": "Sắp xếp thứ tự công việc bằng so sánh hai phần tử kề."
+      },
+      {
+        "problem_id": "CSES-1164",
+        "relation": "D",
+        "focus": "Greedy + heap, tái sử dụng phòng và điều kiện giao biên."
+      }
+    ]
+  },
+  {
+    "topic_id": "04.2",
+    "topic": "Cấu trúc tổ hợp phía sau greedy — C/S/R",
+    "problems": [
+      {
+        "problem_id": "CSES-1675",
+        "relation": "D",
+        "focus": "Graphic matroid: Kruskal chọn cạnh giữ tính độc lập."
+      },
+      {
+        "problem_id": "CF-891C",
+        "relation": "D",
+        "focus": "Kiểm tra tập cạnh có thể cùng nằm trong một MST."
+      },
+      {
+        "problem_id": "CF-1284G",
+        "relation": "B",
+        "focus": "Nhánh chuyên sâu: mô hình spanning tree có ràng buộc bằng matroid intersection."
+      }
+    ]
+  },
+  {
+    "topic_id": "05.1",
+    "topic": "Đại số của truy vấn — N/C",
+    "problems": [
+      {
+        "problem_id": "LC-queue_operate_all_composite",
+        "relation": "D",
+        "focus": "Phép hợp thành không giao hoán và aggregate trong queue."
+      },
+      {
+        "problem_id": "LC-point_set_range_composite",
+        "relation": "D",
+        "focus": "Định nghĩa monoid hàm affine, giữ thứ tự khi query."
+      },
+      {
+        "problem_id": "LC-range_affine_range_sum",
+        "relation": "D",
+        "focus": "Monoid action: tác động affine lên sum và độ dài đoạn."
+      }
+    ]
+  },
+  {
+    "topic_id": "05.2",
+    "topic": "Cấu trúc tĩnh — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1647",
+        "relation": "D",
+        "focus": "RMQ tĩnh bằng sparse table, dựa vào idempotence."
+      },
+      {
+        "problem_id": "LC-staticrmq",
+        "relation": "D",
+        "focus": "Cùng bài toán RMQ với bộ kiểm tra và giới hạn khác."
+      },
+      {
+        "problem_id": "LC-cartesian_tree",
+        "relation": "D",
+        "focus": "Dựng Cartesian tree, liên hệ stack đơn điệu với RMQ."
+      }
+    ]
+  },
+  {
+    "topic_id": "05.3",
+    "topic": "Fenwick và các biến thể — N/C/S",
+    "problems": [
+      {
+        "problem_id": "LC-point_add_range_sum",
+        "relation": "D",
+        "focus": "Fenwick point add/prefix sum, thống nhất biên đoạn."
+      },
+      {
+        "problem_id": "CSES-1648",
+        "relation": "D",
+        "focus": "Đổi point set thành delta trước khi cập nhật Fenwick."
+      },
+      {
+        "problem_id": "CSES-1739",
+        "relation": "D",
+        "focus": "Fenwick 2D với point toggle và rectangle sum."
+      }
+    ]
+  },
+  {
+    "topic_id": "06.1",
+    "topic": "Segment Tree chuẩn và lazy — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1649",
+        "relation": "D",
+        "focus": "Point set/range minimum và phần tử trung hòa."
+      },
+      {
+        "problem_id": "CSES-1143",
+        "relation": "D",
+        "focus": "Đi trên segment tree tìm vị trí đầu tiên đủ sức chứa."
+      },
+      {
+        "problem_id": "LC-range_affine_range_sum",
+        "relation": "D",
+        "focus": "Hợp thành lazy affine đúng thứ tự thời gian."
+      }
+    ]
+  },
+  {
+    "topic_id": "06.2",
+    "topic": "Persistence, sparse tree và hợp nhất — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1737",
+        "relation": "D",
+        "focus": "Path copying, sao chép phiên bản mà không nhân đôi toàn cây."
+      },
+      {
+        "problem_id": "LC-range_kth_smallest",
+        "relation": "D",
+        "focus": "Persistent frequency tree; hiệu hai prefix để tìm kth."
+      },
+      {
+        "problem_id": "LC-persistent_range_affine_range_sum",
+        "relation": "D",
+        "focus": "Persistence kết hợp lazy, tránh sửa node đang chia sẻ."
+      }
+    ]
+  },
+  {
+    "topic_id": "06.3",
+    "topic": "Beats, lịch sử và cập nhật giảm độ phức tạp — S/R",
+    "problems": [
+      {
+        "problem_id": "CF-438D",
+        "relation": "B",
+        "focus": "Range modulo với cập nhật giảm giá trị và phân tích khấu hao."
+      },
+      {
+        "problem_id": "CF-920F",
+        "relation": "B",
+        "focus": "Số ước làm giá trị ổn định nhanh; bỏ qua đoạn đã ổn định."
+      },
+      {
+        "problem_id": "LC-range_chmin_chmax_add_range_sum",
+        "relation": "D",
+        "focus": "Beats đầy đủ: extrema thứ nhì, số lượng extrema và lazy add."
+      }
+    ]
+  },
+  {
+    "topic_id": "07.1",
+    "topic": "Balanced BST và sequence tree — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-ordered_set",
+        "relation": "D",
+        "focus": "Treap theo khóa và subtree size cho rank/kth."
+      },
+      {
+        "problem_id": "LC-range_reverse_range_sum",
+        "relation": "D",
+        "focus": "Implicit treap, split/merge và lazy reverse."
+      },
+      {
+        "problem_id": "LC-dynamic_sequence_range_affine_range_sum",
+        "relation": "D",
+        "focus": "Sequence tree với chèn/xóa, reverse và affine update."
+      }
+    ]
+  },
+  {
+    "topic_id": "07.2",
+    "topic": "Truy vấn thứ tự trên đoạn — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-static_range_frequency",
+        "relation": "D",
+        "focus": "Làm quen truy vấn tần suất bằng danh sách vị trí đã sort."
+      },
+      {
+        "problem_id": "LC-range_kth_smallest",
+        "relation": "D",
+        "focus": "Wavelet tree/matrix hoặc persistent tree để query thứ tự."
+      },
+      {
+        "problem_id": "LC-static_range_mode_query",
+        "relation": "B",
+        "focus": "Nhánh range mode; so sánh với mô hình truy vấn kth."
+      }
+    ]
+  },
+  {
+    "topic_id": "07.3",
+    "topic": "Từ 1D sang 2D và cao hơn — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-rectangle_sum",
+        "relation": "D",
+        "focus": "Truy vấn 2D tĩnh bằng sweep, range tree hoặc persistence."
+      },
+      {
+        "problem_id": "LC-point_add_rectangle_sum",
+        "relation": "D",
+        "focus": "2D Fenwick có nén offline hoặc cấu trúc lồng nhau."
+      },
+      {
+        "problem_id": "LC-dynamic_point_set_rectangle_affine_rectangle_sum",
+        "relation": "B",
+        "focus": "Nhánh nâng cao: cập nhật affine trên hình chữ nhật và tập điểm động."
+      }
+    ]
+  },
+  {
+    "topic_id": "07.4",
+    "topic": "Meldable heap — C/S",
+    "problems": [
+      {
+        "problem_id": "LG-P3377",
+        "relation": "D",
+        "focus": "Template leftist heap: meld và pop minimum."
+      },
+      {
+        "problem_id": "LG-P1456",
+        "relation": "D",
+        "focus": "Merge hai nhóm heap sau khi sửa phần tử lớn nhất."
+      },
+      {
+        "problem_id": "CF-671D",
+        "relation": "D",
+        "focus": "Meldable heap + lazy offset trong xử lý bottom-up trên cây."
+      }
+    ]
+  },
+  {
+    "topic_id": "07.5",
+    "topic": "Binary trie và thứ tự theo bit — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-set_xor_min",
+        "relation": "D",
+        "focus": "Binary trie, đếm ở node để insert/erase và minimum XOR."
+      },
+      {
+        "problem_id": "CF-706D",
+        "relation": "D",
+        "focus": "Multiset số nguyên và maximum XOR với phần tử trùng."
+      },
+      {
+        "problem_id": "CF-817E",
+        "relation": "D",
+        "focus": "Đếm phần tử có XOR nhỏ hơn K bằng rẽ nhánh theo bit."
+      }
+    ]
+  },
+  {
+    "topic_id": "08.1",
+    "topic": "DSU chuẩn và mở rộng — N/C",
+    "problems": [
+      {
+        "problem_id": "LC-unionfind",
+        "relation": "D",
+        "focus": "Path compression + union by size."
+      },
+      {
+        "problem_id": "LC-unionfind_with_potential",
+        "relation": "D",
+        "focus": "Lưu hiệu giá trị theo parent và phát hiện mâu thuẫn."
+      },
+      {
+        "problem_id": "LC-unionfind_with_potential_non_commutative_group",
+        "relation": "B",
+        "focus": "Potential DSU trên nhóm không giao hoán; giữ đúng thứ tự hợp thành."
+      }
+    ]
+  },
+  {
+    "topic_id": "08.2",
+    "topic": "Rollback và persistence — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-persistent_unionfind",
+        "relation": "D",
+        "focus": "Giữ lịch sử DSU; có thể xử lý version tree bằng rollback."
+      },
+      {
+        "problem_id": "LC-dynamic_graph_vertex_add_component_sum",
+        "relation": "D",
+        "focus": "Khoảng sống cạnh + segment tree thời gian + rollback DSU."
+      },
+      {
+        "problem_id": "CF-813F",
+        "relation": "D",
+        "focus": "Rollback parity DSU để duy trì tính hai phía theo thời gian."
+      }
+    ]
+  },
+  {
+    "topic_id": "08.3",
+    "topic": "Reconstruction tree và các cách dùng ngưỡng — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1676",
+        "relation": "P",
+        "focus": "Đệm: theo dõi component khi thêm cạnh, trước khi lưu cây hợp nhất."
+      },
+      {
+        "problem_id": "CF-1416D",
+        "relation": "D",
+        "focus": "Xử lý ngược, reconstruction tree, Euler order và segment tree."
+      },
+      {
+        "problem_id": "CF-1706E",
+        "relation": "D",
+        "focus": "Ngưỡng liên thông của tập đỉnh; reconstruction tree và LCA."
+      }
+    ]
+  },
+  {
+    "topic_id": "09.1",
+    "topic": "Offline và divide-and-conquer — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-rectangle_sum",
+        "relation": "D",
+        "focus": "Offline sweep theo một chiều, Fenwick ở chiều còn lại."
+      },
+      {
+        "problem_id": "CF-1093E",
+        "relation": "B",
+        "focus": "Nhánh truy vấn giao hai hoán vị: mô hình 2D, CDQ/offline hoặc CTDL lồng."
+      },
+      {
+        "problem_id": "CF-1706E",
+        "relation": "B",
+        "focus": "Parallel binary search theo thời điểm; đối chiếu reconstruction tree."
+      }
+    ]
+  },
+  {
+    "topic_id": "09.2",
+    "topic": "Chia căn và phân loại nặng/nhẹ — C/S",
+    "problems": [
+      {
+        "problem_id": "CF-13E",
+        "relation": "D",
+        "focus": "Block decomposition cho jump query và rebuild một block."
+      },
+      {
+        "problem_id": "CF-1207F",
+        "relation": "D",
+        "focus": "Tách modulo nhỏ/lớn để cân bằng tiền xử lý và truy vấn."
+      },
+      {
+        "problem_id": "CF-710F",
+        "relation": "B",
+        "focus": "Binary decomposition/rebuild các automaton khi tập mẫu thay đổi."
+      }
+    ]
+  },
+  {
+    "topic_id": "09.3",
+    "topic": "Mo và những biến thể — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1734",
+        "relation": "D",
+        "focus": "Mo đếm số giá trị khác nhau; so sánh với offline BIT."
+      },
+      {
+        "problem_id": "CF-86D",
+        "relation": "D",
+        "focus": "Thiết kế add/remove từ thay đổi tần suất."
+      },
+      {
+        "problem_id": "CF-940F",
+        "relation": "D",
+        "focus": "Mo ba chiều L/R/time và frequency-of-frequency."
+      }
+    ]
+  },
+  {
+    "topic_id": "10.1",
+    "topic": "Nguyên lý thiết kế — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1633",
+        "relation": "D",
+        "focus": "Định nghĩa trạng thái đếm và điều kiện ban đầu."
+      },
+      {
+        "problem_id": "CSES-1158",
+        "relation": "D",
+        "focus": "Balo 0/1: giải thích thứ tự duyệt sức chứa."
+      },
+      {
+        "problem_id": "CSES-1639",
+        "relation": "D",
+        "focus": "DP hai chiều, chuyển trạng thái và tối ưu bộ nhớ."
+      }
+    ]
+  },
+  {
+    "topic_id": "10.2",
+    "topic": "Các cấu trúc trạng thái phổ biến — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1145",
+        "relation": "B",
+        "focus": "Nhánh sequence DP: LIS tăng nghiêm ngặt."
+      },
+      {
+        "problem_id": "CSES-1097",
+        "relation": "B",
+        "focus": "Nhánh interval DP/minimax, dùng chênh lệch điểm."
+      },
+      {
+        "problem_id": "CSES-1133",
+        "relation": "B",
+        "focus": "Nhánh tree DP và đổi gốc."
+      }
+    ]
+  },
+  {
+    "topic_id": "10.3",
+    "topic": "Bitmask, profile và automaton — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1653",
+        "relation": "B",
+        "focus": "Subset DP với một trạng thái Pareto gọn cho mỗi mask."
+      },
+      {
+        "problem_id": "CSES-2181",
+        "relation": "B",
+        "focus": "Broken-profile DP theo chiều nhỏ của bảng."
+      },
+      {
+        "problem_id": "CSES-2220",
+        "relation": "B",
+        "focus": "Digit DP, leading zero, tight và chữ số trước."
+      }
+    ]
+  },
+  {
+    "topic_id": "10.4",
+    "topic": "Nén thông tin và khôi phục nghiệm — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1745",
+        "relation": "D",
+        "focus": "Nén trạng thái boolean bằng bitset."
+      },
+      {
+        "problem_id": "CSES-1628",
+        "relation": "D",
+        "focus": "Meet-in-the-middle và tần suất tổng trùng."
+      },
+      {
+        "problem_id": "CSES-1145",
+        "relation": "D",
+        "focus": "Dominance: giữ đuôi nhỏ nhất theo độ dài, bổ sung truy vết."
+      }
+    ]
+  },
+  {
+    "topic_id": "11.1",
+    "topic": "Loại tính toán lặp — C",
+    "problems": [
+      {
+        "problem_id": "CSES-1145",
+        "relation": "D",
+        "focus": "LIS với Fenwick max trên miền giá trị đã nén."
+      },
+      {
+        "problem_id": "CF-372C",
+        "relation": "D",
+        "focus": "Monotonic deque để tối ưu chuyển trạng thái trong cửa sổ."
+      },
+      {
+        "problem_id": "CF-833B",
+        "relation": "D",
+        "focus": "Partition DP kết hợp lazy segment tree."
+      }
+    ]
+  },
+  {
+    "topic_id": "11.2",
+    "topic": "Monge, D&C, Knuth và SMAWK — S",
+    "problems": [
+      {
+        "problem_id": "CSES-2086",
+        "relation": "D",
+        "focus": "D&C DP khi vị trí chia tối ưu đơn điệu."
+      },
+      {
+        "problem_id": "CF-321E",
+        "relation": "D",
+        "focus": "Chứng minh điều kiện cost và tính cost nhanh trước D&C."
+      },
+      {
+        "problem_id": "CSES-2088",
+        "relation": "D",
+        "focus": "Knuth cho interval DP; chưa yêu cầu cài SMAWK."
+      }
+    ]
+  },
+  {
+    "topic_id": "11.3",
+    "topic": "Convex Hull Trick và Li Chao — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-line_add_get_min",
+        "relation": "D",
+        "focus": "Chèn đường thẳng và query min bằng Li Chao/line container."
+      },
+      {
+        "problem_id": "LC-segment_add_get_min",
+        "relation": "D",
+        "focus": "Chỉ cho phép đường thắng trên đoạn miền x."
+      },
+      {
+        "problem_id": "CSES-2085",
+        "relation": "D",
+        "focus": "Đổi DP thành truy vấn đường; xử lý x không đơn điệu."
+      }
+    ]
+  },
+  {
+    "topic_id": "11.4",
+    "topic": "Slope Trick, WQS và tropical viewpoint — S/R",
+    "problems": [
+      {
+        "problem_id": "CF-713C",
+        "relation": "B",
+        "focus": "Nhánh Slope Trick: điều chỉnh dãy tăng qua hàm chi phí lồi."
+      },
+      {
+        "problem_id": "LC-min_plus_convolution_convex_arbitrary",
+        "relation": "B",
+        "focus": "Nhánh tropical convolution với một dãy lồi."
+      },
+      {
+        "problem_id": "OJUZ-IOI16-aliens",
+        "relation": "B",
+        "focus": "Nhánh WQS/Aliens: phạt số nhóm, phá hòa và khôi phục cardinality."
+      }
+    ]
+  },
+  {
+    "topic_id": "12.1",
+    "topic": "Ngôn ngữ đồ thị và phép duyệt — N",
+    "problems": [
+      {
+        "problem_id": "CSES-1192",
+        "relation": "D",
+        "focus": "DFS/BFS trên grid và đủ mọi component."
+      },
+      {
+        "problem_id": "CSES-1667",
+        "relation": "D",
+        "focus": "BFS truy vết đường đi ít cạnh nhất."
+      },
+      {
+        "problem_id": "CSES-1679",
+        "relation": "D",
+        "focus": "Topo và phát hiện chu trình trong đồ thị phụ thuộc."
+      }
+    ]
+  },
+  {
+    "topic_id": "12.2",
+    "topic": "Cầu, khớp, SCC và cây khối — C",
+    "problems": [
+      {
+        "problem_id": "LC-two_edge_connected_components",
+        "relation": "D",
+        "focus": "Low-link tìm cầu rồi co 2-edge-connected components."
+      },
+      {
+        "problem_id": "LC-biconnected_components",
+        "relation": "D",
+        "focus": "Edge stack, đỉnh khớp và khối song liên thông đỉnh."
+      },
+      {
+        "problem_id": "LC-scc",
+        "relation": "D",
+        "focus": "Tarjan/Kosaraju và thứ tự component của condensation DAG."
+      }
+    ]
+  },
+  {
+    "topic_id": "12.3",
+    "topic": "Euler, thứ tự và hệ ràng buộc — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1691",
+        "relation": "B",
+        "focus": "Euler trail vô hướng bằng Hierholzer và edge ID."
+      },
+      {
+        "problem_id": "LC-two_sat",
+        "relation": "B",
+        "focus": "Implication graph và dựng phép gán từ SCC."
+      },
+      {
+        "problem_id": "CF-1850H",
+        "relation": "B",
+        "focus": "Hệ ràng buộc hiệu bằng nhau, phát hiện mâu thuẫn bằng potential."
+      }
+    ]
+  },
+  {
+    "topic_id": "13.1",
+    "topic": "Đường đi theo loại trọng số — N/C",
+    "problems": [
+      {
+        "problem_id": "LC-shortest_path",
+        "relation": "D",
+        "focus": "Dijkstra với heap và truy vết cạnh."
+      },
+      {
+        "problem_id": "CF-20C",
+        "relation": "D",
+        "focus": "Dijkstra trên đồ thị thưa; stale entries và overflow."
+      },
+      {
+        "problem_id": "CSES-1195",
+        "relation": "D",
+        "focus": "Layered graph hoặc hai lượt Dijkstra với quyền giảm giá."
+      }
+    ]
+  },
+  {
+    "topic_id": "13.2",
+    "topic": "Mô hình hóa và những biến thể — C/S/R",
+    "problems": [
+      {
+        "problem_id": "CSES-1673",
+        "relation": "B",
+        "focus": "Đường đi lớn nhất và chu trình có thể ảnh hưởng đích."
+      },
+      {
+        "problem_id": "CF-786B",
+        "relation": "B",
+        "focus": "Segment tree graph cho cạnh điểm-đoạn/đoạn-điểm."
+      },
+      {
+        "problem_id": "LC-k_shortest_walk",
+        "relation": "B",
+        "focus": "K đường đi dạng walk; phân biệt với simple paths."
+      }
+    ]
+  },
+  {
+    "topic_id": "13.3",
+    "topic": "Cây khung và cấu trúc theo ngưỡng — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-minimum_spanning_tree",
+        "relation": "D",
+        "focus": "Kruskal/Prim và chứng minh cut property."
+      },
+      {
+        "problem_id": "CF-609E",
+        "relation": "D",
+        "focus": "MST bắt buộc chứa một cạnh bằng maximum trên đường cây."
+      },
+      {
+        "problem_id": "LC-directedmst",
+        "relation": "B",
+        "focus": "Minimum arborescence: Chu-Liu/Edmonds, không dùng Kruskal thường."
+      }
+    ]
+  },
+  {
+    "topic_id": "14.1",
+    "topic": "Những biểu diễn cơ bản — N/C",
+    "problems": [
+      {
+        "problem_id": "LC-lca",
+        "relation": "D",
+        "focus": "Binary lifting hoặc Euler+RMQ cho LCA."
+      },
+      {
+        "problem_id": "LC-jump_on_tree",
+        "relation": "D",
+        "focus": "Kth node trên đường đi bằng LCA và ancestor jumps."
+      },
+      {
+        "problem_id": "CSES-1136",
+        "relation": "D",
+        "focus": "Tree difference trên node rồi cộng dồn hậu thứ tự."
+      }
+    ]
+  },
+  {
+    "topic_id": "14.2",
+    "topic": "DP, gộp nhỏ vào lớn và phân rã — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1133",
+        "relation": "B",
+        "focus": "Rerooting tổng khoảng cách qua kích thước subtree."
+      },
+      {
+        "problem_id": "CF-600E",
+        "relation": "B",
+        "focus": "Sack/small-to-large cho thống kê màu trong subtree."
+      },
+      {
+        "problem_id": "CSES-2134",
+        "relation": "B",
+        "focus": "HLD + segment tree cho maximum trên path."
+      }
+    ]
+  },
+  {
+    "topic_id": "14.3",
+    "topic": "Virtual tree, tree metrics và cấu trúc nhận dạng — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-rooted_tree_isomorphism_classification",
+        "relation": "B",
+        "focus": "Canonical form/isomorphism của rooted trees."
+      },
+      {
+        "problem_id": "CF-613D",
+        "relation": "B",
+        "focus": "Virtual tree từ tập đỉnh đánh dấu và DP trên cây nén."
+      },
+      {
+        "problem_id": "LC-frequency_table_of_tree_distance",
+        "relation": "B",
+        "focus": "Phân bố khoảng cách; centroid kết hợp convolution."
+      }
+    ]
+  },
+  {
+    "topic_id": "15.1",
+    "topic": "Link-Cut Tree — S",
+    "problems": [
+      {
+        "problem_id": "LC-dynamic_tree_vertex_add_path_sum",
+        "relation": "D",
+        "focus": "LCT link/cut và path aggregate."
+      },
+      {
+        "problem_id": "LC-dynamic_tree_vertex_set_path_composite",
+        "relation": "D",
+        "focus": "LCT với aggregate không giao hoán; giữ cả hai chiều."
+      },
+      {
+        "problem_id": "LC-incremental_minimum_spanning_forest",
+        "relation": "D",
+        "focus": "LCT tìm cạnh lớn nhất trên chu trình khi thêm cạnh."
+      }
+    ]
+  },
+  {
+    "topic_id": "15.2",
+    "topic": "Euler Tour Tree, Top Tree và dynamic DP — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-dynamic_tree_vertex_add_subtree_sum",
+        "relation": "B",
+        "focus": "Nhánh ETT hoặc LCT có virtual-subtree aggregate."
+      },
+      {
+        "problem_id": "LC-dynamic_tree_subtree_add_subtree_sum",
+        "relation": "B",
+        "focus": "Subtree update/query khi topology thay đổi."
+      },
+      {
+        "problem_id": "LC-point_set_tree_path_composite_sum",
+        "relation": "B",
+        "focus": "Dynamic tree DP/aggregate trên cây cố định; Top Tree là lựa chọn mở rộng."
+      }
+    ]
+  },
+  {
+    "topic_id": "16.1",
+    "topic": "Max flow và circulation — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1694",
+        "relation": "D",
+        "focus": "Dinic, mạng dư và cạnh ngược."
+      },
+      {
+        "problem_id": "CSES-1695",
+        "relation": "D",
+        "focus": "Max-flow min-cut và truy vết các cạnh bị cắt."
+      },
+      {
+        "problem_id": "LC-min_cost_b_flow",
+        "relation": "B",
+        "focus": "Circulation có lower/upper bounds và balance; cần học thêm min-cost."
+      }
+    ]
+  },
+  {
+    "topic_id": "16.2",
+    "topic": "Min-cost flow và min-cut modeling — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-2130",
+        "relation": "D",
+        "focus": "Min-cost flow với chi phí trên đường và số lượng vận chuyển."
+      },
+      {
+        "problem_id": "CF-1082G",
+        "relation": "D",
+        "focus": "Maximum-weight closure chuyển thành min-cut."
+      },
+      {
+        "problem_id": "LC-min_cost_b_flow",
+        "relation": "D",
+        "focus": "Min-cost circulation có cận dưới và demand."
+      }
+    ]
+  },
+  {
+    "topic_id": "16.3",
+    "topic": "Matching và những định lý liên quan — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-bipartitematching",
+        "relation": "D",
+        "focus": "Kuhn/Hopcroft-Karp và khôi phục matching."
+      },
+      {
+        "problem_id": "LC-assignment",
+        "relation": "B",
+        "focus": "Nhánh Hungarian cho assignment có trọng số."
+      },
+      {
+        "problem_id": "LC-general_matching",
+        "relation": "B",
+        "focus": "Nhánh blossom trên đồ thị không nhất thiết hai phía."
+      }
+    ]
+  },
+  {
+    "topic_id": "17.1",
+    "topic": "Đồ thị phẳng và liên thông — S/R",
+    "problems": [
+      {
+        "problem_id": "CSES-1695",
+        "relation": "P",
+        "focus": "Đệm về cut và edge connectivity trước khi học planar dual."
+      },
+      {
+        "problem_id": "LC-three_edge_connected_components",
+        "relation": "B",
+        "focus": "Nhánh phân rã theo liên thông cạnh bậc cao."
+      },
+      {
+        "problem_id": "LC-global_minimum_cut_of_dynamic_star_augmented_graph",
+        "relation": "B",
+        "focus": "Nhánh global cut; mô hình chuyên biệt, không mặc định đồ thị phẳng."
+      }
+    ]
+  },
+  {
+    "topic_id": "17.2",
+    "topic": "Cấu trúc đặc biệt — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-chordal_graph_recognition",
+        "relation": "B",
+        "focus": "Nhánh chordal graph và perfect elimination ordering."
+      },
+      {
+        "problem_id": "LC-dominatortree",
+        "relation": "B",
+        "focus": "Nhánh dominator trên đồ thị có nguồn."
+      },
+      {
+        "problem_id": "LC-counting_c4",
+        "relation": "B",
+        "focus": "Nhánh đếm chu trình ngắn bằng phân loại degree nặng/nhẹ."
+      }
+    ]
+  },
+  {
+    "topic_id": "17.3",
+    "topic": "Đếm và thuật toán nâng cao — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-counting_spanning_tree_undirected",
+        "relation": "B",
+        "focus": "Matrix-Tree theorem và determinant."
+      },
+      {
+        "problem_id": "LC-counting_eulerian_circuits",
+        "relation": "B",
+        "focus": "Nhánh BEST theorem; đọc kỹ quy ước đếm của đề."
+      },
+      {
+        "problem_id": "LC-chromatic_polynomial",
+        "relation": "B",
+        "focus": "Nhánh đếm tô màu dưới dạng đa thức."
+      }
+    ]
+  },
+  {
+    "topic_id": "18.1",
+    "topic": "Nền tảng số học — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1095",
+        "relation": "D",
+        "focus": "Powmod và kiểm tra kiểu số ở phép nhân."
+      },
+      {
+        "problem_id": "LC-enumerate_primes",
+        "relation": "D",
+        "focus": "Prime sieve, biểu diễn kết quả và giới hạn bộ nhớ."
+      },
+      {
+        "problem_id": "LC-sum_of_floor_of_linear",
+        "relation": "D",
+        "focus": "Euclidean floor_sum và xử lý quotient/remainder."
+      }
+    ]
+  },
+  {
+    "topic_id": "18.2",
+    "topic": "Prime và nhóm nhân — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-primality_test",
+        "relation": "D",
+        "focus": "Miller-Rabin với bộ base đúng miền số."
+      },
+      {
+        "problem_id": "LC-factorize",
+        "relation": "D",
+        "focus": "Pollard-Rho/Brent kết hợp kiểm tra prime và retry."
+      },
+      {
+        "problem_id": "LC-discrete_logarithm_mod",
+        "relation": "B",
+        "focus": "Nhánh discrete log, gồm trường hợp không coprime."
+      }
+    ]
+  },
+  {
+    "topic_id": "18.3",
+    "topic": "Hàm nhân tính, Möbius và chia block thương — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-enumerate_quotients",
+        "relation": "P",
+        "focus": "Đệm: liệt kê các floor(N/i) khác nhau theo block."
+      },
+      {
+        "problem_id": "LC-sum_of_totient_function",
+        "relation": "D",
+        "focus": "Tổng phi bằng sàng và truy hồi kiểu Du Jiao."
+      },
+      {
+        "problem_id": "LC-sum_of_multiplicative_function_large",
+        "relation": "B",
+        "focus": "Nhánh tổng hàm nhân tính lớn, điều kiện để dùng Min_25 hoặc kỹ thuật tương ứng."
+      }
+    ]
+  },
+  {
+    "topic_id": "18.4",
+    "topic": "Phân số và toán rời rạc bổ sung — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-addition_of_big_integers",
+        "relation": "B",
+        "focus": "Nhánh big integers: biểu diễn cơ số và cộng có carry."
+      },
+      {
+        "problem_id": "LC-rational_approximation",
+        "relation": "B",
+        "focus": "Nhánh xấp xỉ phân số có giới hạn mẫu số."
+      },
+      {
+        "problem_id": "LC-stern_brocot_tree",
+        "relation": "B",
+        "focus": "Nhánh Stern-Brocot, mediant và bước nhảy theo continued fractions."
+      }
+    ]
+  },
+  {
+    "topic_id": "19.1",
+    "topic": "Đếm cơ bản và những dãy kinh điển — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1079",
+        "relation": "D",
+        "focus": "Binomial modulo prime, factorial và inverse factorial."
+      },
+      {
+        "problem_id": "LC-montmort_number_mod",
+        "relation": "B",
+        "focus": "Nhánh derangement và recurrence đếm hoán vị không điểm cố định."
+      },
+      {
+        "problem_id": "LC-stirling_number_of_the_second_kind",
+        "relation": "B",
+        "focus": "Nhánh Stirling số loại hai và đếm phân hoạch tập có nhãn."
+      }
+    ]
+  },
+  {
+    "topic_id": "19.2",
+    "topic": "Modulo và biến đổi tổ hợp — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-binomial_coefficient_prime_mod",
+        "relation": "D",
+        "focus": "Binomial modulo prime với miền tham số của đề."
+      },
+      {
+        "problem_id": "LC-binomial_coefficient",
+        "relation": "D",
+        "focus": "Modulo không nhất thiết prime; tách prime powers và CRT."
+      },
+      {
+        "problem_id": "LC-polynomial_taylor_shift",
+        "relation": "B",
+        "focus": "Nhánh biến đổi tổ hợp bằng factorial và convolution; cần chương 21."
+      }
+    ]
+  },
+  {
+    "topic_id": "19.3",
+    "topic": "Đối xứng và các định lý đếm cấu trúc — S/R",
+    "problems": [
+      {
+        "problem_id": "CSES-2209",
+        "relation": "D",
+        "focus": "Burnside cho các cấu hình quay vòng."
+      },
+      {
+        "problem_id": "CSES-2210",
+        "relation": "D",
+        "focus": "Đếm cấu hình bất động dưới phép quay của lưới."
+      },
+      {
+        "problem_id": "LC-counting_spanning_tree_directed",
+        "relation": "B",
+        "focus": "Nhánh đếm cấu trúc bằng directed Matrix-Tree theorem."
+      }
+    ]
+  },
+  {
+    "topic_id": "20.1",
+    "topic": "Vector, ma trận và khử Gauss — C",
+    "problems": [
+      {
+        "problem_id": "LC-system_of_linear_equations",
+        "relation": "D",
+        "focus": "Gauss trên trường modulo; phân loại số nghiệm."
+      },
+      {
+        "problem_id": "LC-matrix_det",
+        "relation": "D",
+        "focus": "Determinant và dấu khi đổi hàng."
+      },
+      {
+        "problem_id": "LC-inverse_matrix",
+        "relation": "D",
+        "focus": "Gauss-Jordan, ma trận suy biến và inverse."
+      }
+    ]
+  },
+  {
+    "topic_id": "20.2",
+    "topic": "XOR basis và tổ hợp tuyến tính — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-system_of_linear_equations_mod_2",
+        "relation": "D",
+        "focus": "Basis tuyến tính F2 bằng XOR."
+      },
+      {
+        "problem_id": "CF-845G",
+        "relation": "D",
+        "focus": "Cycle XOR basis để tối ưu XOR trên đường đi."
+      },
+      {
+        "problem_id": "LC-intersection_of_f2_vector_spaces",
+        "relation": "D",
+        "focus": "Giao hai không gian vector trên F2."
+      }
+    ]
+  },
+  {
+    "topic_id": "20.3",
+    "topic": "Đại số trong thuật toán — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-characteristic_polynomial",
+        "relation": "B",
+        "focus": "Nhánh characteristic polynomial của ma trận."
+      },
+      {
+        "problem_id": "LC-sparse_matrix_det",
+        "relation": "B",
+        "focus": "Nhánh black-box/sparse linear algebra và phép chiếu ngẫu nhiên."
+      },
+      {
+        "problem_id": "LC-pfaffian_of_matrix",
+        "relation": "B",
+        "focus": "Nhánh Pfaffian; không phải determinant thường."
+      }
+    ]
+  },
+  {
+    "topic_id": "21.1",
+    "topic": "Tích chập và Fourier — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-convolution_mod",
+        "relation": "D",
+        "focus": "NTT và padding cho linear convolution."
+      },
+      {
+        "problem_id": "LC-convolution_mod_1000000007",
+        "relation": "D",
+        "focus": "Convolution modulo không thuận NTT trực tiếp."
+      },
+      {
+        "problem_id": "LC-convolution_mod_2_64",
+        "relation": "D",
+        "focus": "Convolution với miền hệ số lớn; kiểm soát khôi phục và overflow."
+      }
+    ]
+  },
+  {
+    "topic_id": "21.2",
+    "topic": "Các phép biến đổi không phải FFT thường — S",
+    "problems": [
+      {
+        "problem_id": "LC-bitwise_and_convolution",
+        "relation": "D",
+        "focus": "AND convolution qua superset zeta/Mobius."
+      },
+      {
+        "problem_id": "LC-bitwise_xor_convolution",
+        "relation": "D",
+        "focus": "Walsh-Hadamard và phép chuẩn hóa nghịch đảo."
+      },
+      {
+        "problem_id": "LC-subset_convolution",
+        "relation": "D",
+        "focus": "Ranked zeta để yêu cầu hai tập chỉ số rời nhau."
+      }
+    ]
+  },
+  {
+    "topic_id": "21.3",
+    "topic": "Kỹ thuật tăng tốc kết hợp — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-product_of_polynomial_sequence",
+        "relation": "D",
+        "focus": "Product tree, chia để trị và convolution theo kích thước."
+      },
+      {
+        "problem_id": "LC-multipoint_evaluation",
+        "relation": "D",
+        "focus": "Product/remainder tree đánh giá nhiều điểm."
+      },
+      {
+        "problem_id": "LC-multipoint_evaluation_on_geometric_sequence",
+        "relation": "B",
+        "focus": "Nhánh đánh giá trên cấp số nhân bằng chirp-Z."
+      }
+    ]
+  },
+  {
+    "topic_id": "22.1",
+    "topic": "Đa thức và FPS — S",
+    "problems": [
+      {
+        "problem_id": "LC-inv_of_formal_power_series",
+        "relation": "D",
+        "focus": "Series inverse và Newton doubling."
+      },
+      {
+        "problem_id": "LC-log_of_formal_power_series",
+        "relation": "D",
+        "focus": "Log FPS bằng derivative, inverse và integral."
+      },
+      {
+        "problem_id": "LC-exp_of_formal_power_series",
+        "relation": "D",
+        "focus": "Exp FPS và Newton iteration với chuẩn hóa hệ số hằng."
+      }
+    ]
+  },
+  {
+    "topic_id": "22.2",
+    "topic": "Hàm sinh và phương pháp hệ số — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-partition_function",
+        "relation": "B",
+        "focus": "Nhánh OGF cho phân hoạch nguyên."
+      },
+      {
+        "problem_id": "LC-bell_number",
+        "relation": "B",
+        "focus": "Nhánh EGF cho phân hoạch tập có nhãn."
+      },
+      {
+        "problem_id": "LC-sharp_p_subset_sum",
+        "relation": "B",
+        "focus": "Đếm subset sum bằng generating function và FPS."
+      }
+    ]
+  },
+  {
+    "topic_id": "22.3",
+    "topic": "Truy hồi tuyến tính và hệ số xa — S",
+    "problems": [
+      {
+        "problem_id": "LC-find_linear_recurrence",
+        "relation": "D",
+        "focus": "Berlekamp-Massey và recurrence tối thiểu trên trường."
+      },
+      {
+        "problem_id": "LC-kth_term_of_linearly_recurrent_sequence",
+        "relation": "D",
+        "focus": "Kitamasa hoặc Bostan-Mori để lấy hệ số xa."
+      },
+      {
+        "problem_id": "LC-consecutive_terms_of_linear_recurrent_sequence",
+        "relation": "D",
+        "focus": "Nhiều hệ số liên tiếp của recurrence, tái sử dụng tính toán đa thức."
+      }
+    ]
+  },
+  {
+    "topic_id": "23.1",
+    "topic": "Xác suất và biến ngẫu nhiên — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1725",
+        "relation": "D",
+        "focus": "Phân phối tổng xúc xắc và xác suất theo trạng thái."
+      },
+      {
+        "problem_id": "CF-476B",
+        "relation": "D",
+        "focus": "Đếm các khả năng và phân phối số lựa chọn ngẫu nhiên."
+      },
+      {
+        "problem_id": "CSES-1727",
+        "relation": "D",
+        "focus": "Kỳ vọng maximum bằng phân phối/tail sums."
+      }
+    ]
+  },
+  {
+    "topic_id": "23.2",
+    "topic": "Kỳ vọng động và Markov chain — C/S",
+    "problems": [
+      {
+        "problem_id": "CF-148D",
+        "relation": "D",
+        "focus": "First-step probability DP và phân biệt lượt hai người."
+      },
+      {
+        "problem_id": "CSES-1726",
+        "relation": "D",
+        "focus": "Markov transitions nhiều bước và indicator cho số ô trống."
+      },
+      {
+        "problem_id": "CF-24D",
+        "relation": "D",
+        "focus": "Hệ phương trình kỳ vọng có self-loop."
+      }
+    ]
+  },
+  {
+    "topic_id": "23.3",
+    "topic": "Bất đẳng thức và thiết kế ngẫu nhiên — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-primality_test",
+        "relation": "B",
+        "focus": "Minh họa kiểm tra xác suất; dùng base xác định nếu nằm trong miền hỗ trợ."
+      },
+      {
+        "problem_id": "LC-factorize",
+        "relation": "B",
+        "focus": "Las Vegas: chỉ xuất thừa số đã kiểm chứng, retry khi cần."
+      },
+      {
+        "problem_id": "LC-sparse_matrix_det",
+        "relation": "B",
+        "focus": "Minh họa đại số ngẫu nhiên; chưa bao phủ martingale/Chernoff."
+      }
+    ]
+  },
+  {
+    "topic_id": "24.1",
+    "topic": "Biểu diễn và thuật toán tuyến tính — N/C",
+    "problems": [
+      {
+        "problem_id": "LC-zalgorithm",
+        "relation": "D",
+        "focus": "Z-box invariant và đoạn khớp với tiền tố."
+      },
+      {
+        "problem_id": "CSES-1753",
+        "relation": "D",
+        "focus": "KMP/prefix function và matches chồng lấn."
+      },
+      {
+        "problem_id": "LC-lyndon_factorization",
+        "relation": "B",
+        "focus": "Nhánh Duval và phân tích Lyndon."
+      }
+    ]
+  },
+  {
+    "topic_id": "24.2",
+    "topic": "Hashing và longest common extension — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1753",
+        "relation": "D",
+        "focus": "Giải lại bằng rolling hash và ghi rõ rủi ro collision."
+      },
+      {
+        "problem_id": "LC-longest_common_substring",
+        "relation": "D",
+        "focus": "Binary search + hash hoặc dùng suffix structure xác định."
+      },
+      {
+        "problem_id": "CSES-2420",
+        "relation": "D",
+        "focus": "Dynamic forward/reverse hash để kiểm tra palindrome."
+      }
+    ]
+  },
+  {
+    "topic_id": "24.3",
+    "topic": "Palindrome và chuỗi ngắn đặc biệt — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-enumerate_palindromes",
+        "relation": "D",
+        "focus": "Manacher odd/even radius."
+      },
+      {
+        "problem_id": "LC-eertree",
+        "relation": "D",
+        "focus": "Palindromic tree, suffix links và hai root đặc biệt."
+      },
+      {
+        "problem_id": "LC-palindromes_in_deque",
+        "relation": "B",
+        "focus": "Nhánh palindrome khi thêm/xóa ở hai đầu."
+      }
+    ]
+  },
+  {
+    "topic_id": "25.1",
+    "topic": "Aho–Corasick và automaton DP — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1731",
+        "relation": "P",
+        "focus": "Đệm: trie + DP đếm cách tách từ trước nhiều mẫu."
+      },
+      {
+        "problem_id": "LC-aho_corasick",
+        "relation": "D",
+        "focus": "Xây failure links và các thông tin automaton của nhiều mẫu."
+      },
+      {
+        "problem_id": "CF-163E",
+        "relation": "D",
+        "focus": "Failure tree + Euler/Fenwick để bật/tắt mẫu."
+      }
+    ]
+  },
+  {
+    "topic_id": "25.2",
+    "topic": "Suffix Array và LCP — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-suffixarray",
+        "relation": "D",
+        "focus": "Xây thứ tự suffix và sentinel."
+      },
+      {
+        "problem_id": "LC-number_of_substrings",
+        "relation": "D",
+        "focus": "Đếm substring khác nhau từ SA và LCP."
+      },
+      {
+        "problem_id": "CSES-2104",
+        "relation": "D",
+        "focus": "Pattern interval trong SA và vị trí xuất hiện nhỏ nhất."
+      }
+    ]
+  },
+  {
+    "topic_id": "25.3",
+    "topic": "Suffix Automaton và Suffix Tree — S",
+    "problems": [
+      {
+        "problem_id": "LC-number_of_substrings",
+        "relation": "D",
+        "focus": "SAM: tổng len[v]-len[link[v]]."
+      },
+      {
+        "problem_id": "LC-longest_common_substring",
+        "relation": "D",
+        "focus": "Đi trên SAM và fallback qua suffix link."
+      },
+      {
+        "problem_id": "CSES-2109",
+        "relation": "D",
+        "focus": "Kth substring có xét số lần xuất hiện; propagate occurrence counts."
+      }
+    ]
+  },
+  {
+    "topic_id": "25.4",
+    "topic": "Automata và chỉ mục nén — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-suffixarray",
+        "relation": "P",
+        "focus": "Đệm: thứ tự suffix trước khi học BWT/LF mapping."
+      },
+      {
+        "problem_id": "LC-static_range_frequency",
+        "relation": "P",
+        "focus": "Đệm: rank/frequency trên prefix, thao tác nền của compressed index."
+      },
+      {
+        "problem_id": "LC-number_of_substrings",
+        "relation": "P",
+        "focus": "Đệm về chỉ mục substring; ba bài này chưa yêu cầu cài FM-index."
+      }
+    ]
+  },
+  {
+    "topic_id": "26.1",
+    "topic": "Các primitive 2D — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-2189",
+        "relation": "D",
+        "focus": "Orientation bằng cross product chính xác."
+      },
+      {
+        "problem_id": "CSES-2190",
+        "relation": "D",
+        "focus": "Intersection với endpoint, overlap và collinear."
+      },
+      {
+        "problem_id": "LC-sort_points_by_argument",
+        "relation": "D",
+        "focus": "Polar sort bằng half-plane và strict weak ordering."
+      }
+    ]
+  },
+  {
+    "topic_id": "26.2",
+    "topic": "Polygon, convexity và lattice — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-static_convex_hull",
+        "relation": "D",
+        "focus": "Monotone chain và chính sách xử lý điểm thẳng hàng."
+      },
+      {
+        "problem_id": "LC-furthest_pair",
+        "relation": "D",
+        "focus": "Convex hull + rotating calipers."
+      },
+      {
+        "problem_id": "CSES-2193",
+        "relation": "D",
+        "focus": "Pick theorem và số lattice points trên biên bằng gcd."
+      }
+    ]
+  },
+  {
+    "topic_id": "26.3",
+    "topic": "Sweep line và metric transformations — C/S",
+    "problems": [
+      {
+        "problem_id": "LC-area_of_union_of_rectangles",
+        "relation": "D",
+        "focus": "Sweep line + segment tree độ phủ, giữ độ dài thật khi nén."
+      },
+      {
+        "problem_id": "LC-closest_pair",
+        "relation": "D",
+        "focus": "Closest pair bằng chia để trị hoặc đường quét."
+      },
+      {
+        "problem_id": "LC-manhattanmst",
+        "relation": "D",
+        "focus": "Biến đổi tọa độ và tạo tập cạnh ứng viên có chứng minh."
+      }
+    ]
+  },
+  {
+    "topic_id": "27.1",
+    "topic": "Nửa mặt phẳng, Voronoi và hình học lồi — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-minimum_enclosing_circle",
+        "relation": "B",
+        "focus": "Nhánh randomized incremental enclosing circle."
+      },
+      {
+        "problem_id": "LG-P4196",
+        "relation": "B",
+        "focus": "Nhánh half-plane intersection của các miền lồi."
+      },
+      {
+        "problem_id": "LC-euclidean_mst",
+        "relation": "B",
+        "focus": "Nhánh Delaunay để lấy tập cạnh ứng viên cho Euclidean MST."
+      }
+    ]
+  },
+  {
+    "topic_id": "27.2",
+    "topic": "3D và hình học tính toán số — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-static_convex_hull",
+        "relation": "P",
+        "focus": "Đệm 2D: orientation và tổ chức biên hull trước không gian 3D."
+      },
+      {
+        "problem_id": "LG-P4724",
+        "relation": "D",
+        "focus": "3D convex hull và diện tích mặt; xử lý đồng phẳng/suy biến."
+      },
+      {
+        "problem_id": "LC-closest_pair",
+        "relation": "B",
+        "focus": "Nhánh tìm kiếm hình học chính xác; vẫn là dữ liệu 2D của đề."
+      }
+    ]
+  },
+  {
+    "topic_id": "27.3",
+    "topic": "Phương pháp số và tối ưu — C/S/R",
+    "problems": [
+      {
+        "problem_id": "CF-780B",
+        "relation": "D",
+        "focus": "Hàm một chiều lồi và kiểm soát sai số tối ưu."
+      },
+      {
+        "problem_id": "CF-1730B",
+        "relation": "D",
+        "focus": "So sánh tối ưu số với suy ra công thức chính xác."
+      },
+      {
+        "problem_id": "LG-P4525",
+        "relation": "B",
+        "focus": "Nhánh adaptive Simpson và điều kiện dừng theo sai số."
+      }
+    ]
+  },
+  {
+    "topic_id": "28.1",
+    "topic": "Trạng thái thắng/thua và Nim — N/C",
+    "problems": [
+      {
+        "problem_id": "CSES-1097",
+        "relation": "D",
+        "focus": "Minimax bằng score difference trên đoạn."
+      },
+      {
+        "problem_id": "CSES-1098",
+        "relation": "D",
+        "focus": "Nim thường và chứng minh Nim-sum."
+      },
+      {
+        "problem_id": "CSES-1099",
+        "relation": "D",
+        "focus": "Misere Nim: xét riêng các đống toàn kích thước 1."
+      }
+    ]
+  },
+  {
+    "topic_id": "28.2",
+    "topic": "Sprague–Grundy và trò chơi tổng — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-2207",
+        "relation": "D",
+        "focus": "Mex và Grundy cho game tách heap."
+      },
+      {
+        "problem_id": "CF-15C",
+        "relation": "D",
+        "focus": "Biến đổi cấu hình thành XOR của những heap tương đương."
+      },
+      {
+        "problem_id": "CF-768E",
+        "relation": "D",
+        "focus": "Xác định trạng thái Grundy trước khi XOR các game độc lập."
+      }
+    ]
+  },
+  {
+    "topic_id": "28.3",
+    "topic": "Chu trình, hòa và game search — C/S/R",
+    "problems": [
+      {
+        "problem_id": "CSES-1729",
+        "relation": "P",
+        "focus": "Đệm: win/lose trên DAG trạng thái hữu hạn."
+      },
+      {
+        "problem_id": "CF-936B",
+        "relation": "D",
+        "focus": "Game graph có chu trình; phân biệt win/lose/draw và dựng đường đi."
+      },
+      {
+        "problem_id": "CF-1382B",
+        "relation": "B",
+        "focus": "Nhánh game tuần tự có chiến lược; chưa phải bài cài alpha-beta/MCTS."
+      }
+    ]
+  },
+  {
+    "topic_id": "29.1",
+    "topic": "Không gian mũ nhưng có cấu trúc — C/S",
+    "problems": [
+      {
+        "problem_id": "CSES-1628",
+        "relation": "D",
+        "focus": "MITM để giảm số trạng thái mũ."
+      },
+      {
+        "problem_id": "LC-maximum_independent_set",
+        "relation": "D",
+        "focus": "Branch-and-bound/bitset hoặc MITM tùy giới hạn."
+      },
+      {
+        "problem_id": "LC-chromatic_number",
+        "relation": "D",
+        "focus": "Thuật toán exact exponential theo số đỉnh."
+      }
+    ]
+  },
+  {
+    "topic_id": "29.2",
+    "topic": "Parameterized algorithms — S/R",
+    "problems": [
+      {
+        "problem_id": "LC-maximum_independent_set",
+        "relation": "P",
+        "focus": "Đệm về tham số N nhỏ; không đồng nhất với FPT theo kích thước nghiệm."
+      },
+      {
+        "problem_id": "LC-minimum_steiner_tree",
+        "relation": "D",
+        "focus": "Subset DP theo số terminal, khai thác tham số nhỏ."
+      },
+      {
+        "problem_id": "LC-tree_decomposition_width_2",
+        "relation": "B",
+        "focus": "Nhánh cấu trúc: nhận diện/dựng decomposition độ rộng 2, trước DP theo treewidth."
+      }
+    ]
+  },
+  {
+    "topic_id": "29.3",
+    "topic": "Randomization và heuristic — C/S/R",
+    "problems": [
+      {
+        "problem_id": "LC-factorize",
+        "relation": "D",
+        "focus": "Randomized factorization có kiểm chứng và retry."
+      },
+      {
+        "problem_id": "LC-minimum_enclosing_circle",
+        "relation": "D",
+        "focus": "Randomized incremental algorithm và backwards analysis."
+      },
+      {
+        "problem_id": "LC-sparse_matrix_det",
+        "relation": "B",
+        "focus": "Nhánh randomized linear algebra với xác suất lỗi được kiểm soát."
+      }
+    ]
+  },
+  {
+    "topic_id": "30.1",
+    "topic": "Thay đổi góc nhìn — N/C/S",
+    "problems": [
+      {
+        "problem_id": "CF-1398C",
+        "relation": "D",
+        "focus": "Đổi biểu diễn để ràng buộc đoạn trở thành cặp prefix."
+      },
+      {
+        "problem_id": "CF-786B",
+        "relation": "D",
+        "focus": "Đổi mô hình đồ thị bằng node đại diện cho đoạn."
+      },
+      {
+        "problem_id": "CF-1082G",
+        "relation": "D",
+        "focus": "Đổi bài chọn tập thành maximum closure/min-cut."
+      }
+    ]
+  },
+  {
+    "topic_id": "30.2",
+    "topic": "Constructive và bất biến — C/S",
+    "problems": [
+      {
+        "problem_id": "CF-1355D",
+        "relation": "D",
+        "focus": "Tìm invariant và dựng một cấu hình chứng nhận điều kiện đủ."
+      },
+      {
+        "problem_id": "CF-1470D",
+        "relation": "D",
+        "focus": "Dựng tập đỉnh theo cấu trúc đồ thị và chứng minh hợp lệ."
+      },
+      {
+        "problem_id": "CF-388B",
+        "relation": "D",
+        "focus": "Gadget đồ thị để mã hóa số đường đi mong muốn."
+      }
+    ]
+  },
+  {
+    "topic_id": "30.3",
+    "topic": "Interactive và communication — C/S/R",
+    "problems": [
+      {
+        "problem_id": "CF-679A",
+        "relation": "D",
+        "focus": "Interactive nhận dạng với số query nhỏ; protocol và flush."
+      },
+      {
+        "problem_id": "CF-1520F1",
+        "relation": "D",
+        "focus": "Interactive binary search với oracle tổng đoạn."
+      },
+      {
+        "problem_id": "CF-1407C",
+        "relation": "D",
+        "focus": "So sánh qua hai query modulo để dựng hoán vị."
+      }
+    ]
+  },
+  {
+    "topic_id": "30.4",
+    "topic": "Các phép kết hợp đáng chủ động nhận diện — C/S",
+    "problems": [
+      {
+        "problem_id": "CF-600E",
+        "relation": "D",
+        "focus": "Tree traversal + small-to-large/sack + bộ đếm tần suất."
+      },
+      {
+        "problem_id": "CF-1416D",
+        "relation": "D",
+        "focus": "Xử lý ngược + reconstruction tree + subtree segment tree."
+      },
+      {
+        "problem_id": "LC-frequency_table_of_tree_distance",
+        "relation": "D",
+        "focus": "Centroid decomposition + polynomial convolution."
+      }
+    ]
+  }
+]

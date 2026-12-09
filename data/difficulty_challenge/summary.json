@@ -1,0 +1,72 @@
+{
+  "< 2100": 58,
+  "2100 - 2299": 30,
+  "2300 - 2499": 30,
+  "2500 - 2699": 30,
+  "2700+": 30,
+  "gap_fill": {
+    "2100 - 2299": {
+      "needed": 10,
+      "added": 10,
+      "names": [
+        "Ant colony",
+        "Circular RMQ",
+        "XOR and Favorite Number",
+        "Max Median",
+        "Blood Cousins",
+        "Magic Numbers",
+        "A and B and Lecture Rooms",
+        "Gerald and Giant Chess",
+        "Round Subset",
+        "Array Shrinking"
+      ]
+    },
+    "2500 - 2699": {
+      "needed": 18,
+      "added": 18,
+      "names": [
+        "The Sum of the k-th Powers",
+        "Beautiful numbers",
+        "Willem, Chtholly and Seniorious",
+        "Tanya and Password",
+        "Least Cost Bracket Sequence",
+        "Destiny",
+        "Mass Change Queries",
+        "Ivan and Burgers",
+        "Triple Attack",
+        "Permutation Blackhole",
+        "Bits And Pieces",
+        "Inversion SwapSort",
+        "Hacking Numbers (Hard Version)",
+        "Product Sum",
+        "Mike and Fish",
+        "Arpa’s overnight party and Mehrdad’s silent entering",
+        "Sign on Fence",
+        "Mocha and Diana (Hard Version)"
+      ]
+    },
+    "2700+": {
+      "needed": 17,
+      "added": 17,
+      "names": [
+        "LCIS",
+        "Vowels",
+        "Escape Through Leaf",
+        "Query Jungle",
+        "Arpa’s letter-marked tree and Mehrdad’s Dokhtar-kosh paths",
+        "Serega and Fun",
+        "Pudding Monsters",
+        "Points",
+        "Subset with Zero Sum",
+        "Kia Bakes a Cake",
+        "Case of Computer Network",
+        "Sum",
+        "Gellyfish and Forget-Me-Not",
+        "Hamed and AghaBalaSar",
+        "Kazaee",
+        "Power Tower",
+        "Gosha is hunting"
+      ]
+    }
+  }
+}

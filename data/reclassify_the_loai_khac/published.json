@@ -1,0 +1,15 @@
+{
+  "spreadsheet_id": "1YFx9kPEHf_OJk3snWNTh-OHWhbZpWEXorI7rlCzEm_o",
+  "source_category": "Thể loại khác",
+  "exercises_remaining_in_source": 0,
+  "changed_original_cells": [],
+  "verification_errors": [],
+  "reclassified_counts": {
+    "Brute Force": 4,
+    "DP - Greedy": 21,
+    "Data Structure": 9,
+    "Graph - Tree": 11,
+    "Adhoc - Mathematic": 7,
+    "String": 3
+  }
+}

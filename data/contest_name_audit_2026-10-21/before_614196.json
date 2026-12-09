@@ -1,0 +1,281 @@
+{
+  "id": "614196",
+  "fields": [
+    {
+      "name": "contestEditFormSubmitted",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "clientTimezoneOffset",
+      "type": "hidden",
+      "value": "420",
+      "checked": false
+    },
+    {
+      "name": "englishName",
+      "type": "text",
+      "value": "Kiểm tra hẻ (giờ quỷ)",
+      "checked": false
+    },
+    {
+      "name": "russianName",
+      "type": "text",
+      "value": "Kiểm tra hẻ (giờ quỷ)",
+      "checked": false
+    },
+    {
+      "name": "untaggedContestType",
+      "type": "select-one",
+      "value": "IOI",
+      "selected": [
+        "IOI"
+      ]
+    },
+    {
+      "name": "initialDatetime",
+      "type": "hidden",
+      "value": "Jun/04/2025 18:30",
+      "checked": false
+    },
+    {
+      "name": "startDay",
+      "type": "text",
+      "value": "Jun/04/2025",
+      "checked": false
+    },
+    {
+      "name": "startTime",
+      "type": "text",
+      "value": "22:30",
+      "checked": false
+    },
+    {
+      "name": "duration",
+      "type": "text",
+      "value": "120",
+      "checked": false
+    },
+    {
+      "name": "visibility",
+      "type": "select-one",
+      "value": "PRIVATE",
+      "selected": [
+        "PRIVATE"
+      ]
+    },
+    {
+      "name": "attachParentContest",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "participationType",
+      "type": "select-one",
+      "value": "PERSONS_ONLY",
+      "selected": [
+        "PERSONS_ONLY"
+      ]
+    },
+    {
+      "name": "freezeDuration",
+      "type": "text",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "initialUnfreezeTime",
+      "type": "hidden",
+      "value": "Jun/04/2025 18:30",
+      "checked": false
+    },
+    {
+      "name": "unfreezeDay",
+      "type": "text",
+      "value": "Jun/04/2025",
+      "checked": false
+    },
+    {
+      "name": "unfreezeTime",
+      "type": "text",
+      "value": "22:30",
+      "checked": false
+    },
+    {
+      "name": "allowedPractice",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedVirtual",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedOutOfCompetition",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedSelfRegistration",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedViewForNonRegistered",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedCommonStatus",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "viewTestdataPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "submitViewPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "languages",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "useProgramTypeExtraTimeFactors",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedStatements",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedStandings",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "season",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "contestType",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "icpcRegion",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "country",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "city",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "difficulty",
+      "type": "hidden",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "websiteUrl",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "russianLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    }
+  ],
+  "problems": [
+    {
+      "index": "A",
+      "name": "Cạnh đôi",
+      "editLink": "/gym/614196/problems/edit/3421078"
+    },
+    {
+      "index": "B",
+      "name": "Xếp khối gỗ",
+      "editLink": "/gym/614196/problems/edit/3421079"
+    },
+    {
+      "index": "C",
+      "name": "Vòng tròn số",
+      "editLink": "/gym/614196/problems/edit/3421080"
+    }
+  ],
+  "dashboardTitle": "Dashboard - Kiểm tra hẻ (giờ quỷ) - Codeforces"
+}

@@ -1,0 +1,310 @@
+{
+  "id": "725886",
+  "fields": [
+    {
+      "name": "contestEditFormSubmitted",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "clientTimezoneOffset",
+      "type": "hidden",
+      "value": "420",
+      "checked": false
+    },
+    {
+      "name": "englishName",
+      "type": "text",
+      "value": "Contest Điều Kiện - Rẽ Nh&aacute;nh",
+      "checked": false
+    },
+    {
+      "name": "russianName",
+      "type": "text",
+      "value": "Contest Điều Kiện - Rẽ Nh&aacute;nh",
+      "checked": false
+    },
+    {
+      "name": "untaggedContestType",
+      "type": "select-one",
+      "value": "ICPC",
+      "selected": [
+        "ICPC"
+      ]
+    },
+    {
+      "name": "initialDatetime",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startDay",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startTime",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "duration",
+      "type": "text",
+      "value": "120",
+      "checked": false
+    },
+    {
+      "name": "visibility",
+      "type": "select-one",
+      "value": "PRIVATE",
+      "selected": [
+        "PRIVATE"
+      ]
+    },
+    {
+      "name": "participationType",
+      "type": "select-one",
+      "value": "PERSONS_AND_TEAMS",
+      "selected": [
+        "PERSONS_AND_TEAMS"
+      ]
+    },
+    {
+      "name": "freezeDuration",
+      "type": "text",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "initialUnfreezeTime",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeDay",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeTime",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "allowedPractice",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedVirtual",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedOutOfCompetition",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedSelfRegistration",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedViewForNonRegistered",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedCommonStatus",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "viewTestdataPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "submitViewPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "languages",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "useProgramTypeExtraTimeFactors",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedStatements",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedStandings",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "season",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "contestType",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "icpcRegion",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "country",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "city",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "difficulty",
+      "type": "hidden",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "websiteUrl",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "russianLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    }
+  ],
+  "problems": [
+    {
+      "index": "A",
+      "name": "Giới thiệu giới tính",
+      "editLink": "/gym/725886/problems/edit/4420638"
+    },
+    {
+      "index": "B",
+      "name": "Giới thiệu giới tính đầy đủ",
+      "editLink": "/gym/725886/problems/edit/4420639"
+    },
+    {
+      "index": "C",
+      "name": "Hai dòng giới thiệu",
+      "editLink": "/gym/725886/problems/edit/4420640"
+    },
+    {
+      "index": "D",
+      "name": "Nói ngược giới tính",
+      "editLink": "/gym/725886/problems/edit/4420641"
+    },
+    {
+      "index": "E",
+      "name": "Phân loại HIGH MID LOW",
+      "editLink": "/gym/725886/problems/edit/4420642"
+    },
+    {
+      "index": "F",
+      "name": "Ba cạnh tam giác",
+      "editLink": "/gym/725886/problems/edit/4420643"
+    },
+    {
+      "index": "G",
+      "name": "So sánh với 6",
+      "editLink": "/gym/725886/problems/edit/4420644"
+    },
+    {
+      "index": "H",
+      "name": "So sánh với 10",
+      "editLink": "/gym/725886/problems/edit/4420645"
+    },
+    {
+      "index": "I",
+      "name": "Máy tính sáu phép toán",
+      "editLink": "/gym/725886/problems/edit/4420646"
+    },
+    {
+      "index": "J",
+      "name": "Điểm thuộc đoạn",
+      "editLink": "/gym/725886/problems/edit/4420647"
+    }
+  ],
+  "dashboardTitle": "Dashboard - Contest Điều Kiện - Rẽ Nhánh - Codeforces"
+}

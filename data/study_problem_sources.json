@@ -1,0 +1,2585 @@
+{
+  "problems": {
+    "CF-1082G": {
+      "name": "Petya and Graph",
+      "rating": 2400,
+      "tags": [
+        "flows",
+        "graphs"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1082/G",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1093E": {
+      "name": "Intersection of Permutations",
+      "rating": 2400,
+      "tags": [
+        "data structures"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1093/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1207F": {
+      "name": "Remainder Problem",
+      "rating": 2100,
+      "tags": [
+        "brute force",
+        "data structures",
+        "implementation"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1207/F",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1284G": {
+      "name": "Seollal",
+      "rating": 3300,
+      "tags": [
+        "graphs"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1284/G",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1355D": {
+      "name": "Game With Array",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1355/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1382B": {
+      "name": "Sequential Nim",
+      "rating": 1100,
+      "tags": [
+        "dp",
+        "games"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1382/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1398C": {
+      "name": "Good Subarrays",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "dp",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1398/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-13E": {
+      "name": "Holes",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dsu"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/13/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1407C": {
+      "name": "Chocolate Bunny",
+      "rating": 1600,
+      "tags": [
+        "constructive algorithms",
+        "interactive",
+        "math",
+        "two pointers"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1407/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1416D": {
+      "name": "Graph and Queries",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs",
+        "implementation",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1416/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1470D": {
+      "name": "Strange Housing",
+      "rating": 2200,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graph matchings",
+        "graphs",
+        "greedy"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1470/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-148D": {
+      "name": "Bag of mice",
+      "rating": 1800,
+      "tags": [
+        "dp",
+        "games",
+        "math",
+        "probabilities"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/148/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1520F1": {
+      "name": "Guess the K-th Zero (Easy version)",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "interactive"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1520/F1",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-15C": {
+      "name": "Industrial Nim",
+      "rating": 2000,
+      "tags": [
+        "games"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/15/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-163E": {
+      "name": "e-Government",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "strings",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/163/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1706E": {
+      "name": "Qpwoeirut and Vertices",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dfs and similar",
+        "divide and conquer",
+        "dsu",
+        "greedy",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1706/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1730B": {
+      "name": "Meeting on the Line",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "geometry",
+        "greedy",
+        "implementation",
+        "math",
+        "ternary search"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1730/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1850H": {
+      "name": "The Third Letter",
+      "rating": 1700,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "greedy",
+        "implementation"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1850/H",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-1A": {
+      "name": "Theatre Square",
+      "rating": 1000,
+      "tags": [
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1/A",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-20C": {
+      "name": "Dijkstra?",
+      "rating": 1900,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/20/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-231A": {
+      "name": "Team",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "greedy"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/231/A",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-24D": {
+      "name": "Broken robot",
+      "rating": 2400,
+      "tags": [
+        "dp",
+        "math",
+        "probabilities"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/24/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-25D": {
+      "name": "Roads not only in Berland",
+      "rating": 1900,
+      "tags": [
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/25/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-321E": {
+      "name": "Ciel and Gondolas",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dp"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/321/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-372C": {
+      "name": "Watching Fireworks is Fun",
+      "rating": 2100,
+      "tags": [
+        "data structures",
+        "dp",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/372/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-388B": {
+      "name": "Fox and Minimal path",
+      "rating": 1900,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "graphs",
+        "implementation",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/388/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-438D": {
+      "name": "The Child and Sequence",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/438/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-476B": {
+      "name": "Dreamoon and WiFi",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "dp",
+        "math",
+        "probabilities"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/476/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-4A": {
+      "name": "Watermelon",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/4/A",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-600E": {
+      "name": "Lomsat gelral",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/600/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-609E": {
+      "name": "Minimum spanning tree for each edge",
+      "rating": 2100,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/609/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-613D": {
+      "name": "Kingdom and its Cities",
+      "rating": 2800,
+      "tags": [
+        "dfs and similar",
+        "divide and conquer",
+        "dp",
+        "graphs",
+        "sortings",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/613/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-671D": {
+      "name": "Roads in Yusland",
+      "rating": 2900,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/671/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-679A": {
+      "name": "Bear and Prime 100",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "interactive",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/679/A",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-706B": {
+      "name": "Interesting drink",
+      "rating": 1100,
+      "tags": [
+        "binary search",
+        "dp",
+        "implementation"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/706/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-706D": {
+      "name": "Vasiliy's Multiset",
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/706/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-710F": {
+      "name": "String Set Queries",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "data structures",
+        "hashing",
+        "interactive",
+        "string suffix structures",
+        "strings"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/710/F",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-713C": {
+      "name": "Sonya and Problem Wihtout a Legend",
+      "rating": 2300,
+      "tags": [
+        "dp",
+        "sortings"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/713/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-768E": {
+      "name": "Game of Stones",
+      "rating": 2100,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "games"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/768/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-780B": {
+      "name": "The Meeting Place Cannot Be Changed",
+      "rating": 1600,
+      "tags": [
+        "binary search"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/780/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-786B": {
+      "name": "Legacy",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "graphs",
+        "shortest paths"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/786/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-813F": {
+      "name": "Bipartite Checking",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/813/F",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-817E": {
+      "name": "Choosing The Commander",
+      "rating": 2000,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "trees"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/817/E",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-833B": {
+      "name": "The Bakery",
+      "rating": 2200,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "two pointers"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/833/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-845G": {
+      "name": "Shortest Path Problem?",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "math"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/845/G",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-86D": {
+      "name": "Powerful array",
+      "rating": 2200,
+      "tags": [
+        "data structures",
+        "implementation",
+        "math",
+        "two pointers"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/86/D",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-891C": {
+      "name": "Envy",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/891/C",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-920F": {
+      "name": "SUM and REPLACE",
+      "rating": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dsu",
+        "number theory"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/920/F",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-936B": {
+      "name": "Sleepy Game",
+      "rating": 2100,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "games",
+        "graphs"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/936/B",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CF-940F": {
+      "name": "Machine Learning",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "data structures"
+      ],
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/940/F",
+      "source": "https://codeforces.com/api/problemset.problems",
+      "checked": "2026-10-19",
+      "verification": "official_api"
+    },
+    "CSES-1079": {
+      "name": "Binomial Coefficients",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1079",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1081": {
+      "name": "Common Divisors",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1081",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1091": {
+      "name": "Concert Tickets",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1091",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1095": {
+      "name": "Exponentiation",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1095",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1097": {
+      "name": "Removal Game",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1097",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1098": {
+      "name": "Nim Game II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1098",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1099": {
+      "name": "Stair Game",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1099",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1133": {
+      "name": "Tree Distances II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1133",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1136": {
+      "name": "Counting Paths",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1136",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1143": {
+      "name": "Hotel Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1143",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1145": {
+      "name": "Increasing Subsequence",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1145",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1158": {
+      "name": "Book Shop",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1158",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1164": {
+      "name": "Room Allocation",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1164",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1192": {
+      "name": "Counting Rooms",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1192",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1195": {
+      "name": "Flight Discount",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1195",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1620": {
+      "name": "Factory Machines",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1620",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1628": {
+      "name": "Meet in the Middle",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1628",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1629": {
+      "name": "Movie Festival",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1629",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1630": {
+      "name": "Tasks and Deadlines",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1630",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1633": {
+      "name": "Dice Combinations",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1633",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1639": {
+      "name": "Edit Distance",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1639",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1640": {
+      "name": "Sum of Two Values",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1640",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1644": {
+      "name": "Maximum Subarray Sum II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1644",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1645": {
+      "name": "Nearest Smaller Values",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1645",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1646": {
+      "name": "Static Range Sum Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1646",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1647": {
+      "name": "Static Range Minimum Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1647",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1648": {
+      "name": "Dynamic Range Sum Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1648",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1649": {
+      "name": "Dynamic Range Minimum Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1649",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1652": {
+      "name": "Forest Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1652",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1653": {
+      "name": "Elevator Rides",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1653",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1667": {
+      "name": "Message Route",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1667",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1673": {
+      "name": "High Score",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1673",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1675": {
+      "name": "Road Reparation",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1675",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1676": {
+      "name": "Road Construction",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1676",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1679": {
+      "name": "Course Schedule",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1679",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1691": {
+      "name": "Mail Delivery",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1691",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1694": {
+      "name": "Download Speed",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1694",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1695": {
+      "name": "Police Chase",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1695",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1725": {
+      "name": "Dice Probability",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1725",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1726": {
+      "name": "Moving Robots",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1726",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1727": {
+      "name": "Candy Lottery",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1727",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1729": {
+      "name": "Stick Game",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1729",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1731": {
+      "name": "Word Combinations",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1731",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1734": {
+      "name": "Distinct Values Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1734",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1737": {
+      "name": "Range Queries and Copies",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1737",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1739": {
+      "name": "Forest Queries II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1739",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1745": {
+      "name": "Money Sums",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1745",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-1753": {
+      "name": "String Matching",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1753",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2085": {
+      "name": "Monster Game II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2085",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2086": {
+      "name": "Subarray Squares",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2086",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2088": {
+      "name": "Knuth Division",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2088",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2104": {
+      "name": "Pattern Positions",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2104",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2109": {
+      "name": "Substring Order II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2109",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2130": {
+      "name": "Distinct Routes II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2130",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2134": {
+      "name": "Path Queries II",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2134",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2181": {
+      "name": "Counting Tilings",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2181",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2189": {
+      "name": "Point Location Test",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2189",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2190": {
+      "name": "Line Segment Intersection",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2190",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2193": {
+      "name": "Polygon Lattice Points",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2193",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2207": {
+      "name": "Grundy's Game",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2207",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2209": {
+      "name": "Counting Necklaces",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2209",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2210": {
+      "name": "Counting Grids",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2210",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2220": {
+      "name": "Counting Numbers",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2220",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "CSES-2420": {
+      "name": "Palindrome Queries",
+      "rating": null,
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/2420",
+      "source": "https://cses.fi/problemset/",
+      "checked": "2026-10-19",
+      "verification": "official_index"
+    },
+    "LC-addition_of_big_integers": {
+      "name": "Addition of Big Integers",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/addition_of_big_integers",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/big_integer/addition_of_big_integers/task.md",
+      "info_path": "big_integer/addition_of_big_integers/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-aho_corasick": {
+      "name": "Aho Corasick",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/aho_corasick",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/aho_corasick/task.md",
+      "info_path": "string/aho_corasick/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-area_of_union_of_rectangles": {
+      "name": "Area of Union of Rectangles",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/area_of_union_of_rectangles",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/area_of_union_of_rectangles/task.md",
+      "info_path": "data_structure/area_of_union_of_rectangles/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-assignment": {
+      "name": "Assignment Problem",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/assignment",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/assignment/task.md",
+      "info_path": "graph/assignment/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-associative_array": {
+      "name": "Associative Array",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/associative_array",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/associative_array/task.md",
+      "info_path": "data_structure/associative_array/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-bell_number": {
+      "name": "Bell Number",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/bell_number",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/bell_number/task.md",
+      "info_path": "enumerative_combinatorics/bell_number/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-biconnected_components": {
+      "name": "Biconnected Components",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/biconnected_components",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/biconnected_components/task.md",
+      "info_path": "graph/biconnected_components/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-binomial_coefficient": {
+      "name": "Binomial Coefficient",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/binomial_coefficient",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/binomial_coefficient/task.md",
+      "info_path": "enumerative_combinatorics/binomial_coefficient/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-binomial_coefficient_prime_mod": {
+      "name": "Binomial Coefficient (Prime Mod)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/binomial_coefficient_prime_mod",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/binomial_coefficient_prime_mod/task.md",
+      "info_path": "enumerative_combinatorics/binomial_coefficient_prime_mod/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-bipartitematching": {
+      "name": "Matching on Bipartite Graph",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/bipartitematching",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/bipartitematching/task.md",
+      "info_path": "graph/bipartitematching/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-bitwise_and_convolution": {
+      "name": "Bitwise And Convolution",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/bitwise_and_convolution",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/convolution/bitwise_and_convolution/task.md",
+      "info_path": "convolution/bitwise_and_convolution/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-bitwise_xor_convolution": {
+      "name": "Bitwise Xor Convolution",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/bitwise_xor_convolution",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/convolution/bitwise_xor_convolution/task.md",
+      "info_path": "convolution/bitwise_xor_convolution/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-cartesian_tree": {
+      "name": "Cartesian Tree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/cartesian_tree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/cartesian_tree/task.md",
+      "info_path": "tree/cartesian_tree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-characteristic_polynomial": {
+      "name": "Characteristic Polynomial",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/characteristic_polynomial",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/characteristic_polynomial/task.md",
+      "info_path": "linear_algebra/characteristic_polynomial/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-chordal_graph_recognition": {
+      "name": "Chordal Graph Recognition",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/chordal_graph_recognition",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/chordal_graph_recognition/task.md",
+      "info_path": "graph/chordal_graph_recognition/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-chromatic_number": {
+      "name": "Chromatic Number",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/chromatic_number",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/chromatic_number/task.md",
+      "info_path": "graph/chromatic_number/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-chromatic_polynomial": {
+      "name": "Chromatic Polynomial",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/chromatic_polynomial",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/chromatic_polynomial/task.md",
+      "info_path": "graph/chromatic_polynomial/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-closest_pair": {
+      "name": "Closest Pair of Points",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/closest_pair",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/closest_pair/task.md",
+      "info_path": "geo/closest_pair/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-consecutive_terms_of_linear_recurrent_sequence": {
+      "name": "Consecutive Terms of Linear Recurrent Sequence",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/consecutive_terms_of_linear_recurrent_sequence",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/other/consecutive_terms_of_linear_recurrent_sequence/task.md",
+      "info_path": "other/consecutive_terms_of_linear_recurrent_sequence/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-convolution_mod": {
+      "name": "Convolution",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/convolution_mod",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/convolution/convolution_mod/task.md",
+      "info_path": "convolution/convolution_mod/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-convolution_mod_1000000007": {
+      "name": "Convolution (Mod 1,000,000,007)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/convolution_mod_1000000007",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/convolution/convolution_mod_1000000007/task.md",
+      "info_path": "convolution/convolution_mod_1000000007/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-convolution_mod_2_64": {
+      "name": "Convolution (Mod 2^64)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/convolution_mod_2_64",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/convolution/convolution_mod_2_64/task.md",
+      "info_path": "convolution/convolution_mod_2_64/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-counting_c4": {
+      "name": "Counting $C _ 4$'s",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/counting_c4",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/counting_c4/task.md",
+      "info_path": "graph/counting_c4/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-counting_eulerian_circuits": {
+      "name": "Counting Eulerian Circuits",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/counting_eulerian_circuits",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/counting_eulerian_circuits/task.md",
+      "info_path": "graph/counting_eulerian_circuits/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-counting_spanning_tree_directed": {
+      "name": "Counting Spanning Trees (Directed)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/counting_spanning_tree_directed",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/counting_spanning_tree_directed/task.md",
+      "info_path": "graph/counting_spanning_tree_directed/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-counting_spanning_tree_undirected": {
+      "name": "Counting Spanning Trees (Undirected)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/counting_spanning_tree_undirected",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/counting_spanning_tree_undirected/task.md",
+      "info_path": "graph/counting_spanning_tree_undirected/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-directedmst": {
+      "name": "Directed MST",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/directedmst",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/directedmst/task.md",
+      "info_path": "graph/directedmst/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-discrete_logarithm_mod": {
+      "name": "Discrete Logarithm",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/discrete_logarithm_mod",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/discrete_logarithm_mod/task.md",
+      "info_path": "number_theory/discrete_logarithm_mod/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dominatortree": {
+      "name": "Dominator Tree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dominatortree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/dominatortree/task.md",
+      "info_path": "graph/dominatortree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_graph_vertex_add_component_sum": {
+      "name": "Dynamic Graph Vertex Add Component Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_graph_vertex_add_component_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/dynamic_graph_vertex_add_component_sum/task.md",
+      "info_path": "graph/dynamic_graph_vertex_add_component_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_point_set_rectangle_affine_rectangle_sum": {
+      "name": "Dynamic Point Rectangle Affine Rectangle Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_point_set_rectangle_affine_rectangle_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/dynamic_point_set_rectangle_affine_rectangle_sum/task.md",
+      "info_path": "data_structure/dynamic_point_set_rectangle_affine_rectangle_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_sequence_range_affine_range_sum": {
+      "name": "Dynamic Sequence Range Affine Range Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_sequence_range_affine_range_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/dynamic_sequence_range_affine_range_sum/task.md",
+      "info_path": "data_structure/dynamic_sequence_range_affine_range_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_tree_subtree_add_subtree_sum": {
+      "name": "Dynamic Tree Subtree Add Subtree Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_tree_subtree_add_subtree_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/dynamic_tree_subtree_add_subtree_sum/task.md",
+      "info_path": "tree/dynamic_tree_subtree_add_subtree_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_tree_vertex_add_path_sum": {
+      "name": "Dynamic Tree Vertex Add Path Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_tree_vertex_add_path_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/dynamic_tree_vertex_add_path_sum/task.md",
+      "info_path": "tree/dynamic_tree_vertex_add_path_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_tree_vertex_add_subtree_sum": {
+      "name": "Dynamic Tree Vertex Add Subtree Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_tree_vertex_add_subtree_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/dynamic_tree_vertex_add_subtree_sum/task.md",
+      "info_path": "tree/dynamic_tree_vertex_add_subtree_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-dynamic_tree_vertex_set_path_composite": {
+      "name": "Dynamic Tree Vertex Set Path Composite",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/dynamic_tree_vertex_set_path_composite",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/dynamic_tree_vertex_set_path_composite/task.md",
+      "info_path": "tree/dynamic_tree_vertex_set_path_composite/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-eertree": {
+      "name": "Eertree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/eertree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/eertree/task.md",
+      "info_path": "string/eertree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-enumerate_palindromes": {
+      "name": "Enumerate Palindromes",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/enumerate_palindromes",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/enumerate_palindromes/task.md",
+      "info_path": "string/enumerate_palindromes/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-enumerate_primes": {
+      "name": "Enumerate Primes",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/enumerate_primes",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/enumerate_primes/task.md",
+      "info_path": "number_theory/enumerate_primes/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-enumerate_quotients": {
+      "name": "Enumerate Quotients",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/enumerate_quotients",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/enumerate_quotients/task.md",
+      "info_path": "number_theory/enumerate_quotients/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-euclidean_mst": {
+      "name": "Euclidean MST",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/euclidean_mst",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/euclidean_mst/task.md",
+      "info_path": "geo/euclidean_mst/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-exp_of_formal_power_series": {
+      "name": "Exp of Formal Power Series",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/exp_of_formal_power_series",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/exp_of_formal_power_series/task.md",
+      "info_path": "polynomial/exp_of_formal_power_series/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-factorize": {
+      "name": "Factorize",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/factorize",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/factorize/task.md",
+      "info_path": "number_theory/factorize/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-find_linear_recurrence": {
+      "name": "Find Linear Recurrence",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/find_linear_recurrence",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/other/find_linear_recurrence/task.md",
+      "info_path": "other/find_linear_recurrence/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-frequency_table_of_tree_distance": {
+      "name": "Frequency Table of Tree Distance",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/frequency_table_of_tree_distance",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/frequency_table_of_tree_distance/task.md",
+      "info_path": "tree/frequency_table_of_tree_distance/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-furthest_pair": {
+      "name": "Furthest Pair of Points",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/furthest_pair",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/furthest_pair/task.md",
+      "info_path": "geo/furthest_pair/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-general_matching": {
+      "name": "Matching on General Graph",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/general_matching",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/general_matching/task.md",
+      "info_path": "graph/general_matching/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-global_minimum_cut_of_dynamic_star_augmented_graph": {
+      "name": "Global Minimum Cut of Dynamic Star Augmented Graph",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/global_minimum_cut_of_dynamic_star_augmented_graph",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/global_minimum_cut_of_dynamic_star_augmented_graph/task.md",
+      "info_path": "graph/global_minimum_cut_of_dynamic_star_augmented_graph/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-incremental_minimum_spanning_forest": {
+      "name": "Incremental Minimum Spanning Forest",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/incremental_minimum_spanning_forest",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/incremental_minimum_spanning_forest/task.md",
+      "info_path": "graph/incremental_minimum_spanning_forest/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-intersection_of_f2_vector_spaces": {
+      "name": "Intersection of $\\mathbb{F}_{2}$ vector spaces",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/intersection_of_f2_vector_spaces",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/intersection_of_f2_vector_spaces/task.md",
+      "info_path": "linear_algebra/intersection_of_f2_vector_spaces/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-inv_of_formal_power_series": {
+      "name": "Inv of Formal Power Series",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/inv_of_formal_power_series",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/inv_of_formal_power_series/task.md",
+      "info_path": "polynomial/inv_of_formal_power_series/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-inverse_matrix": {
+      "name": "Inverse Matrix",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/inverse_matrix",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/inverse_matrix/task.md",
+      "info_path": "linear_algebra/inverse_matrix/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-jump_on_tree": {
+      "name": "Jump on Tree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/jump_on_tree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/jump_on_tree/task.md",
+      "info_path": "tree/jump_on_tree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-k_shortest_walk": {
+      "name": "K-Shortest Walk",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/k_shortest_walk",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/k_shortest_walk/task.md",
+      "info_path": "graph/k_shortest_walk/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-kth_term_of_linearly_recurrent_sequence": {
+      "name": "Kth term of Linearly Recurrent Sequence",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/kth_term_of_linearly_recurrent_sequence",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/other/kth_term_of_linearly_recurrent_sequence/task.md",
+      "info_path": "other/kth_term_of_linearly_recurrent_sequence/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-lca": {
+      "name": "Lowest Common Ancestor",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/lca",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/lca/task.md",
+      "info_path": "tree/lca/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-line_add_get_min": {
+      "name": "Line Add Get Min",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/line_add_get_min",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/line_add_get_min/task.md",
+      "info_path": "data_structure/line_add_get_min/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-log_of_formal_power_series": {
+      "name": "Log of Formal Power Series",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/log_of_formal_power_series",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/log_of_formal_power_series/task.md",
+      "info_path": "polynomial/log_of_formal_power_series/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-longest_common_substring": {
+      "name": "Longest Common Substring",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/longest_common_substring",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/longest_common_substring/task.md",
+      "info_path": "string/longest_common_substring/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-lyndon_factorization": {
+      "name": "Lyndon Factorization",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/lyndon_factorization",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/lyndon_factorization/task.md",
+      "info_path": "string/lyndon_factorization/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-manhattanmst": {
+      "name": "Manhattan MST",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/manhattanmst",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/manhattanmst/task.md",
+      "info_path": "geo/manhattanmst/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-many_aplusb_128bit": {
+      "name": "Many A + B (128 bit)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/many_aplusb_128bit",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/sample/many_aplusb_128bit/task.md",
+      "info_path": "sample/many_aplusb_128bit/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-matrix_det": {
+      "name": "Determinant of Matrix",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/matrix_det",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/matrix_det/task.md",
+      "info_path": "linear_algebra/matrix_det/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-matrix_product_mod_2": {
+      "name": "Matrix Product (Mod 2)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/matrix_product_mod_2",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/matrix_product_mod_2/task.md",
+      "info_path": "linear_algebra/matrix_product_mod_2/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-maximum_independent_set": {
+      "name": "Maximum Independent Set",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/maximum_independent_set",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/maximum_independent_set/task.md",
+      "info_path": "graph/maximum_independent_set/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-min_cost_b_flow": {
+      "name": "Minimum Cost b-flow",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/min_cost_b_flow",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/min_cost_b_flow/task.md",
+      "info_path": "graph/min_cost_b_flow/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-min_plus_convolution_convex_arbitrary": {
+      "name": "Min Plus Convolution (Convex and Arbitrary)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/min_plus_convolution_convex_arbitrary",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/convolution/min_plus_convolution_convex_arbitrary/task.md",
+      "info_path": "convolution/min_plus_convolution_convex_arbitrary/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-minimum_enclosing_circle": {
+      "name": "Minimum Enclosing Circle",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/minimum_enclosing_circle",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/minimum_enclosing_circle/task.md",
+      "info_path": "geo/minimum_enclosing_circle/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-minimum_spanning_tree": {
+      "name": "Minimum Spanning Tree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/minimum_spanning_tree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/minimum_spanning_tree/task.md",
+      "info_path": "graph/minimum_spanning_tree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-minimum_steiner_tree": {
+      "name": "Minimum Steiner Tree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/minimum_steiner_tree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/minimum_steiner_tree/task.md",
+      "info_path": "graph/minimum_steiner_tree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-montmort_number_mod": {
+      "name": "Montmort Number",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/montmort_number_mod",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/montmort_number_mod/task.md",
+      "info_path": "enumerative_combinatorics/montmort_number_mod/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-multipoint_evaluation": {
+      "name": "Multipoint Evaluation",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/multipoint_evaluation",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/multipoint_evaluation/task.md",
+      "info_path": "polynomial/multipoint_evaluation/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-multipoint_evaluation_on_geometric_sequence": {
+      "name": "Multipoint Evaluation (Geometric Sequence)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/multipoint_evaluation_on_geometric_sequence",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/multipoint_evaluation_on_geometric_sequence/task.md",
+      "info_path": "polynomial/multipoint_evaluation_on_geometric_sequence/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-number_of_substrings": {
+      "name": "Number of Substrings",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/number_of_substrings",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/number_of_substrings/task.md",
+      "info_path": "string/number_of_substrings/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-ordered_set": {
+      "name": "Ordered Set",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/ordered_set",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/ordered_set/task.md",
+      "info_path": "data_structure/ordered_set/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-palindromes_in_deque": {
+      "name": "Palindromes in Deque",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/palindromes_in_deque",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/palindromes_in_deque/task.md",
+      "info_path": "string/palindromes_in_deque/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-partition_function": {
+      "name": "Partition Function",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/partition_function",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/partition_function/task.md",
+      "info_path": "enumerative_combinatorics/partition_function/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-persistent_range_affine_range_sum": {
+      "name": "Persistent Range Affine Range Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/persistent_range_affine_range_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/persistent_range_affine_range_sum/task.md",
+      "info_path": "data_structure/persistent_range_affine_range_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-persistent_unionfind": {
+      "name": "Persistent Unionfind",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/persistent_unionfind",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/persistent_unionfind/task.md",
+      "info_path": "data_structure/persistent_unionfind/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-pfaffian_of_matrix": {
+      "name": "Pfaffian of Matrix",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/pfaffian_of_matrix",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/pfaffian_of_matrix/task.md",
+      "info_path": "linear_algebra/pfaffian_of_matrix/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-point_add_range_sum": {
+      "name": "Point Add Range Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/point_add_range_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/point_add_range_sum/task.md",
+      "info_path": "data_structure/point_add_range_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-point_add_rectangle_sum": {
+      "name": "Point Add Rectangle Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/point_add_rectangle_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/point_add_rectangle_sum/task.md",
+      "info_path": "data_structure/point_add_rectangle_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-point_set_range_composite": {
+      "name": "Point Set Range Composite",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/point_set_range_composite",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/point_set_range_composite/task.md",
+      "info_path": "data_structure/point_set_range_composite/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-point_set_tree_path_composite_sum": {
+      "name": "Point Set Tree Path Composite Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/point_set_tree_path_composite_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/point_set_tree_path_composite_sum/task.md",
+      "info_path": "tree/point_set_tree_path_composite_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-polynomial_taylor_shift": {
+      "name": "Polynomial Taylor Shift",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/polynomial_taylor_shift",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/polynomial_taylor_shift/task.md",
+      "info_path": "polynomial/polynomial_taylor_shift/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-primality_test": {
+      "name": "Primality Test",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/primality_test",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/primality_test/task.md",
+      "info_path": "number_theory/primality_test/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-product_of_polynomial_sequence": {
+      "name": "Product of Polynomial Sequence",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/product_of_polynomial_sequence",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/polynomial/product_of_polynomial_sequence/task.md",
+      "info_path": "polynomial/product_of_polynomial_sequence/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-queue_operate_all_composite": {
+      "name": "Queue Operate All Composite",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/queue_operate_all_composite",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/queue_operate_all_composite/task.md",
+      "info_path": "data_structure/queue_operate_all_composite/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-range_affine_range_sum": {
+      "name": "Range Affine Range Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/range_affine_range_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/range_affine_range_sum/task.md",
+      "info_path": "data_structure/range_affine_range_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-range_chmin_chmax_add_range_sum": {
+      "name": "Range Chmin Chmax Add Range Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/range_chmin_chmax_add_range_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/range_chmin_chmax_add_range_sum/task.md",
+      "info_path": "data_structure/range_chmin_chmax_add_range_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-range_kth_smallest": {
+      "name": "Range Kth Smallest",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/range_kth_smallest",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/range_kth_smallest/task.md",
+      "info_path": "data_structure/range_kth_smallest/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-range_reverse_range_sum": {
+      "name": "Range Reverse Range Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/range_reverse_range_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/range_reverse_range_sum/task.md",
+      "info_path": "data_structure/range_reverse_range_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-rational_approximation": {
+      "name": "Rational Approximation",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/rational_approximation",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/rational_approximation/task.md",
+      "info_path": "number_theory/rational_approximation/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-rectangle_sum": {
+      "name": "Rectangle Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/rectangle_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/rectangle_sum/task.md",
+      "info_path": "data_structure/rectangle_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-rooted_tree_isomorphism_classification": {
+      "name": "Rooted Tree Isomorphism Classification",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/rooted_tree_isomorphism_classification",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/tree/rooted_tree_isomorphism_classification/task.md",
+      "info_path": "tree/rooted_tree_isomorphism_classification/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-scc": {
+      "name": "Strongly Connected Components",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/scc",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/scc/task.md",
+      "info_path": "graph/scc/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-segment_add_get_min": {
+      "name": "Segment Add Get Min",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/segment_add_get_min",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/segment_add_get_min/task.md",
+      "info_path": "data_structure/segment_add_get_min/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-set_xor_min": {
+      "name": "Set Xor-Min",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/set_xor_min",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/set_xor_min/task.md",
+      "info_path": "data_structure/set_xor_min/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-sharp_p_subset_sum": {
+      "name": "$\\#_p$ Subset Sum",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/sharp_p_subset_sum",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/sharp_p_subset_sum/task.md",
+      "info_path": "enumerative_combinatorics/sharp_p_subset_sum/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-shortest_path": {
+      "name": "Shortest Path",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/shortest_path",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/shortest_path/task.md",
+      "info_path": "graph/shortest_path/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-sort_points_by_argument": {
+      "name": "Sort Points by Argument",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/sort_points_by_argument",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/sort_points_by_argument/task.md",
+      "info_path": "geo/sort_points_by_argument/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-sparse_matrix_det": {
+      "name": "Determinant of Sparse Matrix",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/sparse_matrix_det",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/sparse_matrix_det/task.md",
+      "info_path": "linear_algebra/sparse_matrix_det/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-static_convex_hull": {
+      "name": "Static Convex Hull",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/static_convex_hull",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/geo/static_convex_hull/task.md",
+      "info_path": "geo/static_convex_hull/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-static_range_frequency": {
+      "name": "Static Range Frequency",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/static_range_frequency",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/static_range_frequency/task.md",
+      "info_path": "data_structure/static_range_frequency/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-static_range_mode_query": {
+      "name": "Static Range Mode Query",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/static_range_mode_query",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/static_range_mode_query/task.md",
+      "info_path": "data_structure/static_range_mode_query/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-staticrmq": {
+      "name": "Static RMQ",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/staticrmq",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/staticrmq/task.md",
+      "info_path": "data_structure/staticrmq/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-stern_brocot_tree": {
+      "name": "Stern–Brocot Tree",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/stern_brocot_tree",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/stern_brocot_tree/task.md",
+      "info_path": "number_theory/stern_brocot_tree/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-stirling_number_of_the_second_kind": {
+      "name": "Stirling Number of the Second Kind",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/stirling_number_of_the_second_kind",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/enumerative_combinatorics/stirling_number_of_the_second_kind/task.md",
+      "info_path": "enumerative_combinatorics/stirling_number_of_the_second_kind/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-subset_convolution": {
+      "name": "Subset Convolution",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/subset_convolution",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/set_power_series/subset_convolution/task.md",
+      "info_path": "set_power_series/subset_convolution/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-suffixarray": {
+      "name": "Suffix Array",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/suffixarray",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/suffixarray/task.md",
+      "info_path": "string/suffixarray/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-sum_of_floor_of_linear": {
+      "name": "Sum of Floor of Linear",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/sum_of_floor_of_linear",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/sum_of_floor_of_linear/task.md",
+      "info_path": "number_theory/sum_of_floor_of_linear/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-sum_of_multiplicative_function_large": {
+      "name": "Sum of Multiplicative Function(Large)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/sum_of_multiplicative_function_large",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/sum_of_multiplicative_function_large/task.md",
+      "info_path": "number_theory/sum_of_multiplicative_function_large/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-sum_of_totient_function": {
+      "name": "Sum of Totient Function",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/sum_of_totient_function",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/number_theory/sum_of_totient_function/task.md",
+      "info_path": "number_theory/sum_of_totient_function/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-system_of_linear_equations": {
+      "name": "System of Linear Equations",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/system_of_linear_equations",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/system_of_linear_equations/task.md",
+      "info_path": "linear_algebra/system_of_linear_equations/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-system_of_linear_equations_mod_2": {
+      "name": "System of Linear Equations (Mod 2)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/system_of_linear_equations_mod_2",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/linear_algebra/system_of_linear_equations_mod_2/task.md",
+      "info_path": "linear_algebra/system_of_linear_equations_mod_2/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-three_edge_connected_components": {
+      "name": "Three-Edge-Connected Components",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/three_edge_connected_components",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/three_edge_connected_components/task.md",
+      "info_path": "graph/three_edge_connected_components/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-tree_decomposition_width_2": {
+      "name": "Tree Decomposition (Width 2)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/tree_decomposition_width_2",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/tree_decomposition_width_2/task.md",
+      "info_path": "graph/tree_decomposition_width_2/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-two_edge_connected_components": {
+      "name": "Two-Edge-Connected Components",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/two_edge_connected_components",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/graph/two_edge_connected_components/task.md",
+      "info_path": "graph/two_edge_connected_components/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-two_sat": {
+      "name": "2 Sat",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/two_sat",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/other/two_sat/task.md",
+      "info_path": "other/two_sat/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-unionfind": {
+      "name": "Unionfind",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/unionfind",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/unionfind/task.md",
+      "info_path": "data_structure/unionfind/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-unionfind_with_potential": {
+      "name": "Unionfind with Potential",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/unionfind_with_potential",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/unionfind_with_potential/task.md",
+      "info_path": "data_structure/unionfind_with_potential/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-unionfind_with_potential_non_commutative_group": {
+      "name": "Unionfind with Potential (Non-Commutative Group)",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/unionfind_with_potential_non_commutative_group",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/data_structure/unionfind_with_potential_non_commutative_group/task.md",
+      "info_path": "data_structure/unionfind_with_potential_non_commutative_group/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LC-zalgorithm": {
+      "name": "Z Algorithm",
+      "rating": null,
+      "platform": "Library Checker",
+      "url": "https://judge.yosupo.jp/problem/zalgorithm",
+      "source": "https://github.com/yosupo06/library-checker-problems/blob/master/string/zalgorithm/task.md",
+      "info_path": "string/zalgorithm/info.toml",
+      "checked": "2026-10-19",
+      "verification": "official_repository"
+    },
+    "LG-P1456": {
+      "name": "Monkey King",
+      "original_title": "P1456 Monkey King",
+      "platform": "Luogu",
+      "url": "https://www.luogu.com.cn/problem/P1456",
+      "source": "https://www.luogu.com.cn/problem/P1456",
+      "checked": "2026-10-19",
+      "rating": null,
+      "verification": "official_page"
+    },
+    "LG-P3377": {
+      "name": "Meldable Heap 1 (Leftist Heap)",
+      "original_title": "P3377 〖模板〗可并堆 1",
+      "platform": "Luogu",
+      "url": "https://www.luogu.com.cn/problem/P3377",
+      "source": "https://www.luogu.com.cn/problem/P3377",
+      "checked": "2026-10-19",
+      "rating": null,
+      "verification": "official_page"
+    },
+    "LG-P4196": {
+      "name": "Half-plane Intersection / Convex Polygons",
+      "original_title": "P4196 〖模板〗半平面交 / [CQOI2006] 凸多边形",
+      "platform": "Luogu",
+      "url": "https://www.luogu.com.cn/problem/P4196",
+      "source": "https://www.luogu.com.cn/problem/P4196",
+      "checked": "2026-10-19",
+      "rating": null,
+      "verification": "official_page"
+    },
+    "LG-P4525": {
+      "name": "Adaptive Simpson Integration 1",
+      "original_title": "P4525 〖模板〗自适应辛普森法 1",
+      "platform": "Luogu",
+      "url": "https://www.luogu.com.cn/problem/P4525",
+      "source": "https://www.luogu.com.cn/problem/P4525",
+      "checked": "2026-10-19",
+      "rating": null,
+      "verification": "official_page"
+    },
+    "LG-P4724": {
+      "name": "3D Convex Hull",
+      "original_title": "P4724 〖模板〗三维凸包",
+      "platform": "Luogu",
+      "url": "https://www.luogu.com.cn/problem/P4724",
+      "source": "https://www.luogu.com.cn/problem/P4724",
+      "checked": "2026-10-19",
+      "rating": null,
+      "verification": "official_page"
+    },
+    "OJUZ-IOI16-aliens": {
+      "name": "Aliens",
+      "rating": null,
+      "platform": "OJ.UZ",
+      "url": "https://oj.uz/problem/view/IOI16_aliens",
+      "source": "https://oj.uz/problem/view/IOI16_aliens",
+      "checked": "2026-10-19",
+      "verification": "official_page"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source_dropped_rows": 55,
+  "reclassified_by_destination": {
+    "Brute Force": 4,
+    "DP - Greedy": 21,
+    "Data Structure": 9,
+    "Graph - Tree": 11,
+    "Adhoc - Mathematic": 7,
+    "String": 3
+  },
+  "destination_append_details": {
+    "Brute Force": {
+      "before_rows": 13,
+      "added_rows": 4,
+      "after_rows": 17
+    },
+    "DP - Greedy": {
+      "before_rows": 139,
+      "added_rows": 21,
+      "after_rows": 160
+    },
+    "Data Structure": {
+      "before_rows": 200,
+      "added_rows": 9,
+      "after_rows": 209
+    },
+    "Graph - Tree": {
+      "before_rows": 188,
+      "added_rows": 11,
+      "after_rows": 199
+    },
+    "Adhoc - Mathematic": {
+      "before_rows": 158,
+      "added_rows": 7,
+      "after_rows": 165
+    },
+    "String": {
+      "before_rows": 48,
+      "added_rows": 3,
+      "after_rows": 51
+    }
+  }
+}

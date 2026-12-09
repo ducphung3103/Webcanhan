@@ -1,0 +1,4558 @@
+{
+  "spreadsheet_id": "1YFx9kPEHf_OJk3snWNTh-OHWhbZpWEXorI7rlCzEm_o",
+  "title": "Thử thách - Giấu tag",
+  "prepared": "2026-10-21T13:53:07.345265+00:00",
+  "selected": [
+    {
+      "url": "https://codeforces.com/problemset/problem/1476/E",
+      "name": "Pattern Matching",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "dfs and similar",
+        "graphs",
+        "hashing",
+        "sortings",
+        "strings"
+      ],
+      "solved": 2889,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/17/E",
+      "name": "Palisection",
+      "rating": 2900,
+      "tags": [
+        "strings"
+      ],
+      "solved": 2267,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2239/D",
+      "name": "Hunting the Beast",
+      "rating": 2500,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "graphs",
+        "math"
+      ],
+      "solved": 735,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2185/H",
+      "name": "BattleCows 2",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "solved": 807,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2217/G",
+      "name": "Down the Pivot",
+      "rating": 2600,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math",
+        "trees"
+      ],
+      "solved": 477,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/3/D",
+      "name": "Least Cost Bracket Sequence",
+      "rating": 2600,
+      "tags": [
+        "greedy"
+      ],
+      "solved": 4459,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Existing sheet: hard problem not yet in challenge"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/811/E",
+      "name": "Vladik and Entertaining Flags",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 1125,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/632/E",
+      "name": "Thief in a Shop",
+      "rating": 2400,
+      "tags": [
+        "divide and conquer",
+        "dp",
+        "fft",
+        "math"
+      ],
+      "solved": 3819,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1316/E",
+      "name": "Team Building",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "greedy",
+        "sortings"
+      ],
+      "solved": 6046,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/508/D",
+      "name": "Tanya and Password",
+      "rating": 2500,
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ],
+      "solved": 4623,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2247/E",
+      "name": "Build a Tree",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 1223,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1746/F",
+      "name": "Kazaee",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "hashing",
+        "probabilities"
+      ],
+      "solved": 2937,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2268/E",
+      "name": "Kia Kio and Tree of Life",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "fft",
+        "math",
+        "trees"
+      ],
+      "solved": 404,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/55/D",
+      "name": "Beautiful numbers",
+      "rating": 2500,
+      "tags": [
+        "dp",
+        "number theory"
+      ],
+      "solved": 5037,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2231/F",
+      "name": "Quadratic Jumps",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "solved": 865,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1713/E",
+      "name": "Cross Swapping",
+      "rating": 2400,
+      "tags": [
+        "2-sat",
+        "data structures",
+        "dsu",
+        "greedy",
+        "matrices"
+      ],
+      "solved": 2087,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2233/F",
+      "name": "Shortest GCD Paths",
+      "rating": 2800,
+      "tags": [
+        "dp",
+        "graphs",
+        "math",
+        "number theory",
+        "shortest paths"
+      ],
+      "solved": 554,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2217/H",
+      "name": "Closer",
+      "rating": 2800,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "solved": 304,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2228/F",
+      "name": "Momoyo and the Network",
+      "rating": 2700,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "divide and conquer",
+        "dp",
+        "trees"
+      ],
+      "solved": 386,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1473/E",
+      "name": "Minimum Path",
+      "rating": 2400,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ],
+      "solved": 5426,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1442/D",
+      "name": "Sum",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "greedy"
+      ],
+      "solved": 3247,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1515/F",
+      "name": "Phoenix and Earthquake",
+      "rating": 2600,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "greedy",
+        "trees"
+      ],
+      "solved": 2281,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/888/G",
+      "name": "Xor-MST",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "data structures"
+      ],
+      "solved": 6393,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2063/F1",
+      "name": "Counting Is Not Fun (Easy Version)",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "hashing",
+        "implementation",
+        "math",
+        "trees"
+      ],
+      "solved": 1616,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/840/D",
+      "name": "Destiny",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "probabilities"
+      ],
+      "solved": 4326,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1278/F",
+      "name": "Cards",
+      "rating": 2600,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math",
+        "number theory",
+        "probabilities"
+      ],
+      "solved": 2946,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2211/F",
+      "name": "Learning Binary Search",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "divide and conquer",
+        "dp",
+        "math"
+      ],
+      "solved": 1083,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2041/J",
+      "name": "Bottle Arrangement",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "dsu",
+        "greedy"
+      ],
+      "solved": 290,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2156/E",
+      "name": "Best Time to Buy and Sell Stock",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dp",
+        "games",
+        "graphs",
+        "greedy"
+      ],
+      "solved": 1030,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2233/E2",
+      "name": "Permutation Transmission (Difficult Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "sortings"
+      ],
+      "solved": 1400,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1017/G",
+      "name": "The Tree",
+      "rating": 3200,
+      "tags": [
+        "data structures"
+      ],
+      "solved": 1373,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1895/E",
+      "name": "Infinite Card Game",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "games",
+        "graphs",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "solved": 1969,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2187/C",
+      "name": "Jerry and Tom",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "games",
+        "graphs",
+        "greedy",
+        "trees"
+      ],
+      "solved": 1532,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1553/G",
+      "name": "Common Divisor Graph",
+      "rating": 2700,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dsu",
+        "graphs",
+        "hashing",
+        "math",
+        "number theory"
+      ],
+      "solved": 1323,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/571/D",
+      "name": "Campus",
+      "rating": 3100,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dsu",
+        "trees"
+      ],
+      "solved": 1243,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/547/C",
+      "name": "Mike and Foam",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "solved": 3670,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2150/E1",
+      "name": "Hidden Single (Version 1)",
+      "rating": 2600,
+      "tags": [
+        "divide and conquer",
+        "interactive",
+        "math",
+        "probabilities",
+        "sortings"
+      ],
+      "solved": 2940,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2143/E",
+      "name": "Make Good",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "strings"
+      ],
+      "solved": 2146,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2164/E",
+      "name": "Journey",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "greedy"
+      ],
+      "solved": 4960,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2255/E1",
+      "name": "What Will Remain at the End? (Easy Version)",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "data structures"
+      ],
+      "solved": 304,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1408/G",
+      "name": "Clusterization Counting",
+      "rating": 2700,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "dsu",
+        "fft",
+        "graphs",
+        "trees"
+      ],
+      "solved": 1415,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2022/E2",
+      "name": "Billetes MX (Hard Version)",
+      "rating": 2600,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 751,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1681/F",
+      "name": "Unique Occurrences",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "divide and conquer",
+        "dp",
+        "dsu",
+        "trees"
+      ],
+      "solved": 2551,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2234/G",
+      "name": "Stripe, Token and Two Players",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dp",
+        "games"
+      ],
+      "solved": 411,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2247/F",
+      "name": "Paths on a Grid",
+      "rating": 2900,
+      "tags": [
+        "data structures",
+        "dp",
+        "hashing"
+      ],
+      "solved": 630,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2248/F",
+      "name": "Matrix Elimination",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "solved": 751,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1876/D",
+      "name": "Lexichromatography",
+      "rating": 2500,
+      "tags": [
+        "combinatorics",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "two pointers"
+      ],
+      "solved": 1113,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/932/F",
+      "name": "Escape Through Leaf",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dp",
+        "geometry"
+      ],
+      "solved": 4476,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2276/F",
+      "name": "Permutation Coloring Game",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "dp",
+        "dsu",
+        "games",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "solved": 551,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1202/E",
+      "name": "You Are Given Some Strings...",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "string suffix structures",
+        "strings"
+      ],
+      "solved": 3089,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/652/E",
+      "name": "Pursuit For Artifacts",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 3144,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1844/E",
+      "name": "Great Grids",
+      "rating": 2400,
+      "tags": [
+        "2-sat",
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 2282,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2217/F",
+      "name": "Interval Game",
+      "rating": 2400,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "constructive algorithms",
+        "dp",
+        "games",
+        "greedy",
+        "math",
+        "probabilities"
+      ],
+      "solved": 969,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/739/E",
+      "name": "Gosha is hunting",
+      "rating": 3000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "flows",
+        "math",
+        "probabilities",
+        "sortings"
+      ],
+      "solved": 2918,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2172/J",
+      "name": "Sliding Tiles",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu"
+      ],
+      "solved": 649,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1658/D2",
+      "name": "388535 (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "math"
+      ],
+      "solved": 3251,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2189/F",
+      "name": "Zhora the Vacuum Cleaner",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "implementation",
+        "sortings",
+        "trees"
+      ],
+      "solved": 268,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2249/E1",
+      "name": "String (Easy Version)",
+      "rating": 2800,
+      "tags": [
+        "divide and conquer",
+        "implementation",
+        "strings"
+      ],
+      "solved": 302,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2155/F",
+      "name": "Juan's Colorful Tree",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "meet-in-the-middle",
+        "trees"
+      ],
+      "solved": 764,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2258/D",
+      "name": "Magic Tiles",
+      "rating": 2500,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "solved": 585,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2202/G1",
+      "name": "Monotone Monochrome Matrices (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "data structures"
+      ],
+      "solved": 343,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/19/D",
+      "name": "Points",
+      "rating": 2800,
+      "tags": [
+        "data structures"
+      ],
+      "solved": 3487,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/547/E",
+      "name": "Mike and Friends",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "string suffix structures",
+        "strings",
+        "trees"
+      ],
+      "solved": 2873,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2159/D1",
+      "name": "Inverse Minimum Partition (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dp",
+        "geometry",
+        "greedy",
+        "math",
+        "two pointers"
+      ],
+      "solved": 2435,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2236/G",
+      "name": "Criterion in Burlandia",
+      "rating": 2600,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "dfs and similar",
+        "divide and conquer",
+        "implementation",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 460,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2057/E2",
+      "name": "Another Exercise on Graphs (hard version)",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "shortest paths",
+        "sortings"
+      ],
+      "solved": 2253,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/196/E",
+      "name": "Opening Portals",
+      "rating": 2600,
+      "tags": [
+        "dsu",
+        "graphs",
+        "shortest paths"
+      ],
+      "solved": 1298,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2064/E",
+      "name": "Mycraft Sand Sort",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "dsu",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "solved": 1570,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "name": "Teams",
+      "url": "https://oj.uz/problem/view/IOI15_teams",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "source": "https://oj.uz/problem/view/IOI15_teams",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "name": "Meetings",
+      "url": "https://oj.uz/problem/view/IOI18_meetings",
+      "reference": "https://oj.uz/problem/view/IOI18_meetings",
+      "source": "https://oj.uz/problem/view/IOI18_meetings",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2249/E2",
+      "name": "String (Hard Version)",
+      "rating": 3000,
+      "tags": [
+        "divide and conquer",
+        "implementation",
+        "strings"
+      ],
+      "solved": 264,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1920/F2",
+      "name": "Smooth Sailing (Hard Version)",
+      "rating": 3000,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dsu",
+        "geometry",
+        "graphs",
+        "trees"
+      ],
+      "solved": 705,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2261/F1",
+      "name": "Plegma II: Ask Me Any Cell (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "solved": 303,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2193/H",
+      "name": "Remove the Grail Tree",
+      "rating": 2400,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "solved": 1197,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2230/F",
+      "name": "Game on Growing Tree",
+      "rating": 2700,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "divide and conquer",
+        "dp",
+        "games",
+        "implementation",
+        "trees"
+      ],
+      "solved": 548,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2267/F2",
+      "name": "XOR Transformations (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "dfs and similar",
+        "greedy",
+        "math",
+        "sortings",
+        "strings",
+        "trees"
+      ],
+      "solved": 948,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1254/D",
+      "name": "Tree Queries",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 1782,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/145/E",
+      "name": "Lucky Queries",
+      "rating": 2400,
+      "tags": [
+        "data structures"
+      ],
+      "solved": 4318,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2101/E",
+      "name": "Kia Bakes a Cake",
+      "rating": 3100,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy",
+        "trees"
+      ],
+      "solved": 3304,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2152/G",
+      "name": "Query Jungle",
+      "rating": 2900,
+      "tags": [
+        "data structures",
+        "implementation",
+        "math",
+        "matrices",
+        "trees"
+      ],
+      "solved": 4088,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1270/E",
+      "name": "Divide Points",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "geometry",
+        "math"
+      ],
+      "solved": 2811,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2057/E1",
+      "name": "Another Exercise on Graphs (Easy Version)",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dp",
+        "dsu",
+        "graphs",
+        "shortest paths",
+        "sortings"
+      ],
+      "solved": 2822,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2211/G",
+      "name": "Rational Bubble Sort",
+      "rating": 3100,
+      "tags": [
+        "constructive algorithms",
+        "geometry",
+        "greedy"
+      ],
+      "solved": 388,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/311/B",
+      "name": "Cats Transport",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dp"
+      ],
+      "solved": 4593,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1920/F1",
+      "name": "Smooth Sailing (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "shortest paths"
+      ],
+      "solved": 1323,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1270/G",
+      "name": "Subset with Zero Sum",
+      "rating": 2700,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "math"
+      ],
+      "solved": 3476,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2271/F",
+      "name": "Beautiful Pillers",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "solved": 900,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1763/F",
+      "name": "Edge Queries",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 978,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2104/G",
+      "name": "Modulo 3",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 588,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1628/E",
+      "name": "Groceries in Meteor Town",
+      "rating": 3100,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dsu",
+        "trees"
+      ],
+      "solved": 1452,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2158/E",
+      "name": "Sink",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs",
+        "implementation"
+      ],
+      "solved": 704,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1325/E",
+      "name": "Ehab's REAL Number Theory Problem",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "graphs",
+        "number theory",
+        "shortest paths"
+      ],
+      "solved": 2474,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/708/C",
+      "name": "Centroids",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "trees"
+      ],
+      "solved": 4731,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2056/E",
+      "name": "Nested Segments",
+      "rating": 2500,
+      "tags": [
+        "combinatorics",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "math"
+      ],
+      "solved": 1080,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2176/E",
+      "name": "Remove at the lowest cost",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "solved": 1409,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2002/E",
+      "name": "Cosmic Rays",
+      "rating": 2300,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp"
+      ],
+      "solved": 3069,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1827/C",
+      "name": "Palindrome Partition",
+      "rating": 2600,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dp",
+        "hashing",
+        "strings"
+      ],
+      "solved": 1817,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2253/F",
+      "name": "4-beauty",
+      "rating": 2600,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "graphs",
+        "math",
+        "number theory"
+      ],
+      "solved": 586,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2246/E",
+      "name": "lce4113 and Security Game",
+      "rating": 2600,
+      "tags": [
+        "bitmasks",
+        "interactive",
+        "math",
+        "probabilities"
+      ],
+      "solved": 753,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1451/E2",
+      "name": "Bitwise Queries (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "interactive",
+        "math"
+      ],
+      "solved": 4041,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1009/F",
+      "name": "Dominant Indices",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dsu",
+        "trees"
+      ],
+      "solved": 8534,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2127/F",
+      "name": "Hamed and AghaBalaSar",
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp",
+        "math",
+        "probabilities"
+      ],
+      "solved": 3018,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1981/E",
+      "name": "Turtle and Intersected Segments",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs",
+        "greedy"
+      ],
+      "solved": 1377,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2195/H",
+      "name": "Codeforces Heuristic Contest 001",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "geometry",
+        "implementation"
+      ],
+      "solved": 553,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2021/E3",
+      "name": "Digital Village (Extreme Version)",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "greedy",
+        "math",
+        "trees"
+      ],
+      "solved": 759,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2207/F",
+      "name": "Hanabi",
+      "rating": 3000,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "dsu",
+        "flows",
+        "graph matchings",
+        "graphs",
+        "greedy"
+      ],
+      "solved": 343,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/718/C",
+      "name": "Sasha and Array",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "math",
+        "matrices"
+      ],
+      "solved": 5137,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2081/D",
+      "name": "MST in Modulo Graph",
+      "rating": 2600,
+      "tags": [
+        "constructive algorithms",
+        "dsu",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory",
+        "sortings",
+        "trees"
+      ],
+      "solved": 1457,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1948/G",
+      "name": "MST with Matching",
+      "rating": 3100,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dsu",
+        "graph matchings",
+        "trees"
+      ],
+      "solved": 1024,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/622/F",
+      "name": "The Sum of the k-th Powers",
+      "rating": 2600,
+      "tags": [
+        "math"
+      ],
+      "solved": 5278,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1887/D",
+      "name": "Split",
+      "rating": 2700,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "math",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 1430,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2109/E",
+      "name": "Binary String Wowee",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "strings"
+      ],
+      "solved": 1919,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/877/F",
+      "name": "Ann and Books",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "flows",
+        "hashing"
+      ],
+      "solved": 2556,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2262/D",
+      "name": "PLUSworld",
+      "rating": 2900,
+      "tags": [
+        "constructive algorithms",
+        "graphs",
+        "greedy"
+      ],
+      "solved": 380,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1408/E",
+      "name": "Avoid Rainbow Cycles",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs",
+        "greedy",
+        "sortings",
+        "trees"
+      ],
+      "solved": 2273,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2059/E1",
+      "name": "Stop Gaming (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy",
+        "hashing",
+        "strings"
+      ],
+      "solved": 917,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2225/F",
+      "name": "String Cutting",
+      "rating": 2600,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "hashing",
+        "string suffix structures",
+        "strings"
+      ],
+      "solved": 821,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2022/E1",
+      "name": "Billetes MX (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "2-sat",
+        "binary search",
+        "combinatorics",
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 801,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2049/F",
+      "name": "MEX OR Mania",
+      "rating": 2700,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "dsu",
+        "implementation"
+      ],
+      "solved": 615,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/603/E",
+      "name": "Pastoral Oddities",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "math",
+        "trees"
+      ],
+      "solved": 1650,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/631/E",
+      "name": "Product Sum",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "dp",
+        "geometry"
+      ],
+      "solved": 3467,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2275/H",
+      "name": "A Problem to Warm Up the Eyebrows",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "solved": 570,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/580/E",
+      "name": "Kefa and Watch",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "hashing",
+        "strings"
+      ],
+      "solved": 2790,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1375/G",
+      "name": "Tree Modification",
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "graph matchings",
+        "graphs",
+        "trees"
+      ],
+      "solved": 2360,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1386/C",
+      "name": "Joker",
+      "rating": 2800,
+      "tags": [
+        "*special",
+        "bitmasks",
+        "data structures",
+        "divide and conquer",
+        "dsu"
+      ],
+      "solved": 720,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://usaco.guide/adv/offline-del",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2126/G2",
+      "name": "Big Wins!  (hard version)",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 1268,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/383/E",
+      "name": "Vowels",
+      "rating": 2700,
+      "tags": [
+        "combinatorics",
+        "divide and conquer",
+        "dp"
+      ],
+      "solved": 4855,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1175/G",
+      "name": "Yet Another Partiton Problem",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "geometry",
+        "two pointers"
+      ],
+      "solved": 955,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2021/E2",
+      "name": "Digital Village (Hard Version)",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "dp",
+        "dsu",
+        "graphs",
+        "math",
+        "trees"
+      ],
+      "solved": 1306,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2226/E",
+      "name": "Mental Monumental (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "greedy",
+        "math",
+        "two pointers"
+      ],
+      "solved": 1140,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2229/G",
+      "name": "Roadworks",
+      "rating": 3000,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "greedy",
+        "two pointers"
+      ],
+      "solved": 390,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/85/E",
+      "name": "Guard Towers",
+      "rating": 2600,
+      "tags": [
+        "binary search",
+        "dsu",
+        "geometry",
+        "graphs",
+        "sortings"
+      ],
+      "solved": 1191,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2267/G",
+      "name": "New LRT",
+      "rating": 2600,
+      "tags": [
+        "divide and conquer",
+        "dp",
+        "fft"
+      ],
+      "solved": 301,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/911/G",
+      "name": "Mass Change Queries",
+      "rating": 2500,
+      "tags": [
+        "data structures"
+      ],
+      "solved": 4119,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2182/F2",
+      "name": "Christmas Reindeer (hard version)",
+      "rating": 2500,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "data structures",
+        "greedy",
+        "math"
+      ],
+      "solved": 1196,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1100/F",
+      "name": "Ivan and Burgers",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "greedy",
+        "math"
+      ],
+      "solved": 4102,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1797/F",
+      "name": "Li Hua and Path",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "divide and conquer",
+        "dsu",
+        "trees"
+      ],
+      "solved": 734,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1450/C2",
+      "name": "Errich-Tac-Toe (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "solved": 4533,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2268/D",
+      "name": "AghaBalaSar and Hamed",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "dp",
+        "trees"
+      ],
+      "solved": 725,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2200/H",
+      "name": "Six Seven",
+      "rating": 2600,
+      "tags": [
+        "divide and conquer",
+        "math",
+        "number theory",
+        "strings",
+        "trees"
+      ],
+      "solved": 588,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2052/G",
+      "name": "Geometric Balance",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "geometry",
+        "implementation"
+      ],
+      "solved": 214,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2252/F",
+      "name": "Spectral Components",
+      "rating": 2600,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "sortings",
+        "trees"
+      ],
+      "solved": 596,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1935/F",
+      "name": "Andrey's Tree",
+      "rating": 2800,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "solved": 699,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2261/G",
+      "name": "1 2 3 and XOR, Where Did Everybody Go?",
+      "rating": 2800,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "solved": 258,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "name": "Werewolf",
+      "url": "https://oj.uz/problem/view/IOI18_werewolf",
+      "reference": "https://oj.uz/problem/view/IOI18_werewolf",
+      "source": "https://oj.uz/problem/view/IOI18_werewolf",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/516/D",
+      "name": "Drazil and Morning Exercise",
+      "rating": 2800,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 1649,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1361/C",
+      "name": "Johnny and Megan's Necklace",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 2178,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2261/D2",
+      "name": "Come Be My Friend, Don't Be So Scared (Hard Version)",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dsu",
+        "graphs",
+        "hashing",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 448,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2219/D",
+      "name": "MEX Replacement on Tree",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "implementation",
+        "math",
+        "trees"
+      ],
+      "solved": 579,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2260/G",
+      "name": "Sortable Permutations",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "math",
+        "number theory"
+      ],
+      "solved": 261,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2205/F",
+      "name": "Simons and Reconstructing His Roads",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 759,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/601/E",
+      "name": "A Museum Robbery",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dp"
+      ],
+      "solved": 1317,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://usaco.guide/adv/offline-del",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2201/D",
+      "name": "Binary Not Search and Queries",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation"
+      ],
+      "solved": 897,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/865/D",
+      "name": "Buy Low Sell High",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "greedy"
+      ],
+      "solved": 9110,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2122/E",
+      "name": "Greedy Grid Counting",
+      "rating": 2600,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "greedy",
+        "math"
+      ],
+      "solved": 3085,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1380/E",
+      "name": "Merging Towers",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dsu",
+        "implementation",
+        "trees"
+      ],
+      "solved": 2473,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2122/D",
+      "name": "Traffic Lights",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths"
+      ],
+      "solved": 3188,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2194/F1",
+      "name": "Again Trees... (Easy Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "solved": 1050,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/547/D",
+      "name": "Mike and Fish",
+      "rating": 2600,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs"
+      ],
+      "solved": 3434,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/10/D",
+      "name": "LCIS",
+      "rating": 2800,
+      "tags": [
+        "dp"
+      ],
+      "solved": 6164,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/598/C",
+      "name": "Nearest vectors",
+      "rating": 2300,
+      "tags": [
+        "geometry",
+        "sortings"
+      ],
+      "solved": 5663,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/526/F",
+      "name": "Pudding Monsters",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "divide and conquer"
+      ],
+      "solved": 3782,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2258/E",
+      "name": "DivMEX",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "math",
+        "number theory"
+      ],
+      "solved": 988,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/160/D",
+      "name": "Edges in MST",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "sortings"
+      ],
+      "solved": 3692,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2156/F1",
+      "name": "Strange Operation (Easy Version)",
+      "rating": 2300,
+      "tags": [
+        "brute force",
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings"
+      ],
+      "solved": 1725,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1995/D",
+      "name": "Cases",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "strings"
+      ],
+      "solved": 3101,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1814/F",
+      "name": "Communication Towers",
+      "rating": 2700,
+      "tags": [
+        "brute force",
+        "divide and conquer",
+        "dsu"
+      ],
+      "solved": 1058,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1073/E",
+      "name": "Segment Sum",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "solved": 3982,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/364/D",
+      "name": "Ghd",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "math",
+        "probabilities"
+      ],
+      "solved": 2698,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/558/E",
+      "name": "A Simple Task",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "sortings",
+        "strings"
+      ],
+      "solved": 8010,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/95/E",
+      "name": "Lucky Country",
+      "rating": 2500,
+      "tags": [
+        "dp",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 2151,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2068/E",
+      "name": "Porto Vs. Benfica",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "shortest paths"
+      ],
+      "solved": 395,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2245/F",
+      "name": "Familiar?",
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp"
+      ],
+      "solved": 468,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2257/F2",
+      "name": "Beaver's Jumping Track (Hard Version)",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dp",
+        "matrices"
+      ],
+      "solved": 439,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2041/I",
+      "name": "Auto Complete",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "data structures",
+        "hashing",
+        "implementation",
+        "sortings",
+        "strings",
+        "trees"
+      ],
+      "solved": 718,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/896/C",
+      "name": "Willem, Chtholly and Seniorious",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "probabilities"
+      ],
+      "solved": 4753,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1494/D",
+      "name": "Dogeforces",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dfs and similar",
+        "divide and conquer",
+        "dsu",
+        "greedy",
+        "sortings",
+        "trees"
+      ],
+      "solved": 2939,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2134/D",
+      "name": "Sliding Tree",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "solved": 3851,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2261/H",
+      "name": "Oh Tree Tree Tree, No Need to Leave",
+      "rating": 3500,
+      "tags": [
+        "bitmasks",
+        "communication",
+        "constructive algorithms",
+        "dfs and similar",
+        "interactive",
+        "trees"
+      ],
+      "solved": 102,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1801/E",
+      "name": "Gasoline prices",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "hashing",
+        "trees"
+      ],
+      "solved": 798,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/246/E",
+      "name": "Blood Cousins Return",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "sortings"
+      ],
+      "solved": 4952,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1534/G",
+      "name": "A New Beginning",
+      "rating": 3300,
+      "tags": [
+        "data structures",
+        "dp",
+        "geometry",
+        "sortings"
+      ],
+      "solved": 1118,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2211/E",
+      "name": "Minimum Path Cover",
+      "rating": 2500,
+      "tags": [
+        "brute force",
+        "dp",
+        "greedy",
+        "interactive",
+        "math",
+        "number theory",
+        "trees"
+      ],
+      "solved": 1102,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2268/C",
+      "name": "KiaKio and Energy Intervals",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "greedy",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 1168,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1691/E",
+      "name": "Number of Groups",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "greedy",
+        "sortings"
+      ],
+      "solved": 2231,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2273/E",
+      "name": "Six-Seven Bags",
+      "rating": 2900,
+      "tags": [
+        "brute force",
+        "greedy",
+        "interactive"
+      ],
+      "solved": 105,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/626/F",
+      "name": "Group Projects",
+      "rating": 2400,
+      "tags": [
+        "dp"
+      ],
+      "solved": 3961,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2127/H",
+      "name": "23 Rises Again",
+      "rating": 3100,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "dp",
+        "flows",
+        "graph matchings",
+        "graphs",
+        "greedy",
+        "implementation",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 2819,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1761/E",
+      "name": "Make It Connected",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "brute force",
+        "constructive algorithms",
+        "dsu",
+        "graphs",
+        "greedy",
+        "matrices",
+        "trees",
+        "two pointers"
+      ],
+      "solved": 2238,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1555/F",
+      "name": "Good Graph",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 1171,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2242/F",
+      "name": "Summer Vacation",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dp",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 508,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2063/F2",
+      "name": "Counting Is Not Fun (Hard Version)",
+      "rating": 2700,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "implementation",
+        "trees"
+      ],
+      "solved": 993,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2135/E1",
+      "name": "Beyond the Palindrome (Easy Version)",
+      "rating": 3300,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "solved": 1403,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "name": "Game",
+      "url": "https://oj.uz/problem/view/IOI13_game",
+      "reference": "https://oj.uz/problem/view/IOI13_game",
+      "source": "https://oj.uz/problem/view/IOI13_game",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1906/D",
+      "name": "Spaceship Exploration",
+      "rating": 2800,
+      "tags": [
+        "binary search",
+        "geometry"
+      ],
+      "solved": 176,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1208/F",
+      "name": "Bits And Pieces",
+      "rating": 2600,
+      "tags": [
+        "bitmasks",
+        "dfs and similar",
+        "dp",
+        "greedy"
+      ],
+      "solved": 3716,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2182/F1",
+      "name": "Christmas Reindeer (easy version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "solved": 1384,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/986/C",
+      "name": "AND Graph",
+      "rating": 2500,
+      "tags": [
+        "bitmasks",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 2827,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2115/D",
+      "name": "Gellyfish and Forget-Me-Not",
+      "rating": 2900,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "games",
+        "greedy",
+        "math"
+      ],
+      "solved": 3102,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2206/E",
+      "name": "Parallel Sums",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "geometry"
+      ],
+      "solved": 569,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1628/C",
+      "name": "Grid Xor",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation",
+        "interactive",
+        "math"
+      ],
+      "solved": 3733,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/741/C",
+      "name": "Arpa’s overnight party and Mehrdad’s silent entering",
+      "rating": 2600,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs"
+      ],
+      "solved": 3365,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/815/C",
+      "name": "Karen and Supermarket",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "dp",
+        "trees"
+      ],
+      "solved": 3587,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2255/D",
+      "name": "How Long Until Nothing Remains?",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "solved": 1754,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1824/C",
+      "name": "LuoTianyi and XOR-Tree",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "greedy",
+        "trees"
+      ],
+      "solved": 1773,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2273/D",
+      "name": "Aura Battle",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "implementation",
+        "interactive",
+        "math"
+      ],
+      "solved": 245,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2097/B",
+      "name": "Baggage Claim",
+      "rating": 2300,
+      "tags": [
+        "combinatorics",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "implementation",
+        "math",
+        "trees"
+      ],
+      "solved": 2027,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1709/E",
+      "name": "XOR Tree",
+      "rating": 2400,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "greedy",
+        "trees"
+      ],
+      "solved": 4463,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2183/F",
+      "name": "Jumping Man",
+      "rating": 2500,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "solved": 1324,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1188/B",
+      "name": "Count Pairs",
+      "rating": 2300,
+      "tags": [
+        "math",
+        "matrices",
+        "number theory",
+        "two pointers"
+      ],
+      "solved": 5464,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/715/B",
+      "name": "Complete The Graph",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "graphs",
+        "shortest paths"
+      ],
+      "solved": 3947,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2195/G",
+      "name": "Idiot First Search and Queries",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "graphs",
+        "trees"
+      ],
+      "solved": 1256,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2264/F",
+      "name": "Deranged Calculator",
+      "rating": 2800,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "math"
+      ],
+      "solved": 404,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2258/F",
+      "name": "Plus Minus Tree",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "trees"
+      ],
+      "solved": 338,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/785/D",
+      "name": "Anton and School - 2",
+      "rating": 2300,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "solved": 4116,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/325/E",
+      "name": "The Red Button",
+      "rating": 2800,
+      "tags": [
+        "combinatorics",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "greedy"
+      ],
+      "solved": 1030,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2241/G",
+      "name": "Summmon",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "greedy",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "solved": 1051,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2152/H1",
+      "name": "Victorious Coloring (Easy Version)",
+      "rating": 2900,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy"
+      ],
+      "solved": 2710,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2228/E2",
+      "name": "Amanojaku and Sequence (Hard Version)",
+      "rating": 2500,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "implementation",
+        "math"
+      ],
+      "solved": 398,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2262/E",
+      "name": "Paired Bracket Sequences",
+      "rating": 3100,
+      "tags": [
+        "combinatorics",
+        "math"
+      ],
+      "solved": 225,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "name": "Dancing Elephants",
+      "url": "https://oj.uz/problem/view/IOI11_elephants",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "source": "https://oj.uz/problem/view/IOI11_elephants",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2206/D",
+      "name": "Christmas Tree Un-decoration",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "dp",
+        "trees"
+      ],
+      "solved": 371,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2266/H",
+      "name": "Deque Malfunction",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "solved": 448,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/6/D",
+      "name": "Lizards and Basements 2",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "dp"
+      ],
+      "solved": 2382,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2219/C",
+      "name": "Coloring a Red Black Tree",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "math",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 1557,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1956/F",
+      "name": "Nene and the Passing Game",
+      "rating": 3000,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dsu",
+        "graphs",
+        "sortings"
+      ],
+      "solved": 771,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2249/D",
+      "name": "Xor Permutation Matrix",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "math"
+      ],
+      "solved": 1212,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2271/H1",
+      "name": "Personal Issues (Easy Version)",
+      "rating": 2800,
+      "tags": [
+        "dp",
+        "games",
+        "trees"
+      ],
+      "solved": 127,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/446/C",
+      "name": "DZY Loves Fibonacci Numbers",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "math",
+        "number theory"
+      ],
+      "solved": 4161,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2152/F",
+      "name": "Triple Attack",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "greedy"
+      ],
+      "solved": 4066,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/990/G",
+      "name": "GCD Counting",
+      "rating": 2400,
+      "tags": [
+        "divide and conquer",
+        "dp",
+        "dsu",
+        "number theory",
+        "trees"
+      ],
+      "solved": 2485,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2189/E",
+      "name": "Majority Wins?",
+      "rating": 2600,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "strings"
+      ],
+      "solved": 932,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2262/C",
+      "name": "Traveling the World",
+      "rating": 2300,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "graphs",
+        "greedy",
+        "math"
+      ],
+      "solved": 1030,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "name": "DMOPC '19 Contest 7 P7 - Fluid Dynamics",
+      "url": "https://dmoj.ca/problem/dmopc19c7p7",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "source": "https://dmoj.ca/problem/dmopc19c7p7",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2233/E1",
+      "name": "Permutation Transmission (Easy Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "sortings"
+      ],
+      "solved": 1318,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2223/C",
+      "name": "Zhily and Signpost",
+      "rating": 2300,
+      "tags": [
+        "chinese remainder theorem",
+        "dfs and similar",
+        "math",
+        "number theory",
+        "trees"
+      ],
+      "solved": 1015,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1253/F",
+      "name": "Cheap Robot",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "dsu",
+        "graphs",
+        "shortest paths",
+        "trees"
+      ],
+      "solved": 2490,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1363/F",
+      "name": "Rotating Substrings",
+      "rating": 2600,
+      "tags": [
+        "dp",
+        "strings"
+      ],
+      "solved": 1866,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2109/C3",
+      "name": "Hacking Numbers (Hard Version)",
+      "rating": 2600,
+      "tags": [
+        "constructive algorithms",
+        "interactive",
+        "math",
+        "number theory"
+      ],
+      "solved": 3490,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2222/F",
+      "name": "Building Tree",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs",
+        "implementation"
+      ],
+      "solved": 774,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2206/B",
+      "name": "Subtree Removal Game",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "games",
+        "trees"
+      ],
+      "solved": 538,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/732/F",
+      "name": "Tourist Reform",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ],
+      "solved": 3824,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/932/E",
+      "name": "Team Work",
+      "rating": 2400,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ],
+      "solved": 3707,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2/C",
+      "name": "Commentator problem",
+      "rating": 2600,
+      "tags": [
+        "geometry"
+      ],
+      "solved": 2211,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2129/D",
+      "name": "Permutation Blackhole",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp",
+        "implementation",
+        "math"
+      ],
+      "solved": 3792,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2210/F",
+      "name": "A Simple Problem",
+      "rating": 2800,
+      "tags": [
+        "binary search",
+        "data structures",
+        "greedy",
+        "math",
+        "trees"
+      ],
+      "solved": 290,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2209/F",
+      "name": "Dynamic Values And Maximum Sum",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "solved": 487,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2255/F",
+      "name": "Who Will Witness the End?",
+      "rating": 3100,
+      "tags": [
+        "fft",
+        "math"
+      ],
+      "solved": 312,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2097/C",
+      "name": "Bermuda Triangle",
+      "rating": 2400,
+      "tags": [
+        "chinese remainder theorem",
+        "geometry",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "solved": 1078,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2069/F",
+      "name": "Graph Inclusion",
+      "rating": 2800,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 836,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2239/E",
+      "name": "The end of this world,",
+      "rating": 3300,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 209,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2237/F",
+      "name": "Paint the Array",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "solved": 1198,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2231/E",
+      "name": "Graph Cutting",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "math",
+        "trees"
+      ],
+      "solved": 1258,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/700/E",
+      "name": "Cool Slogans",
+      "rating": 3300,
+      "tags": [
+        "string suffix structures",
+        "strings"
+      ],
+      "solved": 1498,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2171/H",
+      "name": "Shiori Miyagi and Maximum Array Score",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "sortings"
+      ],
+      "solved": 1114,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/19/E",
+      "name": "Fairy",
+      "rating": 2900,
+      "tags": [
+        "dfs and similar",
+        "divide and conquer",
+        "dsu"
+      ],
+      "solved": 2730,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2229/F",
+      "name": "Load Unbalancing",
+      "rating": 2400,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "dp",
+        "greedy"
+      ],
+      "solved": 1187,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2069/E",
+      "name": "A, B, AB and BA",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings",
+        "strings"
+      ],
+      "solved": 2027,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2201/F2",
+      "name": "Monotone Monochrome Matrices (Hard Version)",
+      "rating": 2800,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "hashing",
+        "math"
+      ],
+      "solved": 490,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1023/F",
+      "name": "Mobile Phone Network",
+      "rating": 2600,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 1082,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2215/E",
+      "name": "Star Map",
+      "rating": 2700,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "geometry",
+        "greedy",
+        "sortings"
+      ],
+      "solved": 246,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1849/E",
+      "name": "Max to the Right of Min",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "dsu",
+        "two pointers"
+      ],
+      "solved": 2371,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1824/B2",
+      "name": "LuoTianyi and the Floating Islands (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "combinatorics",
+        "dfs and similar",
+        "math",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 3678,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1685/D1",
+      "name": "Permutation Weight (Easy Version)",
+      "rating": 2800,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu"
+      ],
+      "solved": 552,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/660/F",
+      "name": "Bear and Bowling 4",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "geometry",
+        "ternary search"
+      ],
+      "solved": 2580,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "name": "Snake Escaping",
+      "url": "https://oj.uz/problem/view/JOI18_snake_escaping",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "source": "https://oj.uz/problem/view/JOI18_snake_escaping",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2196/D",
+      "name": "Double Bracket Sequence",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "dp",
+        "expression parsing",
+        "flows",
+        "greedy",
+        "strings"
+      ],
+      "solved": 1117,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1305/G",
+      "name": "Kuroni and Antihype",
+      "rating": 3500,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "dsu",
+        "graphs"
+      ],
+      "solved": 1547,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/677/D",
+      "name": "Vanya and Treasure",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "dp",
+        "graphs",
+        "shortest paths"
+      ],
+      "solved": 2142,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://codeforces.com/blog/entry/83248",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2238/F",
+      "name": "Infinite Work",
+      "rating": 2600,
+      "tags": [
+        "combinatorics",
+        "graphs",
+        "greedy",
+        "math",
+        "trees"
+      ],
+      "solved": 510,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2248/G",
+      "name": "No Balance Left",
+      "rating": 3000,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "math",
+        "number theory"
+      ],
+      "solved": 266,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1540/B",
+      "name": "Tree Array",
+      "rating": 2300,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp",
+        "graphs",
+        "math",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 3146,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/555/E",
+      "name": "Case of Computer Network",
+      "rating": 2800,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ],
+      "solved": 3280,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: graphs/trees"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/715/C",
+      "name": "Digit Tree",
+      "rating": 2700,
+      "tags": [
+        "dfs and similar",
+        "divide and conquer",
+        "dsu",
+        "trees"
+      ],
+      "solved": 2866,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1178/G",
+      "name": "The Awesomest Vertex",
+      "rating": 3000,
+      "tags": [
+        "data structures",
+        "dfs and similar"
+      ],
+      "solved": 680,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "selection_reason": "Web tutorial practice list; official CF rating >= 2300"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1870/E",
+      "name": "Another MEX Problem",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "shortest paths"
+      ],
+      "solved": 3138,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: brute force/MITM"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1740/G",
+      "name": "Dangerous Laser Power",
+      "rating": 3100,
+      "tags": [
+        "constructive algorithms",
+        "dsu",
+        "sortings"
+      ],
+      "solved": 423,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2264/E2",
+      "name": "A Prime Flood (Hard Version)",
+      "rating": 2700,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp",
+        "number theory"
+      ],
+      "solved": 492,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/235/C",
+      "name": "Cyclical Quest",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "string suffix structures",
+        "strings"
+      ],
+      "solved": 2652,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2190/C",
+      "name": "Comparable Permutations",
+      "rating": 2300,
+      "tags": [
+        "greedy",
+        "implementation",
+        "interactive",
+        "sortings",
+        "two pointers"
+      ],
+      "solved": 1409,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2257/F1",
+      "name": "Beaver's Jumping Track (Easy Version)",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "dp",
+        "matrices"
+      ],
+      "solved": 735,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2205/G",
+      "name": "Simons and Diophantus Equation",
+      "rating": 3000,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "math",
+        "number theory"
+      ],
+      "solved": 249,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2021/E1",
+      "name": "Digital Village (Easy Version)",
+      "rating": 2300,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "fft",
+        "graphs",
+        "greedy",
+        "implementation",
+        "math",
+        "trees"
+      ],
+      "solved": 2001,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/915/E",
+      "name": "Physical Education Lessons",
+      "rating": 2300,
+      "tags": [
+        "data structures",
+        "implementation",
+        "sortings"
+      ],
+      "solved": 6068,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2245/E",
+      "name": "Tom and Jerry",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "games",
+        "trees"
+      ],
+      "solved": 1236,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1978/F",
+      "name": "Large Graph",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "number theory",
+        "two pointers"
+      ],
+      "solved": 1660,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1696/F",
+      "name": "Tree Recovery",
+      "rating": 2600,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 1185,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2118/E",
+      "name": "Grid Coloring",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "geometry",
+        "greedy",
+        "math"
+      ],
+      "solved": 1469,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1521/D",
+      "name": "Nastia Plays with a Tree",
+      "rating": 2500,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "solved": 2477,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/914/F",
+      "name": "Substrings in a String",
+      "rating": 3000,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "string suffix structures",
+        "strings"
+      ],
+      "solved": 2690,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: strings"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/662/C",
+      "name": "Binary Table",
+      "rating": 2600,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "divide and conquer",
+        "dp",
+        "fft",
+        "math"
+      ],
+      "solved": 2702,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DP"
+    },
+    {
+      "name": "Bridges",
+      "url": "https://oj.uz/problem/view/APIO19_bridges",
+      "reference": "https://usaco.guide/plat/sqrt",
+      "source": "https://oj.uz/problem/view/APIO19_bridges",
+      "native": "Hard / full-score olympiad task",
+      "rating": null,
+      "selection_reason": "Hard/Very Hard tutorial list or full-score IOI final task; qualitative assessment, no CF conversion"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2190/D",
+      "name": "Prufer Vertex",
+      "rating": 2500,
+      "tags": [
+        "combinatorics",
+        "dsu",
+        "number theory",
+        "probabilities",
+        "trees"
+      ],
+      "solved": 1054,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2260/F",
+      "name": "Edge Three-Coloring",
+      "rating": 2500,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "trees"
+      ],
+      "solved": 649,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2255/E2",
+      "name": "What Will Remain at the End? (Hard Version)",
+      "rating": 3400,
+      "tags": [
+        "data structures"
+      ],
+      "solved": 275,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: data structures"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1290/D",
+      "name": "Coffee Varieties (hard version)",
+      "rating": 3000,
+      "tags": [
+        "constructive algorithms",
+        "graphs",
+        "interactive"
+      ],
+      "solved": 1030,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: interactive"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1725/I",
+      "name": "Imitating the Key Tree",
+      "rating": 2800,
+      "tags": [
+        "combinatorics",
+        "dsu",
+        "trees"
+      ],
+      "solved": 373,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1401/E",
+      "name": "Divide Square",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "geometry",
+        "implementation",
+        "sortings"
+      ],
+      "solved": 2709,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: geometry"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/2122/G",
+      "name": "Tree Parking",
+      "rating": 3300,
+      "tags": [
+        "combinatorics",
+        "fft",
+        "math",
+        "trees"
+      ],
+      "solved": 2444,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: mathematics"
+    },
+    {
+      "url": "https://codeforces.com/problemset/problem/1400/G",
+      "name": "Mercenaries",
+      "rating": 2600,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "dp",
+        "dsu",
+        "math",
+        "two pointers"
+      ],
+      "solved": 1250,
+      "source": "https://codeforces.com/api/problemset.problems",
+      "selection_reason": "Official CF archive, diversified selection: DSU"
+    }
+  ],
+  "prior_recommendations": [
+    {
+      "id": "1108F",
+      "url": "https://codeforces.com/problemset/problem/1108/F",
+      "rating": 2100,
+      "status": "below 2300"
+    },
+    {
+      "id": "1618G",
+      "url": "https://codeforces.com/problemset/problem/1618/G",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "1290C",
+      "url": "https://codeforces.com/problemset/problem/1290/C",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "1044D",
+      "url": "https://codeforces.com/problemset/problem/1044/D",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "915F",
+      "url": "https://codeforces.com/problemset/problem/915/F",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "1559D2",
+      "url": "https://codeforces.com/problemset/problem/1559/D2",
+      "rating": 2500,
+      "status": "already included"
+    },
+    {
+      "id": "1416D",
+      "url": "https://codeforces.com/problemset/problem/1416/D",
+      "rating": 2600,
+      "status": "already included"
+    },
+    {
+      "id": "827D",
+      "url": "https://codeforces.com/problemset/problem/827/D",
+      "rating": 2700,
+      "status": "already included"
+    },
+    {
+      "id": "600E",
+      "url": "https://codeforces.com/problemset/problem/600/E",
+      "rating": 2300,
+      "status": "already included"
+    },
+    {
+      "id": "741D",
+      "url": "https://codeforces.com/problemset/problem/741/D",
+      "rating": 2900,
+      "status": "already included"
+    },
+    {
+      "id": "891C",
+      "url": "https://codeforces.com/problemset/problem/891/C",
+      "rating": 2300,
+      "status": "already included"
+    },
+    {
+      "id": "1444C",
+      "url": "https://codeforces.com/problemset/problem/1444/C",
+      "rating": 2500,
+      "status": "already included"
+    },
+    {
+      "id": "813F",
+      "url": "https://codeforces.com/problemset/problem/813/F",
+      "rating": 2500,
+      "status": "already included"
+    },
+    {
+      "id": "1140F",
+      "url": "https://codeforces.com/problemset/problem/1140/F",
+      "rating": 2600,
+      "status": "already included"
+    },
+    {
+      "id": "1217F",
+      "url": "https://codeforces.com/problemset/problem/1217/F",
+      "rating": 2600,
+      "status": "already included"
+    },
+    {
+      "id": "938G",
+      "url": "https://codeforces.com/problemset/problem/938/G",
+      "rating": 2900,
+      "status": "already included"
+    },
+    {
+      "id": "785E",
+      "url": "https://codeforces.com/problemset/problem/785/E",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "1093E",
+      "url": "https://codeforces.com/problemset/problem/1093/E",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "455D",
+      "url": "https://codeforces.com/problemset/problem/455/D",
+      "rating": 2700,
+      "status": "already included"
+    },
+    {
+      "id": "13E",
+      "url": "https://codeforces.com/problemset/problem/13/E",
+      "rating": 2700,
+      "status": "already included"
+    },
+    {
+      "id": "1207F",
+      "url": "https://codeforces.com/problemset/problem/1207/F",
+      "rating": 2100,
+      "status": "below 2300"
+    },
+    {
+      "id": "103D",
+      "url": "https://codeforces.com/problemset/problem/103/D",
+      "rating": 2100,
+      "status": "below 2300"
+    },
+    {
+      "id": "1580C",
+      "url": "https://codeforces.com/problemset/problem/1580/C",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "1468M",
+      "url": "https://codeforces.com/problemset/problem/1468/M",
+      "rating": 2300,
+      "status": "already included"
+    },
+    {
+      "id": "348C",
+      "url": "https://codeforces.com/problemset/problem/348/C",
+      "rating": 2500,
+      "status": "already included"
+    },
+    {
+      "id": "506D",
+      "url": "https://codeforces.com/problemset/problem/506/D",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "342E",
+      "url": "https://codeforces.com/problemset/problem/342/E",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "1806E",
+      "url": "https://codeforces.com/problemset/problem/1806/E",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "587F",
+      "url": "https://codeforces.com/problemset/problem/587/F",
+      "rating": 3000,
+      "status": "already included"
+    },
+    {
+      "id": "896E",
+      "url": "https://codeforces.com/problemset/problem/896/E",
+      "rating": 3100,
+      "status": "already included"
+    },
+    {
+      "id": "1491H",
+      "url": "https://codeforces.com/problemset/problem/1491/H",
+      "rating": 3400,
+      "status": "already included"
+    },
+    {
+      "id": "86D",
+      "url": "https://codeforces.com/problemset/problem/86/D",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "617E",
+      "url": "https://codeforces.com/problemset/problem/617/E",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "375D",
+      "url": "https://codeforces.com/problemset/problem/375/D",
+      "rating": 2400,
+      "status": "already included"
+    },
+    {
+      "id": "852I",
+      "url": "https://codeforces.com/problemset/problem/852/I",
+      "rating": 2300,
+      "status": "already included"
+    },
+    {
+      "id": "940F",
+      "url": "https://codeforces.com/problemset/problem/940/F",
+      "rating": 2600,
+      "status": "already included"
+    },
+    {
+      "id": "763E",
+      "url": "https://codeforces.com/problemset/problem/763/E",
+      "rating": 2900,
+      "status": "already included"
+    },
+    {
+      "id": "765F",
+      "url": "https://codeforces.com/problemset/problem/765/F",
+      "rating": 3100,
+      "status": "already included"
+    },
+    {
+      "id": "616E",
+      "url": "https://codeforces.com/problemset/problem/616/E",
+      "rating": 2200,
+      "status": "below 2300"
+    },
+    {
+      "id": "1039D",
+      "url": "https://codeforces.com/problemset/problem/1039/D",
+      "rating": 2800,
+      "status": "already included"
+    },
+    {
+      "id": "1106F",
+      "url": "https://codeforces.com/problemset/problem/1106/F",
+      "rating": 2400,
+      "status": "already included"
+    }
+  ],
+  "candidates_from_sheet": 630,
+  "earlier_count": 113,
+  "references": [
+    "https://codeforces.com/blog/entry/96713",
+    "https://codeforces.com/blog/entry/83248",
+    "https://usaco.guide/plat/sqrt",
+    "https://usaco.guide/adv/offline-del",
+    "https://cp-algorithms.com/data_structures/deleting_in_log_n.html"
+  ],
+  "minimum_cf_rating": 2300
+}

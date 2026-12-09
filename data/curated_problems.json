@@ -1,0 +1,2482 @@
+[
+  {
+    "ID": "CSES-1646",
+    "Platform": "CSES",
+    "Problem_Name": "Static Range Sum Queries",
+    "URL": "https://cses.fi/problemset/task/1646",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Prefix Sum & Difference Array",
+    "Pedagogical_Recommendation": "Bài tập vỡ lòng kinh điển nhất để dạy bản chất mảng cộng dồn O(1) truy vấn thay vì O(N).",
+    "Key_Techniques": "Prefix Sum 1D, 1-based indexing",
+    "Modules": [
+      "1.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1652",
+    "Platform": "CSES",
+    "Problem_Name": "Forest Queries",
+    "URL": "https://cses.fi/problemset/task/1652",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Prefix Sum & Difference Array",
+    "Pedagogical_Recommendation": "Chuẩn mực dạy Prefix Sum 2D hình chữ nhật và nguyên lý bù trừ 4 góc.",
+    "Key_Techniques": "Prefix Sum 2D, Inclusion-Exclusion",
+    "Modules": [
+      "1.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-433B",
+    "Platform": "Codeforces",
+    "Problem_Name": "Kuriyama Mirai's Stones",
+    "URL": "https://codeforces.com/problemset/problem/433/B",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Prefix Sum & Difference Array",
+    "Pedagogical_Recommendation": "Rèn luyện tư duy phối hợp giữa Sắp xếp (Sorting) và 2 mảng cộng dồn độc lập.",
+    "Key_Techniques": "Sorting, Dual Prefix Sum",
+    "Modules": [
+      "1.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1398C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Good Subarrays",
+    "URL": "https://codeforces.com/problemset/problem/1398/C",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Prefix Sum & Difference Array",
+    "Pedagogical_Recommendation": "Bài toán biến đổi toán học kinh điển: tổng bằng độ dài chuyển thành pref[R] - R = pref[L-1] - (L-1). Dạy phối hợp Map/Hash.",
+    "Key_Techniques": "Prefix Sum, Hash Map, Algebra Transform",
+    "Modules": [
+      "1.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "VNOI-qmax",
+    "Platform": "VNOI",
+    "Problem_Name": "Giá trị lớn nhất",
+    "URL": "https://oj.vnoi.info/problem/qmax",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Dùng mảng hiệu dựng mảng sau các cập nhật offline, sau đó sparse table hoặc segment tree trả lời maximum trên đoạn.",
+    "Key_Techniques": "Difference Array, Static RMQ, Sparse Table / Segment Tree",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "DMOJ-dmopc14c2p4",
+    "Platform": "DMOJ",
+    "Problem_Name": "DMOPC '14 Contest 2 P4 - Deforestation",
+    "URL": "https://dmoj.ca/problem/dmopc14c2p4",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Prefix Sum & Difference Array",
+    "Pedagogical_Recommendation": "Bài tập kinh điển của kỳ thi DMOPC Canada về mảng cộng dồn.",
+    "Key_Techniques": "1D Prefix Sum, Fast I/O",
+    "Modules": [
+      "1.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1640",
+    "Platform": "CSES",
+    "Problem_Name": "Sum of Two Values",
+    "URL": "https://cses.fi/problemset/task/1640",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Two Pointers & Sliding Window",
+    "Pedagogical_Recommendation": "Bài toán 2-SUM kinh điển: Giải bằng 2 cách (Two Pointers sau Sort hoặc Hash Map O(N)).",
+    "Key_Techniques": "Two Pointers, Sorting, std::map",
+    "Modules": [
+      "1.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-279B",
+    "Platform": "Codeforces",
+    "Problem_Name": "Books",
+    "URL": "https://codeforces.com/problemset/problem/279/B",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Two Pointers & Sliding Window",
+    "Pedagogical_Recommendation": "Bài giảng mẫu mực nhất cho kỹ thuật Cửa sổ trượt (Sliding Window): Mở rộng R, thu hẹp L khi tổng vượt ngưỡng.",
+    "Key_Techniques": "Two Pointers, Sliding Window",
+    "Modules": [
+      "1.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-676C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Vasya and String",
+    "URL": "https://codeforces.com/problemset/problem/676/C",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Two Pointers & Sliding Window",
+    "Pedagogical_Recommendation": "Bài toán hai con trỏ trên chuỗi với điều kiện cho phép tối đa K lần thay đổi ký tự.",
+    "Key_Techniques": "Sliding Window, String Two Pointers",
+    "Modules": [
+      "1.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1660",
+    "Platform": "CSES",
+    "Problem_Name": "Subarray Sums I",
+    "URL": "https://cses.fi/problemset/task/1660",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Two Pointers & Sliding Window",
+    "Pedagogical_Recommendation": "Đếm số đoạn con có tổng bằng X trên mảng số nguyên dương bằng con trỏ linh hoạt.",
+    "Key_Techniques": "Two Pointers, Monotonic Window",
+    "Modules": [
+      "1.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-381A",
+    "Platform": "Codeforces",
+    "Problem_Name": "Sereja and Dima",
+    "URL": "https://codeforces.com/problemset/problem/381/A",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Two Pointers & Sliding Window",
+    "Pedagogical_Recommendation": "Mô phỏng hai con trỏ di chuyển từ 2 đầu mảng L và R vào giữa (Greedy + 2 Pointers).",
+    "Key_Techniques": "Two Pointers from Ends, Simulation",
+    "Modules": [
+      "1.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-706B",
+    "Platform": "Codeforces",
+    "Problem_Name": "Interesting drink",
+    "URL": "https://codeforces.com/problemset/problem/706/B",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Binary Search",
+    "Pedagogical_Recommendation": "Dạy học sinh áp dụng thành thạo std::upper_bound trong thư viện algorithm.",
+    "Key_Techniques": "Sorting, std::upper_bound, O(Q log N)",
+    "Modules": [
+      "1.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1620",
+    "Platform": "CSES",
+    "Problem_Name": "Factory Machines",
+    "URL": "https://cses.fi/problemset/task/1620",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Binary Search",
+    "Pedagogical_Recommendation": "Bài giảng mẫu mực về Chặt nhị phân kết quả (Binary Search on Answer) với hàm kiểm tra đơn điệu.",
+    "Key_Techniques": "BS on Answer, Overflow handling with unsigned/long long",
+    "Modules": [
+      "1.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1118D2",
+    "Platform": "Codeforces",
+    "Problem_Name": "Coffee and Coursework (Hard Version)",
+    "URL": "https://codeforces.com/problemset/problem/1118/D2",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Binary Search",
+    "Pedagogical_Recommendation": "Phối hợp giữa Greedy (uống cà phê nhiều cafein trước) và Binary Search trên số ngày.",
+    "Key_Techniques": "BS on Answer, Greedy verification",
+    "Modules": [
+      "1.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-230B",
+    "Platform": "Codeforces",
+    "Problem_Name": "T-primes",
+    "URL": "https://codeforces.com/problemset/problem/230/B",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Number Theory",
+    "Pedagogical_Recommendation": "Nhận xét toán học mấu chốt: Số có đúng 3 ước dương phải là bình phương của một số nguyên tố.",
+    "Key_Techniques": "Sieve of Eratosthenes, Square Root, Number Theory",
+    "Modules": [
+      "1.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1081",
+    "Platform": "CSES",
+    "Problem_Name": "Common Divisors",
+    "URL": "https://cses.fi/problemset/task/1081",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Number Theory",
+    "Pedagogical_Recommendation": "Tìm GCD lớn nhất của một cặp số bằng cách đếm bội số ngược từ MAXN về 1 trong O(M log M).",
+    "Key_Techniques": "Counting Divisors, Sieve-like loop",
+    "Modules": [
+      "1.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1095",
+    "Platform": "CSES",
+    "Problem_Name": "Exponentiation",
+    "URL": "https://cses.fi/problemset/task/1095",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Number Theory",
+    "Pedagogical_Recommendation": "Bài tập vỡ lòng về Lũy thừa nhị phân a^b mod M trong O(log b).",
+    "Key_Techniques": "Binary Exponentiation, Modular Arithmetic",
+    "Modules": [
+      "1.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1645",
+    "Platform": "CSES",
+    "Problem_Name": "Nearest Smaller Values",
+    "URL": "https://cses.fi/problemset/task/1645",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Monotonic Stack & Deque",
+    "Pedagogical_Recommendation": "Bài giảng mẫu mực nhất để giải thích trực quan cách Monotonic Stack hoạt động trong O(N).",
+    "Key_Techniques": "Monotonic Stack, Index tracking",
+    "Modules": [
+      "1.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "VNOI-c11pairs",
+    "Platform": "VNOI",
+    "Problem_Name": "Đếm cặp",
+    "URL": "https://oj.vnoi.info/problem/c11pairs",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Monotonic Stack & Deque",
+    "Pedagogical_Recommendation": "Bài toán kinh điển của kỳ thi Olympic Sinh Viên Việt Nam về Stack đơn điệu xử lý các phần tử bằng nhau.",
+    "Key_Techniques": "Monotonic Stack with Frequency Count",
+    "Modules": [
+      "1.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1676",
+    "Platform": "CSES",
+    "Problem_Name": "Road Construction",
+    "URL": "https://cses.fi/problemset/task/1676",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Disjoint Set Union",
+    "Pedagogical_Recommendation": "Dạy học sinh duy trì số lượng thành phần liên thông và kích thước lớn nhất khi gộp tập.",
+    "Key_Techniques": "DSU, Path Compression, Union by Size",
+    "Modules": [
+      "1.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-25D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Roads not only in Berland",
+    "URL": "https://codeforces.com/problemset/problem/25/D",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Disjoint Set Union",
+    "Pedagogical_Recommendation": "Ứng dụng DSU phát hiện cạnh thừa tạo chu trình và lấy các cạnh đó để kết nối các cụm rời rạc.",
+    "Key_Techniques": "DSU, Cycle Detection, Graph Tree Construction",
+    "Modules": [
+      "1.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "VNOI-ioibin",
+    "Platform": "VNOI",
+    "Problem_Name": "Các thùng nước",
+    "URL": "https://oj.vnoi.info/problem/ioibin",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Disjoint Set Union",
+    "Pedagogical_Recommendation": "Bài toán nhập môn DSU của VNOI, rất thích hợp để học sinh gõ code DSU lần đầu.",
+    "Key_Techniques": "DSU Standard",
+    "Modules": [
+      "1.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1633",
+    "Platform": "CSES",
+    "Problem_Name": "Dice Combinations",
+    "URL": "https://cses.fi/problemset/task/1633",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Bài giảng DP 1 chiều đầu tiên: Tổng số cách tạo thành tổng N từ các mặt súc sắc 1..6.",
+    "Key_Techniques": "1D DP, Modular Addition",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1158",
+    "Platform": "CSES",
+    "Problem_Name": "Book Shop",
+    "URL": "https://cses.fi/problemset/task/1158",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Bài toán Cái túi 0/1 (0-1 Knapsack) chuẩn mực nhất, rèn luyện tối ưu không gian bộ nhớ O(W).",
+    "Key_Techniques": "0-1 Knapsack, Space Optimization 1D array",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1145",
+    "Platform": "CSES",
+    "Problem_Name": "Increasing Subsequence",
+    "URL": "https://cses.fi/problemset/task/1145",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Dãy con tăng dài nhất (LIS) nâng cấp từ O(N^2) lên O(N log N) bằng mảng đuôi và lower_bound.",
+    "Key_Techniques": "LIS O(N log N), Binary Search, std::lower_bound",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "VNOI-qbstr",
+    "Platform": "VNOI",
+    "Problem_Name": "Xâu con chung dài nhất",
+    "URL": "https://oj.vnoi.info/problem/qbstr",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Bài toán LCS kinh điển trên bảng 2 chiều O(N * M).",
+    "Key_Techniques": "LCS 2D DP",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1192",
+    "Platform": "CSES",
+    "Problem_Name": "Counting Rooms",
+    "URL": "https://cses.fi/problemset/task/1192",
+    "Tier": "Tier 1: Basic",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Dạy thuật toán Flood Fill bằng DFS/BFS trên lưới ô vuông 2D.",
+    "Key_Techniques": "Grid DFS/BFS, Connected Components",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1667",
+    "Platform": "CSES",
+    "Problem_Name": "Message Route",
+    "URL": "https://cses.fi/problemset/task/1667",
+    "Tier": "Tier 1: Basic",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Dạy tìm đường đi ngắn nhất không trọng số và truy vết ngược đường đi bằng BFS.",
+    "Key_Techniques": "BFS Shortest Path, Parent Backtracking",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1679",
+    "Platform": "CSES",
+    "Problem_Name": "Course Schedule",
+    "URL": "https://cses.fi/problemset/task/1679",
+    "Tier": "Tier 1: Basic",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Bài giảng chuẩn mực về Sắp xếp Topo (Topological Sort) bằng thuật toán Kahn (In-degree queue).",
+    "Key_Techniques": "Kahn's Algorithm, In-degree, Cycle Detection in DAG",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-500A",
+    "Platform": "Codeforces",
+    "Problem_Name": "New Year Transportation",
+    "URL": "https://codeforces.com/problemset/problem/500/A",
+    "Tier": "Tier 1: Basic",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Duyệt đồ thị có hướng 1 nhánh (Functional Graph / Single path).",
+    "Key_Techniques": "DFS, Directed Path Simulation",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1753",
+    "Platform": "CSES",
+    "Problem_Name": "String Matching",
+    "URL": "https://cses.fi/problemset/task/1753",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic String",
+    "Pedagogical_Recommendation": "Bài tập nền tảng so sánh xâu: Cài bằng Polynomial Hashing hoặc KMP để so sánh tốc độ.",
+    "Key_Techniques": "Polynomial Rolling Hash, KMP Algorithm",
+    "Modules": [
+      "1.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1200E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Compress Words",
+    "URL": "https://codeforces.com/problemset/problem/1200/E",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic String",
+    "Pedagogical_Recommendation": "Ghép các từ sao cho phần chồng lấn (overlap) lớn nhất bị loại bỏ bằng Hash hoặc KMP pi-array.",
+    "Key_Techniques": "Rolling Hash, Prefix/Suffix Overlap, KMP",
+    "Modules": [
+      "1.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1688",
+    "Platform": "CSES",
+    "Problem_Name": "Company Queries II",
+    "URL": "https://cses.fi/problemset/task/1688",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Binary Lifting & LCA",
+    "Pedagogical_Recommendation": "Bài tập chuẩn mực về Tìm tổ tiên chung gần nhất (LCA) bằng Binary Lifting trong O(log N).",
+    "Key_Techniques": "Binary Lifting, LCA, Tree Depth",
+    "Modules": [
+      "1.11"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1671",
+    "Platform": "CSES",
+    "Problem_Name": "Shortest Routes I",
+    "URL": "https://cses.fi/problemset/task/1671",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Shortest Path & MST",
+    "Pedagogical_Recommendation": "Dijkstra chuẩn với std::priority_queue<pair<long long, int>>. Chú ý điều kiện bỏ qua d > dist[u].",
+    "Key_Techniques": "Dijkstra Algorithm, Priority Queue",
+    "Modules": [
+      "2.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-20C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Dijkstra?",
+    "URL": "https://codeforces.com/problemset/problem/20/C",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Shortest Path & MST",
+    "Pedagogical_Recommendation": "Dijkstra tìm đường và in ra vết đường đi 1 -> N. Bài tập bắt buộc trên Codeforces.",
+    "Key_Techniques": "Dijkstra, Traceback parent",
+    "Modules": [
+      "2.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1195",
+    "Platform": "CSES",
+    "Problem_Name": "Flight Discount",
+    "URL": "https://cses.fi/problemset/task/1195",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Shortest Path & MST",
+    "Pedagogical_Recommendation": "Kỹ thuật nhân đôi trạng thái đồ thị (Dijkstra on Layered Graph / State DP).",
+    "Key_Techniques": "Layered Dijkstra, dist[u][used_coupon]",
+    "Modules": [
+      "2.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1675",
+    "Platform": "CSES",
+    "Problem_Name": "Road Reparation",
+    "URL": "https://cses.fi/problemset/task/1675",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Shortest Path & MST",
+    "Pedagogical_Recommendation": "Thuật toán Kruskal xây dựng cây khung nhỏ nhất (MST) kết hợp DSU kiểm tra liên thông.",
+    "Key_Techniques": "Kruskal's Algorithm, Edge Sorting, DSU",
+    "Modules": [
+      "2.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1682",
+    "Platform": "CSES",
+    "Problem_Name": "Flight Routes Check",
+    "URL": "https://cses.fi/problemset/task/1682",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "SCC, Bridges & Articulation",
+    "Pedagogical_Recommendation": "Kiểm tra đồ thị liên thông mạnh (Strongly Connected). Nếu không, chỉ ra phản ví dụ không đi được.",
+    "Key_Techniques": "Tarjan SCC, Kosaraju Algorithm",
+    "Modules": [
+      "2.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-427C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Checkposts",
+    "URL": "https://codeforces.com/problemset/problem/427/C",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "SCC, Bridges & Articulation",
+    "Pedagogical_Recommendation": "Bài toán ứng dụng SCC: Đặt trạm kiểm soát chi phí nhỏ nhất trong mỗi thành phần liên thông mạnh.",
+    "Key_Techniques": "Tarjan SCC, Combinatorics on Components",
+    "Modules": [
+      "2.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-118E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Bertown roads",
+    "URL": "https://codeforces.com/problemset/problem/118/E",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "SCC, Bridges & Articulation",
+    "Pedagogical_Recommendation": "Định hướng cạnh đồ thị vô hướng thành đồ thị liên thông mạnh bằng DFS tree nếu đồ thị không có cầu.",
+    "Key_Techniques": "Bridges Detection, DFS Spanning Tree orientation",
+    "Modules": [
+      "2.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1649",
+    "Platform": "CSES",
+    "Problem_Name": "Dynamic Range Minimum Queries",
+    "URL": "https://cses.fi/problemset/task/1649",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Segment Tree cơ bản nhất: Point update và Range minimum query trong O(log N).",
+    "Key_Techniques": "Segment Tree Point Update",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1651",
+    "Platform": "CSES",
+    "Problem_Name": "Range Update Queries",
+    "URL": "https://cses.fi/problemset/task/1651",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Cập nhật đoạn cộng dồn giá trị v vào [L, R] và truy vấn điểm đơn lẻ (Point Query).",
+    "Key_Techniques": "Segment Tree Lazy / Difference BIT",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1735",
+    "Platform": "CSES",
+    "Problem_Name": "Range Updates and Sums",
+    "URL": "https://cses.fi/problemset/task/1735",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Cây phân đoạn gán cờ lười 2 thao tác kết hợp: Gán giá trị mới (Assignment) và Cộng thêm (Addition).",
+    "Key_Techniques": "Dual Lazy Propagation, Tag priority",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-339D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Xenia and Bit Operations",
+    "URL": "https://codeforces.com/problemset/problem/339/D",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Segment Tree xen kẽ phép toán OR và XOR theo từng tầng độ cao của cây.",
+    "Key_Techniques": "Segment Tree Custom Merge, Tree Height",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "VNOI-qmax2",
+    "Platform": "VNOI",
+    "Problem_Name": "Giá trị lớn nhất ver2",
+    "URL": "https://oj.vnoi.info/problem/qmax2",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Bài tập kinh điển của VNOI về Segment Tree Lazy Propagation cộng đoạn và tìm max đoạn.",
+    "Key_Techniques": "Segment Tree Lazy Propagation",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "DMOJ-dmopc15c1p6",
+    "Platform": "DMOJ",
+    "Problem_Name": "DMOPC '15 Contest 1 P6 - Lelei and Contest",
+    "URL": "https://dmoj.ca/problem/dmopc15c1p6",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Segment Tree với phép cộng đoạn theo modulo M.",
+    "Key_Techniques": "Lazy Segment Tree with Modulo",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1137",
+    "Platform": "CSES",
+    "Problem_Name": "Subtree Queries",
+    "URL": "https://cses.fi/problemset/task/1137",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Euler Tour & Rerooting",
+    "Pedagogical_Recommendation": "Trải phẳng cây bằng Euler Tour để đưa cây con về đoạn con [tin[u], tout[u]] trên Fenwick/SegTree.",
+    "Key_Techniques": "Euler Tour Technique, Fenwick Tree",
+    "Modules": [
+      "2.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1133",
+    "Platform": "CSES",
+    "Problem_Name": "Tree Distances II",
+    "URL": "https://cses.fi/problemset/task/1133",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Euler Tour & Rerooting",
+    "Pedagogical_Recommendation": "Bài giảng mẫu mực nhất về Kỹ thuật đổi gốc cây (Rerooting DP): DFS 1 tính từ con lên, DFS 2 đẩy từ cha xuống.",
+    "Key_Techniques": "Tree DP, Rerooting DP in O(N)",
+    "Modules": [
+      "2.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1187E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Tree Painting",
+    "URL": "https://codeforces.com/problemset/problem/1187/E",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Euler Tour & Rerooting",
+    "Pedagogical_Recommendation": "Rerooting Tree DP tối ưu điểm số khi chọn đỉnh khởi đầu tô màu.",
+    "Key_Techniques": "Tree DP, Subtree Size, Rerooting",
+    "Modules": [
+      "2.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-600E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Lomsat gelral",
+    "URL": "https://codeforces.com/problemset/problem/600/E",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "DSU on Tree",
+    "Pedagogical_Recommendation": "Bài toán kinh điển dạy kỹ thuật Sack (DSU on Tree) gộp tập nhỏ vào lớn trong O(N log N).",
+    "Key_Techniques": "DSU on Tree, Heavy-Light child",
+    "Modules": [
+      "2.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2220",
+    "Platform": "CSES",
+    "Problem_Name": "Counting Numbers",
+    "URL": "https://cses.fi/problemset/task/2220",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Digit, Range, Bitmask & SOS DP",
+    "Pedagogical_Recommendation": "Bài toán Digit DP mẫu mực: Đếm số không có 2 chữ số kề nhau giống nhau trong khoảng [A, B].",
+    "Key_Techniques": "Digit DP, Memoization, State compression",
+    "Modules": [
+      "2.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1036C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Classy Numbers",
+    "URL": "https://codeforces.com/problemset/problem/1036/C",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Digit, Range, Bitmask & SOS DP",
+    "Pedagogical_Recommendation": "Digit DP đếm số có không quá 3 chữ số khác 0.",
+    "Key_Techniques": "Digit DP, DP(index, count_nonzero, tight)",
+    "Modules": [
+      "2.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1097",
+    "Platform": "CSES",
+    "Problem_Name": "Removal Game",
+    "URL": "https://cses.fi/problemset/task/1097",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Digit, Range, Bitmask & SOS DP",
+    "Pedagogical_Recommendation": "Quy hoạch động trên đoạn [L, R] kết hợp tư duy Minimax của trò chơi 2 người.",
+    "Key_Techniques": "Range DP O(N^2), Game Theory transition",
+    "Modules": [
+      "2.8",
+      "3.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-165E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Compatible Numbers",
+    "URL": "https://codeforces.com/problemset/problem/165/E",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Digit, Range, Bitmask & SOS DP",
+    "Pedagogical_Recommendation": "Bài tập vỡ lòng về Sum Over Subsets (SOS DP) xử lý quan hệ AND = 0.",
+    "Key_Techniques": "SOS DP, Bitmask DP in O(N * 2^N)",
+    "Modules": [
+      "2.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1098",
+    "Platform": "CSES",
+    "Problem_Name": "Nim Game II",
+    "URL": "https://cses.fi/problemset/task/1098",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Game Theory",
+    "Pedagogical_Recommendation": "Định lý Bouton: XOR sum của các đống sỏi quyết định người thắng cuộc.",
+    "Key_Techniques": "Nim-Sum, Bitwise XOR",
+    "Modules": [
+      "3.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1715",
+    "Platform": "CSES",
+    "Problem_Name": "Creating Strings II",
+    "URL": "https://cses.fi/problemset/task/1715",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Combinatorics & Modulo",
+    "Pedagogical_Recommendation": "Tổ hợp hoán vị lặp và nghịch đảo Modulo bằng định lý Fermat nhỏ.",
+    "Key_Techniques": "Multinomial Coefficient, Modular Inverse",
+    "Modules": [
+      "2.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-86D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Powerful array",
+    "URL": "https://codeforces.com/problemset/problem/86/D",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Mo & Sqrt Decomposition",
+    "Pedagogical_Recommendation": "Thuật toán Mo kinh điển nhất mọi thời đại: Đếm K_s^2 * s khi thêm/bớt phần tử trong O(1).",
+    "Key_Techniques": "Mo's Algorithm, Sqrt Block Sorting, Offline queries",
+    "Modules": [
+      "3.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "SPOJ-COT2",
+    "Platform": "SPOJ",
+    "Problem_Name": "Count on a tree II",
+    "URL": "https://www.spoj.com/problems/COT2/",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Mo & Sqrt Decomposition",
+    "Pedagogical_Recommendation": "Trải phẳng cây bằng Euler Tour để đưa truy vấn đường đi u -> v về thuật toán Mo 1 chiều.",
+    "Key_Techniques": "Mo on Tree, Euler Tour, Tree LCA",
+    "Modules": [
+      "3.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2134",
+    "Platform": "CSES",
+    "Problem_Name": "Path Queries II",
+    "URL": "https://cses.fi/problemset/task/2134",
+    "Tier": "Tier 3: Hard",
+    "Topic": "HLD & Centroid Decomposition",
+    "Pedagogical_Recommendation": "Bài tập chuẩn mực về HLD (Heavy-Light Decomposition) kết hợp Segment Tree truy vấn max trên đường đi.",
+    "Key_Techniques": "HLD, Segment Tree on Chains",
+    "Modules": [
+      "3.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-343D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Water Tree",
+    "URL": "https://codeforces.com/problemset/problem/343/D",
+    "Tier": "Tier 3: Hard",
+    "Topic": "HLD & Centroid Decomposition",
+    "Pedagogical_Recommendation": "Tô màu cây con (Subtree fill) và làm rỗng đường đi lên gốc (Path clear) bằng HLD hoặc Euler Tour.",
+    "Key_Techniques": "HLD, Euler Tour Lazy Segment Tree",
+    "Modules": [
+      "3.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2079",
+    "Platform": "CSES",
+    "Problem_Name": "Finding a Centroid",
+    "URL": "https://cses.fi/problemset/task/2079",
+    "Tier": "Tier 3: Hard",
+    "Topic": "HLD & Centroid Decomposition",
+    "Pedagogical_Recommendation": "Tìm trọng tâm cây (Centroid) - bước 1 bắt buộc của Centroid Decomposition.",
+    "Key_Techniques": "Subtree Size, Centroid Search in O(N)",
+    "Modules": [
+      "3.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2080",
+    "Platform": "CSES",
+    "Problem_Name": "Fixed-Length Paths I",
+    "URL": "https://cses.fi/problemset/task/2080",
+    "Tier": "Tier 3: Hard",
+    "Topic": "HLD & Centroid Decomposition",
+    "Pedagogical_Recommendation": "Đếm số đường đi có đúng K cạnh trên cây bằng Centroid Decomposition trong O(N log N).",
+    "Key_Techniques": "Centroid Tree, Subtree Frequency Counting",
+    "Modules": [
+      "3.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-321E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Ciel and Gondolas",
+    "URL": "https://codeforces.com/problemset/problem/321/E",
+    "Tier": "Tier 3: Hard",
+    "Topic": "DP Optimization",
+    "Pedagogical_Recommendation": "Bài toán mẫu mực về Tối ưu hóa Chia để trị trong quy hoạch động (Divide & Conquer Optimization).",
+    "Key_Techniques": "D&C DP Optimization, Quadrangle Inequality",
+    "Modules": [
+      "3.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2084",
+    "Platform": "CSES",
+    "Problem_Name": "Monster Game I",
+    "URL": "https://cses.fi/problemset/task/2084",
+    "Tier": "Tier 4: Insane",
+    "Topic": "CHT & Aliens Trick",
+    "Pedagogical_Recommendation": "Convex Hull Trick (CHT) với hệ số góc m giảm dần và truy vấn x tăng dần.",
+    "Key_Techniques": "Convex Hull Trick, Monotonic Slopes",
+    "Modules": [
+      "4.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1696",
+    "Platform": "CSES",
+    "Problem_Name": "School Dance",
+    "URL": "https://cses.fi/problemset/task/1696",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Bipartite Matching",
+    "Pedagogical_Recommendation": "Cặp ghép cực đại trên đồ thị hai phía bằng thuật toán Kuhn hoặc Dinic.",
+    "Key_Techniques": "Kuhn's Algorithm / Hopcroft-Karp",
+    "Modules": [
+      "3.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1139E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Maximize Mex",
+    "URL": "https://codeforces.com/problemset/problem/1139/E",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Bipartite Matching",
+    "Pedagogical_Recommendation": "Đảo ngược thời gian các truy vấn và duy trì cặp ghép tăng dần để tối đa hóa MEX.",
+    "Key_Techniques": "Offline Reverse Queries, Incremental Kuhn Matching",
+    "Modules": [
+      "3.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1722",
+    "Platform": "CSES",
+    "Problem_Name": "Fibonacci Numbers",
+    "URL": "https://cses.fi/problemset/task/1722",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Matrix, Möbius & Expectation",
+    "Pedagogical_Recommendation": "Nhân ma trận nhị phân tính số Fibonacci thứ 10^18 trong O(log N).",
+    "Key_Techniques": "Matrix Multiplication, Binary Exponentiation",
+    "Modules": [
+      "3.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2417",
+    "Platform": "CSES",
+    "Problem_Name": "Counting Coprime Pairs",
+    "URL": "https://cses.fi/problemset/task/2417",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Matrix, Möbius & Expectation",
+    "Pedagogical_Recommendation": "Đếm số cặp nguyên tố cùng nhau bằng hàm Mobius mu[d] hoặc Nguyên lý bao hàm loại trừ.",
+    "Key_Techniques": "Mobius Inversion, Sieve of Eratosthenes",
+    "Modules": [
+      "3.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2195",
+    "Platform": "CSES",
+    "Problem_Name": "Convex Hull",
+    "URL": "https://cses.fi/problemset/task/2195",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Convex Hull",
+    "Pedagogical_Recommendation": "Dựng bao lồi bằng thuật toán Monotone Chain (Andrew's Algorithm) với tích có hướng CCW.",
+    "Key_Techniques": "Monotone Chain, Cross Product, Convex Hull",
+    "Modules": [
+      "3.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "DMOJ-cco15p2",
+    "Platform": "DMOJ",
+    "Problem_Name": "CCO '15 P2 - Artskjid",
+    "URL": "https://dmoj.ca/problem/cco15p2",
+    "Tier": "Tier 3: Hard",
+    "Topic": "Hard DP Bitmask",
+    "Pedagogical_Recommendation": "Tìm đường đi dài nhất trên đồ thị có hướng bằng DP Bitmask.",
+    "Key_Techniques": "Bitmask DP on Graph, Hamiltonian Path",
+    "Modules": [],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1083E",
+    "Platform": "Codeforces",
+    "Problem_Name": "The Fair Nut and Rectangles",
+    "URL": "https://codeforces.com/problemset/problem/1083/E",
+    "Tier": "Tier 4: Insane",
+    "Topic": "CHT & Aliens Trick",
+    "Pedagogical_Recommendation": "Convex Hull Trick tối ưu diện tích hình chữ nhật lồng nhau trong O(N log N).",
+    "Key_Techniques": "Convex Hull Trick, Geometry DP",
+    "Modules": [
+      "4.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "OJUZ-IOI16-aliens",
+    "Platform": "OJ.UZ",
+    "Problem_Name": "Aliens",
+    "URL": "https://oj.uz/problem/view/IOI16_aliens",
+    "Tier": "Tier 4: Insane",
+    "Topic": "CHT & Aliens Trick",
+    "Pedagogical_Recommendation": "Khởi nguồn của tên gọi 'Alien Trick' (WQS Binary Search) kết hợp CHT để loại bỏ giới hạn K hình vuông.",
+    "Key_Techniques": "WQS Binary Search, Convex Hull Trick, Lagrangian Penalty",
+    "Modules": [
+      "4.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1694",
+    "Platform": "CSES",
+    "Problem_Name": "Download Speed",
+    "URL": "https://cses.fi/problemset/task/1694",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Flow, Min-Cut & MCMF",
+    "Pedagogical_Recommendation": "Bài giảng mẫu mực về Luồng cực đại (Maximum Flow) bằng thuật toán Dinic O(V^2 E).",
+    "Key_Techniques": "Dinic's Algorithm, Level Graph, Blocking Flow",
+    "Modules": [
+      "4.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1695",
+    "Platform": "CSES",
+    "Problem_Name": "Police Chase",
+    "URL": "https://cses.fi/problemset/task/1695",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Flow, Min-Cut & MCMF",
+    "Pedagogical_Recommendation": "Định lý Max-Flow Min-Cut: Tìm tập cạnh cắt nhỏ nhất tách nguồn S và đích T.",
+    "Key_Techniques": "Min-Cut Theorem, Residual Graph BFS",
+    "Modules": [
+      "4.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1082G",
+    "Platform": "Codeforces",
+    "Problem_Name": "Petya and Graph",
+    "URL": "https://codeforces.com/problemset/problem/1082/G",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Flow, Min-Cut & MCMF",
+    "Pedagogical_Recommendation": "Quy về bài toán Maximum Weight Closure Problem giải bằng Lát cắt nhỏ nhất (Min-Cut).",
+    "Key_Techniques": "Project Selection Problem, Min-Cut Modeling",
+    "Modules": [
+      "4.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1684",
+    "Platform": "CSES",
+    "Problem_Name": "Giant Pizza",
+    "URL": "https://cses.fi/problemset/task/1684",
+    "Tier": "Tier 4: Insane",
+    "Topic": "2-SAT",
+    "Pedagogical_Recommendation": "Bài toán 2-SAT chuẩn mực: Biểu diễn mệnh đề phủ định và tìm nghiệm bằng Tarjan SCC.",
+    "Key_Techniques": "2-SAT, Implication Graph, Tarjan SCC",
+    "Modules": [
+      "4.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1215F",
+    "Platform": "Codeforces",
+    "Problem_Name": "Radio Stations",
+    "URL": "https://codeforces.com/problemset/problem/1215/F",
+    "Tier": "Tier 4: Insane",
+    "Topic": "2-SAT",
+    "Pedagogical_Recommendation": "2-SAT kết hợp tiền tố mệnh đề để giới hạn tần số của trạm phát thanh trong đoạn liên tục.",
+    "Key_Techniques": "2-SAT Prefix Graphs, Prefix Implications",
+    "Modules": [
+      "4.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1737",
+    "Platform": "CSES",
+    "Problem_Name": "Range Queries and Copies",
+    "URL": "https://cses.fi/problemset/task/1737",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Persistent Tree, Li Chao & Treap",
+    "Pedagogical_Recommendation": "Dạy cài đặt Persistent Segment Tree sao chép mảng phiên bản k trong O(log N).",
+    "Key_Techniques": "Persistent Segment Tree, Node cloning",
+    "Modules": [
+      "4.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "VNOI-kquery",
+    "Platform": "VNOI",
+    "Problem_Name": "K-query",
+    "URL": "https://oj.vnoi.info/problem/kquery",
+    "Tier": "Tier 2: Intermediate",
+    "Topic": "Fenwick Tree",
+    "Pedagogical_Recommendation": "Đếm số phần tử lớn hơn k trong đoạn bằng sắp xếp offline + BIT; persistent segment tree là cách mở rộng, không phải bài kth.",
+    "Key_Techniques": "Offline queries, Fenwick Tree, Coordinate Compression, Persistent Segment Tree (optional)",
+    "Modules": [
+      "2.4",
+      "4.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2073",
+    "Platform": "CSES",
+    "Problem_Name": "Substring Reversals",
+    "URL": "https://cses.fi/problemset/task/2073",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Persistent Tree, Li Chao & Treap",
+    "Pedagogical_Recommendation": "Cây Treap ngầm (Implicit Cartesian Tree) hỗ trợ thao tác Split, Merge và đảo ngược đoạn O(log N).",
+    "Key_Techniques": "Implicit Treap, Lazy Reversal Tag",
+    "Modules": [
+      "4.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1732",
+    "Platform": "CSES",
+    "Problem_Name": "Finding Borders",
+    "URL": "https://cses.fi/problemset/task/1732",
+    "Tier": "Tier 1: Basic",
+    "Topic": "Basic String",
+    "Pedagogical_Recommendation": "Tìm toàn bộ tiền tố đồng thời là hậu tố của xâu bằng KMP pi-array.",
+    "Key_Techniques": "Prefix Function, KMP, Border Chain",
+    "Modules": [
+      "1.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2105",
+    "Platform": "CSES",
+    "Problem_Name": "Distinct Substrings",
+    "URL": "https://cses.fi/problemset/task/2105",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Đếm số xâu con phân biệt bằng Mảng hậu tố (Suffix Array + LCP) hoặc Suffix Automaton.",
+    "Key_Techniques": "Suffix Array, LCP Array, Suffix Automaton",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1520F1",
+    "Platform": "Codeforces",
+    "Problem_Name": "Guess the K-th Zero (Easy version)",
+    "URL": "https://codeforces.com/problemset/problem/1520/F1",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Interactive & Constructive",
+    "Pedagogical_Recommendation": "Bài toán tương tác nhập môn: Chặt nhị phân vị trí số 0 thứ K bằng cách hỏi tổng đoạn [1, mid].",
+    "Key_Techniques": "Interactive Binary Search, stdout flush",
+    "Modules": [
+      "4.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1470D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Strange Housing",
+    "URL": "https://codeforces.com/problemset/problem/1470/D",
+    "Tier": "Tier 4: Insane",
+    "Topic": "Interactive & Constructive",
+    "Pedagogical_Recommendation": "Xây dựng tập độc lập cực đại (Maximal Independent Set) bằng BFS tô màu tham lam.",
+    "Key_Techniques": "Constructive Algorithm, BFS Coloring",
+    "Modules": [
+      "4.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-4A",
+    "Platform": "Codeforces",
+    "Problem_Name": "Watermelon",
+    "URL": "https://codeforces.com/problemset/problem/4/A",
+    "Topic": "C++ & STL",
+    "Pedagogical_Recommendation": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.",
+    "Key_Techniques": "C++ & STL",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-231A",
+    "Platform": "Codeforces",
+    "Problem_Name": "Team",
+    "URL": "https://codeforces.com/problemset/problem/231/A",
+    "Topic": "C++ & STL",
+    "Pedagogical_Recommendation": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.",
+    "Key_Techniques": "C++ & STL",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-158A",
+    "Platform": "Codeforces",
+    "Problem_Name": "Next Round",
+    "URL": "https://codeforces.com/problemset/problem/158/A",
+    "Topic": "C++ & STL",
+    "Pedagogical_Recommendation": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.",
+    "Key_Techniques": "C++ & STL",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1068",
+    "Platform": "CSES",
+    "Problem_Name": "Weird Algorithm",
+    "URL": "https://cses.fi/problemset/task/1068",
+    "Topic": "C++ & STL",
+    "Pedagogical_Recommendation": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.",
+    "Key_Techniques": "C++ & STL",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1083",
+    "Platform": "CSES",
+    "Problem_Name": "Missing Number",
+    "URL": "https://cses.fi/problemset/task/1083",
+    "Topic": "C++ & STL",
+    "Pedagogical_Recommendation": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.",
+    "Key_Techniques": "C++ & STL",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1069",
+    "Platform": "CSES",
+    "Problem_Name": "Repetitions",
+    "URL": "https://cses.fi/problemset/task/1069",
+    "Topic": "C++ & STL",
+    "Pedagogical_Recommendation": "Đọc giới hạn, chọn kiểu số, dùng STL và phân tích thời gian/bộ nhớ.",
+    "Key_Techniques": "C++ & STL",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1662",
+    "Platform": "CSES",
+    "Problem_Name": "Subarray Divisibility",
+    "URL": "https://cses.fi/problemset/task/1662",
+    "Topic": "Prefix Sum & Difference Array",
+    "Pedagogical_Recommendation": "Tổng đoạn 1D/2D, mảng hiệu; phân biệt cập nhật offline và truy vấn online.",
+    "Key_Techniques": "Prefix Sum & Difference Array",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1141",
+    "Platform": "CSES",
+    "Problem_Name": "Playlist",
+    "URL": "https://cses.fi/problemset/task/1141",
+    "Topic": "Two Pointers & Sliding Window",
+    "Pedagogical_Recommendation": "Chứng minh con trỏ đơn điệu; tổng cửa sổ trượt cần điều kiện không âm.",
+    "Key_Techniques": "Two Pointers & Sliding Window",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1085",
+    "Platform": "CSES",
+    "Problem_Name": "Array Division",
+    "URL": "https://cses.fi/problemset/task/1085",
+    "Topic": "Binary Search",
+    "Pedagogical_Recommendation": "Viết hàm kiểm tra đơn điệu, xác định cận và tránh tràn số.",
+    "Key_Techniques": "Binary Search",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1201C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Maximum Median",
+    "URL": "https://codeforces.com/problemset/problem/1201/C",
+    "Topic": "Binary Search",
+    "Pedagogical_Recommendation": "Viết hàm kiểm tra đơn điệu, xác định cận và tránh tràn số.",
+    "Key_Techniques": "Binary Search",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1713",
+    "Platform": "CSES",
+    "Problem_Name": "Counting Divisors",
+    "URL": "https://cses.fi/problemset/task/1713",
+    "Topic": "Number Theory",
+    "Pedagogical_Recommendation": "GCD, sàng nguyên tố, phân tích thừa số và lũy thừa modulo.",
+    "Key_Techniques": "Number Theory",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1712",
+    "Platform": "CSES",
+    "Problem_Name": "Exponentiation II",
+    "URL": "https://cses.fi/problemset/task/1712",
+    "Topic": "Number Theory",
+    "Pedagogical_Recommendation": "GCD, sàng nguyên tố, phân tích thừa số và lũy thừa modulo.",
+    "Key_Techniques": "Number Theory",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1644",
+    "Platform": "CSES",
+    "Problem_Name": "Maximum Subarray Sum II",
+    "URL": "https://cses.fi/problemset/task/1644",
+    "Topic": "Monotonic Stack & Deque",
+    "Pedagogical_Recommendation": "Giải thích mỗi phần tử được thêm/xóa tối đa một lần.",
+    "Key_Techniques": "Monotonic Stack & Deque",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-817D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Imbalanced Array",
+    "URL": "https://codeforces.com/problemset/problem/817/D",
+    "Topic": "Monotonic Stack & Deque",
+    "Pedagogical_Recommendation": "Giải thích mỗi phần tử được thêm/xóa tối đa một lần.",
+    "Key_Techniques": "Monotonic Stack & Deque",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1666",
+    "Platform": "CSES",
+    "Problem_Name": "Building Roads",
+    "URL": "https://cses.fi/problemset/task/1666",
+    "Topic": "Disjoint Set Union",
+    "Pedagogical_Recommendation": "Nén đường, union by size; phân biệt DSU với DSU on tree.",
+    "Key_Techniques": "Disjoint Set Union",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1634",
+    "Platform": "CSES",
+    "Problem_Name": "Minimizing Coins",
+    "URL": "https://cses.fi/problemset/task/1634",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Xác định trạng thái, chuyển trạng thái, điều kiện đầu và truy vết.",
+    "Key_Techniques": "Basic DP",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1638",
+    "Platform": "CSES",
+    "Problem_Name": "Grid Paths I",
+    "URL": "https://cses.fi/problemset/task/1638",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Xác định trạng thái, chuyển trạng thái, điều kiện đầu và truy vết.",
+    "Key_Techniques": "Basic DP",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1639",
+    "Platform": "CSES",
+    "Problem_Name": "Edit Distance",
+    "URL": "https://cses.fi/problemset/task/1639",
+    "Topic": "Basic DP",
+    "Pedagogical_Recommendation": "Xác định trạng thái, chuyển trạng thái, điều kiện đầu và truy vết.",
+    "Key_Techniques": "Basic DP",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1193",
+    "Platform": "CSES",
+    "Problem_Name": "Labyrinth",
+    "URL": "https://cses.fi/problemset/task/1193",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Duyệt đủ thành phần, truy vết đường đi và kiểm tra chu trình trước topo.",
+    "Key_Techniques": "DFS, BFS & DAG",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1668",
+    "Platform": "CSES",
+    "Problem_Name": "Building Teams",
+    "URL": "https://cses.fi/problemset/task/1668",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Duyệt đủ thành phần, truy vết đường đi và kiểm tra chu trình trước topo.",
+    "Key_Techniques": "DFS, BFS & DAG",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1680",
+    "Platform": "CSES",
+    "Problem_Name": "Longest Flight Route",
+    "URL": "https://cses.fi/problemset/task/1680",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Duyệt đủ thành phần, truy vết đường đi và kiểm tra chu trình trước topo.",
+    "Key_Techniques": "DFS, BFS & DAG",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1681",
+    "Platform": "CSES",
+    "Problem_Name": "Game Routes",
+    "URL": "https://cses.fi/problemset/task/1681",
+    "Topic": "DFS, BFS & DAG",
+    "Pedagogical_Recommendation": "Duyệt đủ thành phần, truy vết đường đi và kiểm tra chu trình trước topo.",
+    "Key_Techniques": "DFS, BFS & DAG",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1733",
+    "Platform": "CSES",
+    "Problem_Name": "Finding Periods",
+    "URL": "https://cses.fi/problemset/task/1733",
+    "Topic": "Basic String",
+    "Pedagogical_Recommendation": "Prefix function/KMP, trie; phân biệt tiền tố với mảng tổng tiền tố.",
+    "Key_Techniques": "Basic String",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "MARISA-237",
+    "Platform": "MarisaOJ",
+    "Problem_Name": "Prefix",
+    "URL": "https://marisaoj.com/problem/237",
+    "Topic": "Basic String",
+    "Pedagogical_Recommendation": "Prefix function/KMP, trie; phân biệt tiền tố với mảng tổng tiền tố.",
+    "Key_Techniques": "Trie, Sorting, Prefix",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1687",
+    "Platform": "CSES",
+    "Problem_Name": "Company Queries I",
+    "URL": "https://cses.fi/problemset/task/1687",
+    "Topic": "Binary Lifting & LCA",
+    "Pedagogical_Recommendation": "Tiền xử lý tổ tiên, độ sâu; kiểm tra gốc và bước nhảy vượt cây.",
+    "Key_Techniques": "Binary Lifting & LCA",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.11"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1135",
+    "Platform": "CSES",
+    "Problem_Name": "Distance Queries",
+    "URL": "https://cses.fi/problemset/task/1135",
+    "Topic": "Binary Lifting & LCA",
+    "Pedagogical_Recommendation": "Tiền xử lý tổ tiên, độ sâu; kiểm tra gốc và bước nhảy vượt cây.",
+    "Key_Techniques": "Binary Lifting & LCA",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.11"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1136",
+    "Platform": "CSES",
+    "Problem_Name": "Counting Paths",
+    "URL": "https://cses.fi/problemset/task/1136",
+    "Topic": "Binary Lifting & LCA",
+    "Pedagogical_Recommendation": "Tiền xử lý tổ tiên, độ sâu; kiểm tra gốc và bước nhảy vượt cây.",
+    "Key_Techniques": "Binary Lifting & LCA",
+    "Tier": "Tier 1: Basic",
+    "Modules": [
+      "1.11"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1672",
+    "Platform": "CSES",
+    "Problem_Name": "Shortest Routes II",
+    "URL": "https://cses.fi/problemset/task/1672",
+    "Topic": "Shortest Path & MST",
+    "Pedagogical_Recommendation": "Dijkstra cần trọng số không âm; Kruskal dùng DSU; kiểm tra liên thông.",
+    "Key_Techniques": "Shortest Path & MST",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1683",
+    "Platform": "CSES",
+    "Problem_Name": "Planets and Kingdoms",
+    "URL": "https://cses.fi/problemset/task/1683",
+    "Topic": "SCC, Bridges & Articulation",
+    "Pedagogical_Recommendation": "Low-link, SCC condensation; cạnh cha cần nhận diện bằng ID khi có đa cạnh.",
+    "Key_Techniques": "SCC, Bridges & Articulation",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2076",
+    "Platform": "CSES",
+    "Problem_Name": "Necessary Roads",
+    "URL": "https://cses.fi/problemset/task/2076",
+    "Topic": "SCC, Bridges & Articulation",
+    "Pedagogical_Recommendation": "Low-link, SCC condensation; cạnh cha cần nhận diện bằng ID khi có đa cạnh.",
+    "Key_Techniques": "SCC, Bridges & Articulation",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2077",
+    "Platform": "CSES",
+    "Problem_Name": "Necessary Cities",
+    "URL": "https://cses.fi/problemset/task/2077",
+    "Topic": "SCC, Bridges & Articulation",
+    "Pedagogical_Recommendation": "Low-link, SCC condensation; cạnh cha cần nhận diện bằng ID khi có đa cạnh.",
+    "Key_Techniques": "SCC, Bridges & Articulation",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1143",
+    "Platform": "CSES",
+    "Problem_Name": "Hotel Queries",
+    "URL": "https://cses.fi/problemset/task/1143",
+    "Topic": "Segment Tree & Lazy Propagation",
+    "Pedagogical_Recommendation": "Xác định phép gộp và phần tử trung hòa; thứ tự hợp thành nhãn add/set.",
+    "Key_Techniques": "Segment Tree & Lazy Propagation",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1648",
+    "Platform": "CSES",
+    "Problem_Name": "Dynamic Range Sum Queries",
+    "URL": "https://cses.fi/problemset/task/1648",
+    "Topic": "Fenwick Tree",
+    "Pedagogical_Recommendation": "Point update/prefix query, nén tọa độ, offline sweep và BIT 2D.",
+    "Key_Techniques": "Fenwick Tree",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1144",
+    "Platform": "CSES",
+    "Problem_Name": "Salary Queries",
+    "URL": "https://cses.fi/problemset/task/1144",
+    "Topic": "Fenwick Tree",
+    "Pedagogical_Recommendation": "Point update/prefix query, nén tọa độ, offline sweep và BIT 2D.",
+    "Key_Techniques": "Fenwick Tree",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1739",
+    "Platform": "CSES",
+    "Problem_Name": "Forest Queries II",
+    "URL": "https://cses.fi/problemset/task/1739",
+    "Topic": "Fenwick Tree",
+    "Pedagogical_Recommendation": "Point update/prefix query, nén tọa độ, offline sweep và BIT 2D.",
+    "Key_Techniques": "Fenwick Tree",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1132",
+    "Platform": "CSES",
+    "Problem_Name": "Tree Distances I",
+    "URL": "https://cses.fi/problemset/task/1132",
+    "Topic": "Euler Tour & Rerooting",
+    "Pedagogical_Recommendation": "Cây con thành đoạn; chứng minh phép chuyển khi đổi gốc.",
+    "Key_Techniques": "Euler Tour & Rerooting",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1139",
+    "Platform": "CSES",
+    "Problem_Name": "Distinct Colors",
+    "URL": "https://cses.fi/problemset/task/1139",
+    "Topic": "DSU on Tree",
+    "Pedagogical_Recommendation": "Gộp nhỏ vào lớn; phân biệt sao chép set O(N log²N) với sack O(N log N).",
+    "Key_Techniques": "DSU on Tree",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-570D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Tree Requests",
+    "URL": "https://codeforces.com/problemset/problem/570/D",
+    "Topic": "DSU on Tree",
+    "Pedagogical_Recommendation": "Gộp nhỏ vào lớn; phân biệt sao chép set O(N log²N) với sack O(N log N).",
+    "Key_Techniques": "DSU on Tree",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1079",
+    "Platform": "CSES",
+    "Problem_Name": "Binomial Coefficients",
+    "URL": "https://cses.fi/problemset/task/1079",
+    "Topic": "Combinatorics & Modulo",
+    "Pedagogical_Recommendation": "Nghịch đảo chỉ tồn tại khi gcd(a,m)=1; factorial modulo cần n<m.",
+    "Key_Techniques": "Combinatorics & Modulo",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1716",
+    "Platform": "CSES",
+    "Problem_Name": "Distributing Apples",
+    "URL": "https://cses.fi/problemset/task/1716",
+    "Topic": "Combinatorics & Modulo",
+    "Pedagogical_Recommendation": "Nghịch đảo chỉ tồn tại khi gcd(a,m)=1; factorial modulo cần n<m.",
+    "Key_Techniques": "Combinatorics & Modulo",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1717",
+    "Platform": "CSES",
+    "Problem_Name": "Christmas Party",
+    "URL": "https://cses.fi/problemset/task/1717",
+    "Topic": "Combinatorics & Modulo",
+    "Pedagogical_Recommendation": "Nghịch đảo chỉ tồn tại khi gcd(a,m)=1; factorial modulo cần n<m.",
+    "Key_Techniques": "Combinatorics & Modulo",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-300C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Beautiful Numbers",
+    "URL": "https://codeforces.com/problemset/problem/300/C",
+    "Topic": "Combinatorics & Modulo",
+    "Pedagogical_Recommendation": "Nghịch đảo chỉ tồn tại khi gcd(a,m)=1; factorial modulo cần n<m.",
+    "Key_Techniques": "Combinatorics & Modulo",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1653",
+    "Platform": "CSES",
+    "Problem_Name": "Elevator Rides",
+    "URL": "https://cses.fi/problemset/task/1653",
+    "Topic": "Digit, Range, Bitmask & SOS DP",
+    "Pedagogical_Recommendation": "Giới hạn trạng thái, leading zero, tight; phân biệt bitmask với SOS DP.",
+    "Key_Techniques": "Digit, Range, Bitmask & SOS DP",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1690",
+    "Platform": "CSES",
+    "Problem_Name": "Hamiltonian Flights",
+    "URL": "https://cses.fi/problemset/task/1690",
+    "Topic": "Digit, Range, Bitmask & SOS DP",
+    "Pedagogical_Recommendation": "Giới hạn trạng thái, leading zero, tight; phân biệt bitmask với SOS DP.",
+    "Key_Techniques": "Digit, Range, Bitmask & SOS DP",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2189",
+    "Platform": "CSES",
+    "Problem_Name": "Point Location Test",
+    "URL": "https://cses.fi/problemset/task/2189",
+    "Topic": "Basic Geometry & Sweep Line",
+    "Pedagogical_Recommendation": "Cross product bằng kiểu số đủ rộng, biên giao nhau, sự kiện cùng tọa độ.",
+    "Key_Techniques": "Basic Geometry & Sweep Line",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2190",
+    "Platform": "CSES",
+    "Problem_Name": "Line Segment Intersection",
+    "URL": "https://cses.fi/problemset/task/2190",
+    "Topic": "Basic Geometry & Sweep Line",
+    "Pedagogical_Recommendation": "Cross product bằng kiểu số đủ rộng, biên giao nhau, sự kiện cùng tọa độ.",
+    "Key_Techniques": "Basic Geometry & Sweep Line",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2191",
+    "Platform": "CSES",
+    "Problem_Name": "Polygon Area",
+    "URL": "https://cses.fi/problemset/task/2191",
+    "Topic": "Basic Geometry & Sweep Line",
+    "Pedagogical_Recommendation": "Cross product bằng kiểu số đủ rộng, biên giao nhau, sự kiện cùng tọa độ.",
+    "Key_Techniques": "Basic Geometry & Sweep Line",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2193",
+    "Platform": "CSES",
+    "Problem_Name": "Polygon Lattice Points",
+    "URL": "https://cses.fi/problemset/task/2193",
+    "Topic": "Basic Geometry & Sweep Line",
+    "Pedagogical_Recommendation": "Cross product bằng kiểu số đủ rộng, biên giao nhau, sự kiện cùng tọa độ.",
+    "Key_Techniques": "Basic Geometry & Sweep Line",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1740",
+    "Platform": "CSES",
+    "Problem_Name": "Intersection Points",
+    "URL": "https://cses.fi/problemset/task/1740",
+    "Topic": "Basic Geometry & Sweep Line",
+    "Pedagogical_Recommendation": "Cross product bằng kiểu số đủ rộng, biên giao nhau, sự kiện cùng tọa độ.",
+    "Key_Techniques": "Basic Geometry & Sweep Line",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1628",
+    "Platform": "CSES",
+    "Problem_Name": "Meet in the Middle",
+    "URL": "https://cses.fi/problemset/task/1628",
+    "Topic": "Meet in the Middle",
+    "Pedagogical_Recommendation": "Sinh hai nửa, giữ số lần xuất hiện khi đếm và chọn cách kết hợp.",
+    "Key_Techniques": "Meet in the Middle",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1623",
+    "Platform": "CSES",
+    "Problem_Name": "Apple Division",
+    "URL": "https://cses.fi/problemset/task/1623",
+    "Topic": "Meet in the Middle",
+    "Pedagogical_Recommendation": "Sinh hai nửa, giữ số lần xuất hiện khi đếm và chọn cách kết hợp.",
+    "Key_Techniques": "Meet in the Middle",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-888E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Maximum Subsequence",
+    "URL": "https://codeforces.com/problemset/problem/888/E",
+    "Topic": "Meet in the Middle",
+    "Pedagogical_Recommendation": "Sinh hai nửa, giữ số lần xuất hiện khi đếm và chọn cách kết hợp.",
+    "Key_Techniques": "Meet in the Middle",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1006F",
+    "Platform": "Codeforces",
+    "Problem_Name": "Xor-Paths",
+    "URL": "https://codeforces.com/problemset/problem/1006/F",
+    "Topic": "Meet in the Middle",
+    "Pedagogical_Recommendation": "Sinh hai nửa, giữ số lần xuất hiện khi đếm và chọn cách kết hợp.",
+    "Key_Techniques": "Meet in the Middle",
+    "Tier": "Tier 2: Intermediate",
+    "Modules": [
+      "2.10"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1734",
+    "Platform": "CSES",
+    "Problem_Name": "Distinct Values Queries",
+    "URL": "https://cses.fi/problemset/task/1734",
+    "Topic": "Mo & Sqrt Decomposition",
+    "Pedagogical_Recommendation": "Truy vấn offline, add/remove đảo được; đối chiếu với lời giải BIT offline.",
+    "Key_Techniques": "Mo & Sqrt Decomposition",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-220B",
+    "Platform": "Codeforces",
+    "Problem_Name": "Little Elephant and Array",
+    "URL": "https://codeforces.com/problemset/problem/220/B",
+    "Topic": "Mo & Sqrt Decomposition",
+    "Pedagogical_Recommendation": "Truy vấn offline, add/remove đảo được; đối chiếu với lời giải BIT offline.",
+    "Key_Techniques": "Mo & Sqrt Decomposition",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-321C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Ciel the Commander",
+    "URL": "https://codeforces.com/problemset/problem/321/C",
+    "Topic": "HLD & Centroid Decomposition",
+    "Pedagogical_Recommendation": "HLD tách đường đi; centroid chia theo kích thước, tránh đếm trùng cặp.",
+    "Key_Techniques": "HLD & Centroid Decomposition",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2081",
+    "Platform": "CSES",
+    "Problem_Name": "Fixed-Length Paths II",
+    "URL": "https://cses.fi/problemset/task/2081",
+    "Topic": "HLD & Centroid Decomposition",
+    "Pedagogical_Recommendation": "HLD tách đường đi; centroid chia theo kích thước, tránh đếm trùng cặp.",
+    "Key_Techniques": "HLD & Centroid Decomposition",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2086",
+    "Platform": "CSES",
+    "Problem_Name": "Subarray Squares",
+    "URL": "https://cses.fi/problemset/task/2086",
+    "Topic": "DP Optimization",
+    "Pedagogical_Recommendation": "Chứng minh opt đơn điệu trước D&C; Knuth có điều kiện riêng; deque cần cửa sổ hợp lệ.",
+    "Key_Techniques": "DP Optimization",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-868F",
+    "Platform": "Codeforces",
+    "Problem_Name": "Yet Another Minimization Problem",
+    "URL": "https://codeforces.com/problemset/problem/868/F",
+    "Topic": "DP Optimization",
+    "Pedagogical_Recommendation": "Chứng minh opt đơn điệu trước D&C; Knuth có điều kiện riêng; deque cần cửa sổ hợp lệ.",
+    "Key_Techniques": "DP Optimization",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2087",
+    "Platform": "CSES",
+    "Problem_Name": "Houses and Schools",
+    "URL": "https://cses.fi/problemset/task/2087",
+    "Topic": "DP Optimization",
+    "Pedagogical_Recommendation": "Chứng minh opt đơn điệu trước D&C; Knuth có điều kiện riêng; deque cần cửa sổ hợp lệ.",
+    "Key_Techniques": "DP Optimization",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2088",
+    "Platform": "CSES",
+    "Problem_Name": "Knuth Division",
+    "URL": "https://cses.fi/problemset/task/2088",
+    "Topic": "DP Optimization",
+    "Pedagogical_Recommendation": "Chứng minh opt đơn điệu trước D&C; Knuth có điều kiện riêng; deque cần cửa sổ hợp lệ.",
+    "Key_Techniques": "DP Optimization",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.3"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2129",
+    "Platform": "CSES",
+    "Problem_Name": "Task Assignment",
+    "URL": "https://cses.fi/problemset/task/2129",
+    "Topic": "Bipartite Matching",
+    "Pedagogical_Recommendation": "Đường tăng, Hopcroft–Karp, König; matching có trọng số dùng Hungarian/flow.",
+    "Key_Techniques": "Bipartite Matching",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.4",
+      "4.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-487E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Tourists",
+    "URL": "https://codeforces.com/problemset/problem/487/E",
+    "Topic": "Block-Cut Tree",
+    "Pedagogical_Recommendation": "Thành phần song liên thông đỉnh và quan hệ với đỉnh khớp; cần low-link và HLD.",
+    "Key_Techniques": "Block-Cut Tree",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-962F",
+    "Platform": "Codeforces",
+    "Problem_Name": "Simple Cycles Edges",
+    "URL": "https://codeforces.com/problemset/problem/962/F",
+    "Topic": "Block-Cut Tree",
+    "Pedagogical_Recommendation": "Thành phần song liên thông đỉnh và quan hệ với đỉnh khớp; cần low-link và HLD.",
+    "Key_Techniques": "Block-Cut Tree",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1723",
+    "Platform": "CSES",
+    "Problem_Name": "Graph Paths I",
+    "URL": "https://cses.fi/problemset/task/1723",
+    "Topic": "Matrix, Möbius & Expectation",
+    "Pedagogical_Recommendation": "Lũy thừa ma trận, đảo Möbius; kỳ vọng tuyến tính không cần độc lập.",
+    "Key_Techniques": "Matrix, Möbius & Expectation",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1725",
+    "Platform": "CSES",
+    "Problem_Name": "Dice Probability",
+    "URL": "https://cses.fi/problemset/task/1725",
+    "Topic": "Matrix, Möbius & Expectation",
+    "Pedagogical_Recommendation": "Lũy thừa ma trận, đảo Möbius; kỳ vọng tuyến tính không cần độc lập.",
+    "Key_Techniques": "Matrix, Möbius & Expectation",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1726",
+    "Platform": "CSES",
+    "Problem_Name": "Moving Robots",
+    "URL": "https://cses.fi/problemset/task/1726",
+    "Topic": "Matrix, Möbius & Expectation",
+    "Pedagogical_Recommendation": "Lũy thừa ma trận, đảo Möbius; kỳ vọng tuyến tính không cần độc lập.",
+    "Key_Techniques": "Matrix, Möbius & Expectation",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1265E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Beautiful Mirrors",
+    "URL": "https://codeforces.com/problemset/problem/1265/E",
+    "Topic": "Matrix, Möbius & Expectation",
+    "Pedagogical_Recommendation": "Lũy thừa ma trận, đảo Möbius; kỳ vọng tuyến tính không cần độc lập.",
+    "Key_Techniques": "Matrix, Möbius & Expectation",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2194",
+    "Platform": "CSES",
+    "Problem_Name": "Minimum Euclidean Distance",
+    "URL": "https://cses.fi/problemset/task/2194",
+    "Topic": "Convex Hull",
+    "Pedagogical_Recommendation": "Monotone chain, điểm thẳng hàng, tích có hướng; bài khoảng cách gần nhất là nhánh mở rộng.",
+    "Key_Techniques": "Convex Hull",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-166B",
+    "Platform": "Codeforces",
+    "Problem_Name": "Polygons",
+    "URL": "https://codeforces.com/problemset/problem/166/B",
+    "Topic": "Convex Hull",
+    "Pedagogical_Recommendation": "Monotone chain, điểm thẳng hàng, tích có hướng; bài khoảng cách gần nhất là nhánh mở rộng.",
+    "Key_Techniques": "Convex Hull",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1099",
+    "Platform": "CSES",
+    "Problem_Name": "Stair Game",
+    "URL": "https://cses.fi/problemset/task/1099",
+    "Topic": "Game Theory",
+    "Pedagogical_Recommendation": "Nim-sum, trạng thái thắng/thua, mex; kiểm tra luật misère riêng.",
+    "Key_Techniques": "Game Theory",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2207",
+    "Platform": "CSES",
+    "Problem_Name": "Grundy's Game",
+    "URL": "https://cses.fi/problemset/task/2207",
+    "Topic": "Game Theory",
+    "Pedagogical_Recommendation": "Nim-sum, trạng thái thắng/thua, mex; kiểm tra luật misère riêng.",
+    "Key_Techniques": "Game Theory",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-15C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Industrial Nim",
+    "URL": "https://codeforces.com/problemset/problem/15/C",
+    "Topic": "Game Theory",
+    "Pedagogical_Recommendation": "Nim-sum, trạng thái thắng/thua, mex; kiểm tra luật misère riêng.",
+    "Key_Techniques": "Game Theory",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.8"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "OJUZ-POI11-met",
+    "Platform": "OJ.UZ",
+    "Problem_Name": "Meteors",
+    "URL": "https://oj.uz/problem/view/POI11_met",
+    "Topic": "Parallel Binary Search & Ternary Search",
+    "Pedagogical_Recommendation": "PBS cần mốc thời gian đơn điệu; tam phân cần hàm đơn đỉnh.",
+    "Key_Techniques": "Parallel Binary Search & Ternary Search",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-780B",
+    "Platform": "Codeforces",
+    "Problem_Name": "The Meeting Place Cannot Be Changed",
+    "URL": "https://codeforces.com/problemset/problem/780/B",
+    "Topic": "Parallel Binary Search & Ternary Search",
+    "Pedagogical_Recommendation": "PBS cần mốc thời gian đơn điệu; tam phân cần hàm đơn đỉnh.",
+    "Key_Techniques": "Parallel Binary Search & Ternary Search",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-439D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Devu and his Brother",
+    "URL": "https://codeforces.com/problemset/problem/439/D",
+    "Topic": "Parallel Binary Search & Ternary Search",
+    "Pedagogical_Recommendation": "PBS cần mốc thời gian đơn điệu; tam phân cần hàm đơn đỉnh.",
+    "Key_Techniques": "Parallel Binary Search & Ternary Search",
+    "Tier": "Tier 3: Hard",
+    "Modules": [
+      "3.9"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2085",
+    "Platform": "CSES",
+    "Problem_Name": "Monster Game II",
+    "URL": "https://cses.fi/problemset/task/2085",
+    "Topic": "CHT & Aliens Trick",
+    "Pedagogical_Recommendation": "Phân biệt CHT có thứ tự và Li Chao; WQS cần chứng minh và quy tắc hòa.",
+    "Key_Techniques": "CHT & Aliens Trick",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.1",
+      "4.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-319C",
+    "Platform": "Codeforces",
+    "Problem_Name": "Kalila and Dimna in the Logging Industry",
+    "URL": "https://codeforces.com/problemset/problem/319/C",
+    "Topic": "CHT & Aliens Trick",
+    "Pedagogical_Recommendation": "Phân biệt CHT có thứ tự và Li Chao; WQS cần chứng minh và quy tắc hòa.",
+    "Key_Techniques": "CHT & Aliens Trick",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.1"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1711",
+    "Platform": "CSES",
+    "Problem_Name": "Distinct Routes",
+    "URL": "https://cses.fi/problemset/task/1711",
+    "Topic": "Flow, Min-Cut & MCMF",
+    "Pedagogical_Recommendation": "Mạng dư, cạnh ngược, mô hình min-cut; MCMF cần xử lý chi phí và thế đỉnh.",
+    "Key_Techniques": "Flow, Min-Cut & MCMF",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2130",
+    "Platform": "CSES",
+    "Problem_Name": "Distinct Routes II",
+    "URL": "https://cses.fi/problemset/task/2130",
+    "Topic": "Flow, Min-Cut & MCMF",
+    "Pedagogical_Recommendation": "Mạng dư, cạnh ngược, mô hình min-cut; MCMF cần xử lý chi phí và thế đỉnh.",
+    "Key_Techniques": "Flow, Min-Cut & MCMF",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.2"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1033D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Divisors",
+    "URL": "https://codeforces.com/problemset/problem/1033/D",
+    "Topic": "Miller–Rabin, Pollard–Rho & CRT",
+    "Pedagogical_Recommendation": "Tránh tràn nhân modulo; base Miller–Rabin phải đúng miền 64-bit; CRT cần điều kiện tương thích.",
+    "Key_Techniques": "Miller–Rabin, Pollard–Rho & CRT",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-3396",
+    "Platform": "CSES",
+    "Problem_Name": "Next Prime",
+    "URL": "https://cses.fi/problemset/task/3396",
+    "Topic": "Miller–Rabin, Pollard–Rho & CRT",
+    "Pedagogical_Recommendation": "Tránh tràn nhân modulo; base Miller–Rabin phải đúng miền 64-bit; CRT cần điều kiện tương thích.",
+    "Key_Techniques": "Miller–Rabin, Pollard–Rho & CRT",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.4"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2072",
+    "Platform": "CSES",
+    "Problem_Name": "Cut and Paste",
+    "URL": "https://cses.fi/problemset/task/2072",
+    "Topic": "Persistent Tree, Li Chao & Treap",
+    "Pedagogical_Recommendation": "Path copying, split/merge, lazy reversal; persistent đếm >k khác truy vấn kth.",
+    "Key_Techniques": "Persistent Tree, Li Chao & Treap",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.5"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1137F",
+    "Platform": "Codeforces",
+    "Problem_Name": "Matches Are Not a Child's Play ",
+    "URL": "https://codeforces.com/problemset/problem/1137/F",
+    "Topic": "Dynamic Trees",
+    "Pedagogical_Recommendation": "Link/cut/evert và lazy reverse trong splay; luyện sau HLD, DSU và treap.",
+    "Key_Techniques": "Dynamic Trees",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-117E",
+    "Platform": "Codeforces",
+    "Problem_Name": "Tree or not Tree",
+    "URL": "https://codeforces.com/problemset/problem/117/E",
+    "Topic": "Dynamic Trees",
+    "Pedagogical_Recommendation": "Link/cut/evert và lazy reverse trong splay; luyện sau HLD, DSU và treap.",
+    "Key_Techniques": "Dynamic Trees",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.6"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-1731",
+    "Platform": "CSES",
+    "Problem_Name": "Word Combinations",
+    "URL": "https://cses.fi/problemset/task/1731",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Dùng trie và DP để đếm cách tách chuỗi thành từ trong từ điển; làm bước đệm trước Aho–Corasick.",
+    "Key_Techniques": "Trie, Dynamic Programming; Aho-Corasick extension",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2102",
+    "Platform": "CSES",
+    "Problem_Name": "Finding Patterns",
+    "URL": "https://cses.fi/problemset/task/2102",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Trie DP, Aho–Corasick, suffix array/LCP và suffix automaton; chọn theo yêu cầu.",
+    "Key_Techniques": "Advanced String",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2103",
+    "Platform": "CSES",
+    "Problem_Name": "Counting Patterns",
+    "URL": "https://cses.fi/problemset/task/2103",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Trie DP, Aho–Corasick, suffix array/LCP và suffix automaton; chọn theo yêu cầu.",
+    "Key_Techniques": "Advanced String",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2104",
+    "Platform": "CSES",
+    "Problem_Name": "Pattern Positions",
+    "URL": "https://cses.fi/problemset/task/2104",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Trie DP, Aho–Corasick, suffix array/LCP và suffix automaton; chọn theo yêu cầu.",
+    "Key_Techniques": "Advanced String",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2108",
+    "Platform": "CSES",
+    "Problem_Name": "Substring Order I",
+    "URL": "https://cses.fi/problemset/task/2108",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Trie DP, Aho–Corasick, suffix array/LCP và suffix automaton; chọn theo yêu cầu.",
+    "Key_Techniques": "Advanced String",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CSES-2109",
+    "Platform": "CSES",
+    "Problem_Name": "Substring Order II",
+    "URL": "https://cses.fi/problemset/task/2109",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Trie DP, Aho–Corasick, suffix array/LCP và suffix automaton; chọn theo yêu cầu.",
+    "Key_Techniques": "Advanced String",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "MARISA-639",
+    "Platform": "MarisaOJ",
+    "Problem_Name": "Gene bank",
+    "URL": "https://marisaoj.com/problem/639",
+    "Topic": "Advanced String",
+    "Pedagogical_Recommendation": "Trie DP, Aho–Corasick, suffix array/LCP và suffix automaton; chọn theo yêu cầu.",
+    "Key_Techniques": "Trie, Offline Queries, Prefix/Suffix Matching",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.7"
+    ],
+    "Difficulty_Rating": null
+  },
+  {
+    "ID": "CF-1355D",
+    "Platform": "Codeforces",
+    "Problem_Name": "Game With Array",
+    "URL": "https://codeforces.com/problemset/problem/1355/D",
+    "Topic": "Interactive & Constructive",
+    "Pedagogical_Recommendation": "Giao thức hỏi/đáp, flush, giới hạn truy vấn; chứng minh cấu hình trước khi code.",
+    "Key_Techniques": "Interactive & Constructive",
+    "Tier": "Tier 4: Insane",
+    "Modules": [
+      "4.8"
+    ],
+    "Difficulty_Rating": null
+  }
+]

@@ -1,0 +1,778 @@
+{
+  "spreadsheet_id": "1YFx9kPEHf_OJk3snWNTh-OHWhbZpWEXorI7rlCzEm_o",
+  "prepared": "2026-10-26T02:25:51.815179+00:00",
+  "hide_tabs": [],
+  "merges": {
+    "DP - Greedy": {
+      "sheet_id": 1883396463,
+      "row_count": 160,
+      "groups": [
+        {
+          "keep_row": 2,
+          "drop_rows": [
+            36
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "DP nhập môn",
+            "",
+            "2.4. Làm quen đồ thị và quy hoạch động — DP nhập môn",
+            "Phần 2",
+            "",
+            "1.0",
+            "Danh sách Thuật toán!A89: true",
+            "Danh sách Thuật toán!C89: Dãy con tăng dài nhất (bản khó) - VNOJ\nAtcoder Educational DP Contest F - LCS - VNOJ\nAtcoder Educational DP Contest D - Knapsack 1 - VNOJ\nDanh sách Thuật toán!D89: 1\nDanh sách Thuật toán!E89: Quy hoạch động cơ bản (Phần 1)\nQuy hoạch động cơ bản (Phần 2)",
+            "Danh sách Thuật toán!C89: Dãy con tăng dài nhất (bản khó) - VNOJ\nAtcoder Educational DP Contest F - LCS - VNOJ\nAtcoder Educational DP Contest D - Knapsack 1 - VNOJ\nhttps://oj.vnoi.info/problem/lis\nDanh sách Thuật toán!C89: Dãy con tăng dài nhất (bản khó) - VNOJ\nAtcoder Educational DP Contest F - LCS - VNOJ\nAtcoder Educational DP Contest D - Knapsack 1 - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_f\nDanh sách Thuật toán!C89: Dãy con tăng dài nhất (bản khó) - VNOJ\nAtcoder Educational DP Contest F - LCS - VNOJ\nAtcoder Educational DP Contest D - Knapsack 1 - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_d\nDanh sách Thuật toán!E89: Quy hoạch động cơ bản (Phần 1)\nQuy hoạch động cơ bản (Phần 2)\nhttps://vnoi.info/wiki/algo/dp/basic-dynamic-programming-1.md\nDanh sách Thuật toán!E89: Quy hoạch động cơ bản (Phần 1)\nQuy hoạch động cơ bản (Phần 2)\nhttps://vnoi.info/wiki/algo/dp/basic-dynamic-programming-2.md",
+            "trạng thái, chuyển trạng thái, khởi tạo; Fibonacci, bước cầu thang, đường đi trên lưới.",
+            "CP_Knowledge_Roadmap.md:108\nGoogle Sheet hiện có\nDanh sách Thuật toán!B89",
+            "",
+            "",
+            "4055b0442ee4d6e8"
+          ],
+          "names": [
+            "DP nhập môn",
+            "QHĐ cơ bản"
+          ]
+        },
+        {
+          "keep_row": 5,
+          "drop_rows": [
+            39
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "DP trên cây cơ bản",
+            "",
+            "3.3. Quy hoạch động, chuỗi và toán — DP trên cây cơ bản",
+            "Phần 3",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A92: true",
+            "Danh sách Thuật toán!C92: Atcoder Educational DP Contest P - Independent Set - VNOJ\nDanh sách Thuật toán!D92: 2",
+            "Danh sách Thuật toán!C92: Atcoder Educational DP Contest P - Independent Set - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_p",
+            "gộp đáp án các cây con.",
+            "CP_Knowledge_Roadmap.md:145\nGoogle Sheet hiện có\nDanh sách Thuật toán!B92",
+            "Graph - Tree",
+            "",
+            "c91a455379d7607c"
+          ],
+          "names": [
+            "DP trên cây cơ bản",
+            "QHĐ trên cây"
+          ]
+        },
+        {
+          "keep_row": 9,
+          "drop_rows": [
+            40
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Topo sort, DP trên DAG",
+            "",
+            "3.2. Đồ thị và cây — Topo sort, DP trên DAG",
+            "Phần 3",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A93: true",
+            "Danh sách Thuật toán!C93: Atcoder Educational DP Contest G - Longest Path - VNOJ\nDanh sách Thuật toán!D93: 2",
+            "Danh sách Thuật toán!C93: Atcoder Educational DP Contest G - Longest Path - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_g",
+            "xử lý công việc phụ thuộc và đếm/tối ưu đường đi.",
+            "CP_Knowledge_Roadmap.md:127\nGoogle Sheet hiện có\nDanh sách Thuật toán!B93",
+            "Graph - Tree",
+            "",
+            "831794861b8c9e73"
+          ],
+          "names": [
+            "Topo sort, DP trên DAG",
+            "QHĐ trên DAG"
+          ]
+        },
+        {
+          "keep_row": 10,
+          "drop_rows": [
+            25,
+            33
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Bitmask DP và SOS DP",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Bitmask DP và SOS DP",
+            "Phần 4",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A95: true\nDanh sách Thuật toán!A90: true",
+            "Danh sách Thuật toán!C95: Problem - 165E - Codeforces\nDanh sách Thuật toán!D95: 2\nDanh sách Thuật toán!C90: Atcoder Educational DP Contest O - Matching - VNOJ\nDanh sách Thuật toán!D90: 2",
+            "Danh sách Thuật toán!C95: Problem - 165E - Codeforces\nhttps://codeforces.com/problemset/problem/165/E\nDanh sách Thuật toán!C90: Atcoder Educational DP Contest O - Matching - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_o",
+            "trạng thái tập con, tổng trên các tập con.",
+            "CP_Knowledge_Roadmap.md:199\nGoogle Sheet hiện có\nDanh sách Thuật toán!B95\nGoogle Sheet hiện có\nDanh sách Thuật toán!B90",
+            "",
+            "",
+            "3e48074beb7af72d"
+          ],
+          "names": [
+            "Bitmask DP và SOS DP",
+            "DP SOS",
+            "QHĐ bitmask"
+          ]
+        },
+        {
+          "keep_row": 11,
+          "drop_rows": [
+            29,
+            32
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Convex Hull Trick, Li Chao Tree",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Convex Hull Trick, Li Chao Tree",
+            "Phần 4",
+            "",
+            "3.0",
+            "Topic Chưa kĩ\nDanh sách Thuật toán!A96: true",
+            "Danh sách Thuật toán!C96: Atcoder Educational DP Contest Z - Frog 3 - VNOJ\nDanh sách Thuật toán!D96: 3\nDanh sách Thuật toán!E96: Convex Hull Trick",
+            "Danh sách Thuật toán!C96: Atcoder Educational DP Contest Z - Frog 3 - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_z\nDanh sách Thuật toán!E96: Convex Hull Trick\nhttps://vnoi.info/wiki/translate/wcipeg/Convex-Hull-Trick.md",
+            "tối ưu DP có dạng truy vấn các đường thẳng.",
+            "CP_Knowledge_Roadmap.md:204\nGoogle Sheet hiện có\nNote!B8\nGoogle Sheet hiện có\nDanh sách Thuật toán!B96",
+            "Geometry | Graph - Tree",
+            "",
+            "9deab1cc25cd179a"
+          ],
+          "names": [
+            "Convex Hull Trick, Li Chao Tree",
+            "LichaoTree",
+            "QHĐ bao lồi"
+          ]
+        },
+        {
+          "keep_row": 12,
+          "drop_rows": [
+            35
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Digit DP",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Digit DP",
+            "Phần 4",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A91: true",
+            "Danh sách Thuật toán!C91: Atcoder Educational DP Contest S - Digit Sum - VNOJ\nDanh sách Thuật toán!D91: 2",
+            "Danh sách Thuật toán!C91: Atcoder Educational DP Contest S - Digit Sum - VNOJ\nhttps://oj.vnoi.info/problem/atcoder_dp_s",
+            "đếm số thỏa điều kiện trong một khoảng.",
+            "CP_Knowledge_Roadmap.md:198\nGoogle Sheet hiện có\nDanh sách Thuật toán!B91",
+            "",
+            "",
+            "45489a5dabcd432f"
+          ],
+          "names": [
+            "Digit DP",
+            "QHĐ chữ số"
+          ]
+        },
+        {
+          "keep_row": 13,
+          "drop_rows": [
+            34
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Divide-and-conquer optimization",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Divide-and-conquer optimization",
+            "Phần 4",
+            "",
+            "3.0",
+            "Danh sách Thuật toán!A98: false\nDanh sách Thuật toán!A99: false",
+            "Danh sách Thuật toán!C98: CSES - Subarray Squares\nDanh sách Thuật toán!D98: 3\nDanh sách Thuật toán!E98: Một số kĩ thuật tối ưu hóa quy hoạch động: Chia để trị\nDanh sách Thuật toán!C99: VOI 18 Bài 6 - Dãy xấp xỉ tăng - VNOJ\nDanh sách Thuật toán!D99: 3\nDanh sách Thuật toán!E99: Một số kĩ thuật tối ưu quy hoạch động: Slope trick",
+            "Danh sách Thuật toán!C98: CSES - Subarray Squares\nhttps://cses.fi/problemset/task/2086\nDanh sách Thuật toán!E98: Một số kĩ thuật tối ưu hóa quy hoạch động: Chia để trị\nhttps://vnoi.info/wiki/algo/dp/Mot-so-ky-thuat-toi-uu-hoa-thuat-toan-Quy-Hoach-Dong.md#2-chia-%C4%91%E1%BB%83-tr%E1%BB%8B\nDanh sách Thuật toán!C99: VOI 18 Bài 6 - Dãy xấp xỉ tăng - VNOJ\nhttps://oj.vnoi.info/problem/voi18_sequence\nDanh sách Thuật toán!E99: Một số kĩ thuật tối ưu quy hoạch động: Slope trick\nhttps://vnoi.info/wiki/algo/dp/Mot-so-ky-thuat-toi-uu-hoa-thuat-toan-Quy-Hoach-Dong.md#5-qu%E1%BA%A3n-l%C3%AD-%C4%91%E1%BB%93-th%E1%BB%8B-h%C3%A0m-quy-ho%E1%BA%A1ch-%C4%91%E1%BB%99ng-slope-trick",
+            "tối ưu DP khi vị trí chuyển tốt nhất đơn điệu.\nTên khác ghi ở nguồn: Slope Trick",
+            "CP_Knowledge_Roadmap.md:203\nGoogle Sheet hiện có\nDanh sách Thuật toán!B98\nDanh sách Thuật toán!B99",
+            "",
+            "",
+            "497a40474abc698b"
+          ],
+          "names": [
+            "Divide-and-conquer optimization",
+            "QHĐ chia để trị"
+          ]
+        },
+        {
+          "keep_row": 18,
+          "drop_rows": [
+            23
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Aliens trick / WQS",
+            "",
+            "5.2. DP và offline chuyên sâu — Aliens trick / WQS",
+            "Phần 5",
+            "",
+            "3.0",
+            "Topic Chưa kĩ\nDanh sách Thuật toán!A100: false",
+            "Danh sách Thuật toán!C100: Problem - 1197C - Codeforces\nDanh sách Thuật toán!D100: 3",
+            "Danh sách Thuật toán!C100: Problem - 1197C - Codeforces\nhttps://codeforces.com/problemset/problem/1197/C",
+            "thêm chi phí phạt để kiểm soát số nhóm hoặc số lựa chọn.",
+            "CP_Knowledge_Roadmap.md:237\nGoogle Sheet hiện có\nNote!B9\nGoogle Sheet hiện có\nDanh sách Thuật toán!B100",
+            "",
+            "",
+            "ddc619ce21dd78d1"
+          ],
+          "names": [
+            "Aliens trick / WQS",
+            "Alien Trick"
+          ]
+        },
+        {
+          "keep_row": 19,
+          "drop_rows": [
+            37
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Knuth optimization",
+            "",
+            "5.2. DP và offline chuyên sâu — Knuth optimization",
+            "Phần 5",
+            "",
+            "3.0",
+            "Danh sách Thuật toán!A97: false",
+            "Danh sách Thuật toán!C97: CSES - Knuth Division\nDanh sách Thuật toán!D97: 3",
+            "Danh sách Thuật toán!C97: CSES - Knuth Division\nhttps://cses.fi/problemset/task/2088",
+            "tăng tốc một số DP đoạn có điều kiện phù hợp.",
+            "CP_Knowledge_Roadmap.md:236\nGoogle Sheet hiện có\nDanh sách Thuật toán!B97",
+            "",
+            "",
+            "e888d101676d7dd0"
+          ],
+          "names": [
+            "Knuth optimization",
+            "QHĐ Knuth"
+          ]
+        }
+      ]
+    },
+    "Data Structure": {
+      "sheet_id": 1883396464,
+      "row_count": 212,
+      "groups": [
+        {
+          "keep_row": 18,
+          "drop_rows": [
+            57
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Sparse Table / RMQ",
+            "",
+            "3.1. Mảng và cấu trúc truy vấn — Sparse Table / RMQ",
+            "Phần 3",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A48: false",
+            "Danh sách Thuật toán!C48: Static RMQ - Yosupo Library Checker\nDanh sách Thuật toán!D48: 2\nDanh sách Thuật toán!E48: Sparse Table",
+            "Danh sách Thuật toán!C48: Static RMQ - Yosupo Library Checker\nhttps://judge.yosupo.jp/problem/staticrmq\nDanh sách Thuật toán!E48: Sparse Table\nhttps://vnoi.info/wiki/algo/data-structures/rmq.md",
+            "hỏi min/max/gcd trên mảng tĩnh.",
+            "CP_Knowledge_Roadmap.md:122\nGoogle Sheet hiện có\nDanh sách Thuật toán!B48",
+            "",
+            "",
+            "c3dca29143aeaf4a"
+          ],
+          "names": [
+            "Sparse Table / RMQ",
+            "Sparse Table"
+          ]
+        },
+        {
+          "keep_row": 51,
+          "drop_rows": [
+            52
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Chia căn",
+            "",
+            "Chia căn",
+            "",
+            "",
+            "2.0",
+            "Topic Chưa kĩ\nDanh sách Thuật toán!A115: true",
+            "Danh sách Thuật toán!C115: D-query - VNOJ\nDanh sách Thuật toán!D115: 2\nDanh sách Thuật toán!E115: Chia căn và ứng dụng (phần 1)\nChia căn và ứng dụng (phần 2)",
+            "Danh sách Thuật toán!C115: D-query - VNOJ\nhttps://oj.vnoi.info/problem/dquery\nDanh sách Thuật toán!E115: Chia căn và ứng dụng (phần 1)\nChia căn và ứng dụng (phần 2) \nhttps://vnoi.info/wiki/algo/data-structures/sqrt-decomposition.md\nDanh sách Thuật toán!E115: Chia căn và ứng dụng (phần 1)\nChia căn và ứng dụng (phần 2) \nhttps://vnoi.info/wiki/algo/data-structures/mo-algorithm.md",
+            "",
+            "Google Sheet hiện có\nNote!B11\nGoogle Sheet hiện có\nDanh sách Thuật toán!B115",
+            "",
+            "",
+            "ebc2490e7587aee4"
+          ],
+          "names": [
+            "Chia căn",
+            "Chia căn (sqrt decomposition)"
+          ]
+        }
+      ]
+    },
+    "Graph - Tree": {
+      "sheet_id": 1883396465,
+      "row_count": 209,
+      "groups": [
+        {
+          "keep_row": 4,
+          "drop_rows": [
+            48
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "DFS, BFS, flood fill",
+            "",
+            "2.4. Làm quen đồ thị và quy hoạch động — DFS, BFS, flood fill",
+            "Phần 2",
+            "",
+            "1.0",
+            "Danh sách Thuật toán!A5: false",
+            "Danh sách Thuật toán!C5: CSES - Message Route\nDanh sách Thuật toán!D5: 1\nDanh sách Thuật toán!E5: Breadth-first search",
+            "Danh sách Thuật toán!C5: CSES - Message Route\nhttps://cses.fi/problemset/task/1667/\nDanh sách Thuật toán!E5: Breadth-first search\nhttps://vnoi.info/wiki/algo/graph-theory/breadth-first-search.md",
+            "duyệt đồ thị, đếm thành phần liên thông, loang trên lưới.",
+            "CP_Knowledge_Roadmap.md:104\nGoogle Sheet hiện có\nDanh sách Thuật toán!B5",
+            "",
+            "",
+            "05c1c0df9dfc993a"
+          ],
+          "names": [
+            "DFS, BFS, flood fill",
+            "DFS/BFS"
+          ]
+        },
+        {
+          "keep_row": 8,
+          "drop_rows": [
+            53
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Binary lifting và LCA",
+            "",
+            "3.2. Đồ thị và cây — Binary lifting và LCA",
+            "Phần 3",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A69: false",
+            "Danh sách Thuật toán!C69: Dạo chơi đồng cỏ - VNOJ\nDanh sách Thuật toán!D69: 2\nDanh sách Thuật toán!E69: Lowest Common Ancestor",
+            "Danh sách Thuật toán!C69: Dạo chơi đồng cỏ - VNOJ\nhttps://oj.vnoi.info/problem/pwalk\nDanh sách Thuật toán!E69: Lowest Common Ancestor\nhttps://vnoi.info/wiki/algo/data-structures/lca-binlift.md",
+            "tìm tổ tiên, tổ tiên chung gần nhất và khoảng cách trên cây.",
+            "CP_Knowledge_Roadmap.md:137\nGoogle Sheet hiện có\nDanh sách Thuật toán!B69",
+            "",
+            "",
+            "e6ad67864d30481a"
+          ],
+          "names": [
+            "Binary lifting và LCA",
+            "LCA"
+          ]
+        },
+        {
+          "keep_row": 11,
+          "drop_rows": [
+            50
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Euler tour trên cây",
+            "",
+            "3.2. Đồ thị và cây — Euler tour trên cây",
+            "Phần 3",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A72: false",
+            "Danh sách Thuật toán!C72: VO 15 Bài 1 - Cây - VNOJ\nDanh sách Thuật toán!D72: 2\nDanh sách Thuật toán!E72: Đường đi Euler trên cây",
+            "Danh sách Thuật toán!C72: VO 15 Bài 1 - Cây - VNOJ\nhttps://oj.vnoi.info/problem/votree\nDanh sách Thuật toán!E72: Đường đi Euler trên cây\nhttps://vnoi.info/wiki/algo/graph-theory/euler-tour-on-tree.md",
+            "biến cây con thành một đoạn của mảng.",
+            "CP_Knowledge_Roadmap.md:136\nGoogle Sheet hiện có\nDanh sách Thuật toán!B72",
+            "",
+            "",
+            "5b79bcc32fd332cb"
+          ],
+          "names": [
+            "Euler tour trên cây",
+            "Euler Tour"
+          ]
+        },
+        {
+          "keep_row": 13,
+          "drop_rows": [
+            52
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Khớp và cầu",
+            "",
+            "3.2. Đồ thị và cây — Khớp và cầu",
+            "Phần 3",
+            "",
+            "1.0\n2.0",
+            "Danh sách Thuật toán!A15: false\nDanh sách Thuật toán!A21: false",
+            "Danh sách Thuật toán!C15: Tìm khớp và cầu (Cơ bản) - VNOJ\nDanh sách Thuật toán!D15: 1\nDanh sách Thuật toán!E15: Ứng dụng cây DFS trong bài toán tìm khớp, cầu\nDanh sách Thuật toán!C21: Tìm TPLT mạnh - VNOJ\nDanh sách Thuật toán!D21: 2\nDanh sách Thuật toán!E21: Ứng dụng cây DFS liệt kê TPLT mạnh",
+            "Danh sách Thuật toán!C15: Tìm khớp và cầu (Cơ bản) - VNOJ\nhttps://oj.vnoi.info/problem/graph_\nDanh sách Thuật toán!E15: Ứng dụng cây DFS trong bài toán tìm khớp, cầu\nhttps://vnoi.info/wiki/algo/graph-theory/Depth-First-Search-Tree.md#%E1%BB%A9ng-d%E1%BB%A5ng-c%C3%A2y-dfs-trong-b%C3%A0i-to%C3%A1n-t%C3%ACm-kh%E1%BB%9Bp-c%E1%BA%A7u\nDanh sách Thuật toán!C21: Tìm TPLT mạnh - VNOJ\nhttps://oj.vnoi.info/problem/tjalg\nDanh sách Thuật toán!E21: Ứng dụng cây DFS liệt kê TPLT mạnh\nhttps://vnoi.info/wiki/algo/graph-theory/Depth-First-Search-Tree.md#%E1%BB%A9ng-d%E1%BB%A5ng-c%C3%A2y-dfs-trong-b%C3%A0i-to%C3%A1n-li%E1%BB%87t-k%C3%AA-th%C3%A0nh-ph%E1%BA%A7n-li%C3%AAn-th%C3%B4ng-m%E1%BA%A1nh",
+            "tìm đỉnh/cạnh làm mất liên thông khi xóa.\nTên khác ghi ở nguồn: Thành phần liên thông mạnh",
+            "CP_Knowledge_Roadmap.md:134\nGoogle Sheet hiện có\nDanh sách Thuật toán!B15\nDanh sách Thuật toán!B21",
+            "",
+            "",
+            "a0260fc6c038f613"
+          ],
+          "names": [
+            "Khớp và cầu",
+            "Khớp cầu"
+          ]
+        },
+        {
+          "keep_row": 17,
+          "drop_rows": [
+            38
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "2-SAT",
+            "",
+            "4.3. Đồ thị và cây nâng cao — 2-SAT",
+            "Phần 4",
+            "",
+            "3.0",
+            "Danh sách Thuật toán!A24: false\nTopic Chưa kĩ",
+            "Danh sách Thuật toán!C24: Du lịch - VNOJ\nDanh sách Thuật toán!D24: 3\nDanh sách Thuật toán!E24: 2 SAT",
+            "Danh sách Thuật toán!C24: Du lịch - VNOJ\nhttps://oj.vnoi.info/problem/twosat\nDanh sách Thuật toán!E24: 2 SAT\nhttps://drive.google.com/file/d/15UbO4GWo1G6cUBDnV6uWk0KxjuEdurCG/view",
+            "giải ràng buộc đúng/sai bằng đồ thị suy diễn và SCC.",
+            "CP_Knowledge_Roadmap.md:191\nGoogle Sheet hiện có\nDanh sách Thuật toán!B24\nGoogle Sheet hiện có\nNote!B5",
+            "",
+            "",
+            "933bfec31654baca"
+          ],
+          "names": [
+            "2-SAT",
+            "2SAT"
+          ]
+        },
+        {
+          "keep_row": 18,
+          "drop_rows": [
+            40
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Bridge tree, block-cut tree",
+            "",
+            "4.3. Đồ thị và cây nâng cao — Bridge tree, block-cut tree",
+            "Phần 4",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A19: false",
+            "Danh sách Thuật toán!C19: Gym - 100712H\nDanh sách Thuật toán!D19: 2",
+            "Danh sách Thuật toán!C19: Gym - 100712H\nhttps://vjudge.net/problem/Gym-100712H/origin",
+            "biểu diễn cấu trúc liên thông sau khi tìm cầu/khớp.",
+            "CP_Knowledge_Roadmap.md:194\nGoogle Sheet hiện có\nDanh sách Thuật toán!B19",
+            "Data Structure",
+            "",
+            "e29a22dca405f13f"
+          ],
+          "names": [
+            "Bridge tree, block-cut tree",
+            "Bridge Tree"
+          ]
+        },
+        {
+          "keep_row": 20,
+          "drop_rows": [
+            43,
+            44
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Centroid decomposition — phân tách trọng tâm",
+            "",
+            "4.3. Đồ thị và cây nâng cao — Centroid decomposition — phân tách trọng tâm",
+            "Phần 4",
+            "",
+            "3.0",
+            "Topic Chưa kĩ\nDanh sách Thuật toán!A76: false",
+            "Danh sách Thuật toán!C76: CSES - Fixed-Length Paths I\nDanh sách Thuật toán!D76: 3\nDanh sách Thuật toán!E76: Centroid Decomposition",
+            "Danh sách Thuật toán!C76: CSES - Fixed-Length Paths I\nhttps://cses.fi/problemset/task/2080\nDanh sách Thuật toán!E76: Centroid Decomposition\nhttps://vnoi.info/wiki/algo/graph-theory/centroid-decomposition.md",
+            "chia cây để xử lý khoảng cách và cặp đỉnh.",
+            "CP_Knowledge_Roadmap.md:188\nGoogle Sheet hiện có\nNote!B2\nGoogle Sheet hiện có\nDanh sách Thuật toán!B76",
+            "",
+            "",
+            "67cf41fd3752543b"
+          ],
+          "names": [
+            "Centroid decomposition — phân tách trọng tâm",
+            "Centroid",
+            "Centroid Decomposition / Sack"
+          ]
+        },
+        {
+          "keep_row": 21,
+          "drop_rows": [
+            45
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Đường đi/chu trình Euler",
+            "",
+            "4.3. Đồ thị và cây nâng cao — Đường đi/chu trình Euler",
+            "Phần 4",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A34: false",
+            "Danh sách Thuật toán!C34: CSES - Mail Delivery\nDanh sách Thuật toán!D34: 2\nDanh sách Thuật toán!E34: Đường đi - Chu trình Euler",
+            "Danh sách Thuật toán!C34: CSES - Mail Delivery\nhttps://cses.fi/problemset/task/1691\nDanh sách Thuật toán!E34: Đường đi - Chu trình Euler\nhttps://vnoi.info/wiki/algo/graph-theory/euler-cycle.md",
+            "đi qua mỗi cạnh đúng một lần.",
+            "CP_Knowledge_Roadmap.md:190\nGoogle Sheet hiện có\nDanh sách Thuật toán!B34",
+            "",
+            "",
+            "b1f2dab85687b953"
+          ],
+          "names": [
+            "Đường đi/chu trình Euler",
+            "Chu trình Euler"
+          ]
+        },
+        {
+          "keep_row": 22,
+          "drop_rows": [
+            51
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "HLD — phân tách nặng nhẹ",
+            "",
+            "4.3. Đồ thị và cây nâng cao — HLD — phân tách nặng nhẹ",
+            "Phần 4",
+            "",
+            "3.0",
+            "Danh sách Thuật toán!A74: false",
+            "Danh sách Thuật toán!C74: CSES - Path Queries II\nDanh sách Thuật toán!D74: 3\nDanh sách Thuật toán!E74: Heavy-Light Decompsition",
+            "Danh sách Thuật toán!C74: CSES - Path Queries II\nhttps://cses.fi/problemset/task/2134\nDanh sách Thuật toán!E74: Heavy-Light Decompsition\nhttps://vnoi.info/wiki/algo/data-structures/heavy-light-decomposition.md",
+            "biến đường đi trên cây thành các đoạn để truy vấn.",
+            "CP_Knowledge_Roadmap.md:187\nGoogle Sheet hiện có\nDanh sách Thuật toán!B74",
+            "",
+            "",
+            "96d20cc822d22636"
+          ],
+          "names": [
+            "HLD — phân tách nặng nhẹ",
+            "Heavy-Light Decomposition"
+          ]
+        },
+        {
+          "keep_row": 36,
+          "drop_rows": [
+            55
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Min-cost max-flow",
+            "",
+            "5.3. Đồ thị chuyên sâu — Min-cost max-flow",
+            "Phần 5",
+            "",
+            "3.0",
+            "Danh sách Thuật toán!A39: false",
+            "Danh sách Thuật toán!C39: Luồng với chi phí nhỏ nhất - VNOJ\nDanh sách Thuật toán!D39: 3",
+            "Danh sách Thuật toán!C39: Luồng với chi phí nhỏ nhất - VNOJ\nhttps://oj.vnoi.info/problem/mincost",
+            "luồng tối ưu cả sức chứa và chi phí.",
+            "CP_Knowledge_Roadmap.md:245\nGoogle Sheet hiện có\nDanh sách Thuật toán!B39",
+            "",
+            "",
+            "a9990035dc90b278"
+          ],
+          "names": [
+            "Min-cost max-flow",
+            "Luồng với chi phí nhỏ nhất"
+          ]
+        }
+      ]
+    },
+    "Adhoc - Mathematic": {
+      "sheet_id": 1883396466,
+      "row_count": 171,
+      "groups": [
+        {
+          "keep_row": 34,
+          "drop_rows": [
+            37
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Ước chung lớn nhất, bội chung nhỏ nhất",
+            "",
+            "1.2. Số nguyên và đại số — nền THCS — Ước chung lớn nhất, bội chung nhỏ nhất",
+            "Phần 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "rút gọn phân số, tìm chu kỳ chung.\nxử lý ước chung và chu kỳ.",
+            "CP_Knowledge_Roadmap.md:34\nCP_Knowledge_Roadmap.md:96",
+            "",
+            "",
+            "808bda54e6e85c4f"
+          ],
+          "names": [
+            "Ước chung lớn nhất, bội chung nhỏ nhất",
+            "Euclid tính gcd, tính lcm"
+          ]
+        },
+        {
+          "keep_row": 41,
+          "drop_rows": [
+            62
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Sàng Eratosthenes",
+            "",
+            "2.3. Cấu trúc dữ liệu và số học — Sàng Eratosthenes",
+            "Phần 2",
+            "",
+            "1.0",
+            "Danh sách Thuật toán!A54: false",
+            "Danh sách Thuật toán!C54: Free Contest 75 - FPRIME\nDanh sách Thuật toán!D54: 1\nDanh sách Thuật toán!E54: Sàng nguyên tố",
+            "Danh sách Thuật toán!C54: Free Contest 75 - FPRIME\nhttps://oj.vnoi.info/problem/fc075_fprime\nDanh sách Thuật toán!E54: Sàng nguyên tố\nhttps://vnoi.info/wiki/algo/algebra/prime_sieve.md",
+            "tìm các số nguyên tố đến một giới hạn.",
+            "CP_Knowledge_Roadmap.md:98\nGoogle Sheet hiện có\nDanh sách Thuật toán!B54",
+            "",
+            "",
+            "78d6337092a98702"
+          ],
+          "names": [
+            "Sàng Eratosthenes",
+            "Sàng nguyên tố"
+          ]
+        },
+        {
+          "keep_row": 49,
+          "drop_rows": [
+            61
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Ma trận và lũy thừa ma trận",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Ma trận và lũy thừa ma trận",
+            "Phần 4",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A112: true",
+            "Danh sách Thuật toán!C112: Matrix Exponentiation - Fibonacci - VNOJ\nDanh sách Thuật toán!D112: 2\nDanh sách Thuật toán!E112: Nhân ma trận",
+            "Danh sách Thuật toán!C112: Matrix Exponentiation - Fibonacci - VNOJ\nhttps://oj.vnoi.info/problem/errichto_matexp_fibonacci\nDanh sách Thuật toán!E112: Nhân ma trận\nhttps://vnoi.info/wiki/algo/trick/matrix-multiplication.md",
+            "tính truy hồi hoặc số đường đi có độ dài lớn.",
+            "CP_Knowledge_Roadmap.md:208\nGoogle Sheet hiện có\nDanh sách Thuật toán!B112",
+            "",
+            "",
+            "992ed520258ae564"
+          ],
+          "names": [
+            "Ma trận và lũy thừa ma trận",
+            "Nhân ma trận"
+          ]
+        }
+      ]
+    },
+    "String": {
+      "sheet_id": 1883396467,
+      "row_count": 99,
+      "groups": [
+        {
+          "keep_row": 9,
+          "drop_rows": [
+            13
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Suffix Array + LCP",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Suffix Array + LCP",
+            "Phần 4",
+            "",
+            "3.0",
+            "Danh sách Thuật toán!A86: false",
+            "Danh sách Thuật toán!C86: CSES - Pattern Positions\nDanh sách Thuật toán!D86: 3\nDanh sách Thuật toán!E86: Suffix Array",
+            "Danh sách Thuật toán!C86: CSES - Pattern Positions\nhttps://cses.fi/problemset/task/2104/\nDanh sách Thuật toán!E86: Suffix Array\nhttps://vnoi.info/wiki/algo/data-structures/suffix-array.md",
+            "sắp xếp các hậu tố, xử lý substring.",
+            "CP_Knowledge_Roadmap.md:207\nGoogle Sheet hiện có\nDanh sách Thuật toán!B86",
+            "",
+            "",
+            "3664f21b9c3f3799"
+          ],
+          "names": [
+            "Suffix Array + LCP",
+            "Suffix Array"
+          ]
+        },
+        {
+          "keep_row": 10,
+          "drop_rows": [
+            14
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Suffix Automaton, suffix tree, Eertree",
+            "",
+            "5.4. Toán, chuỗi và hình học chuyên sâu — Suffix Automaton, suffix tree, Eertree",
+            "Phần 5",
+            "",
+            "4.0",
+            "Danh sách Thuật toán!A87: false",
+            "Danh sách Thuật toán!C87: CSES - Pattern Positions\nDanh sách Thuật toán!D87: 4\nDanh sách Thuật toán!E87: Suffix Automaton",
+            "Danh sách Thuật toán!C87: CSES - Pattern Positions\nhttps://cses.fi/problemset/task/2104/\nDanh sách Thuật toán!E87: Suffix Automaton \nhttps://vnoi.info/wiki/algo/data-structures/suffix-automaton.md",
+            "cấu trúc chuyên sâu cho substring và palindrome.",
+            "CP_Knowledge_Roadmap.md:263\nGoogle Sheet hiện có\nDanh sách Thuật toán!B87",
+            "Graph - Tree",
+            "",
+            "01752dda63b84e5d"
+          ],
+          "names": [
+            "Suffix Automaton, suffix tree, Eertree",
+            "Suffix Tree/Automaton"
+          ]
+        }
+      ]
+    },
+    "Geometry": {
+      "sheet_id": 1883396468,
+      "row_count": 100,
+      "groups": [
+        {
+          "keep_row": 8,
+          "drop_rows": [
+            13
+          ],
+          "merged_values": [
+            "Kiến thức",
+            "Convex hull, rotating calipers",
+            "",
+            "4.4. DP, chuỗi, toán và hình học nâng cao — Convex hull, rotating calipers",
+            "Phần 4",
+            "",
+            "2.0",
+            "Danh sách Thuật toán!A103: false\nDanh sách Thuật toán!A107: false",
+            "Danh sách Thuật toán!C103: Convex Hull - Kattis\nDanh sách Thuật toán!D103: 2\nDanh sách Thuật toán!E103: Convex hull\nDanh sách Thuật toán!C107: Point in Polygon\nDanh sách Thuật toán!D107: 2\nDanh sách Thuật toán!E107: Kiểm tra điểm trong bao lồi",
+            "Danh sách Thuật toán!C103: Convex Hull - Kattis\nhttps://open.kattis.com/problems/convexhull\nDanh sách Thuật toán!E103: Convex hull\nhttps://vnoi.info/wiki/translate/wcipeg/Convex-Hull.md\nDanh sách Thuật toán!C107: Point in Polygon\nhttps://cses.fi/problemset/task/2192\nDanh sách Thuật toán!E107: Kiểm tra điểm trong bao lồi\nhttps://vnoi.info/wiki/translate/wcipeg/Convex-Hull.md#%E1%BB%A9ng-d%E1%BB%A5ng",
+            "dựng bao lồi, tìm cặp xa nhất.\nTên khác ghi ở nguồn: Kiểm tra điểm trong đa giác",
+            "CP_Knowledge_Roadmap.md:214\nGoogle Sheet hiện có\nDanh sách Thuật toán!B103\nDanh sách Thuật toán!B107",
+            "",
+            "",
+            "9264749a5af4c635"
+          ],
+          "names": [
+            "Convex hull, rotating calipers",
+            "Bao lồi (convex hull)"
+          ]
+        }
+      ]
+    }
+  }
+}

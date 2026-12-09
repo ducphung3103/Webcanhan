@@ -1,0 +1,790 @@
+{
+  "725883": [
+    {
+      "index": "A",
+      "name": "Giới thiệu giới tính",
+      "editLink": "/gym/725883/problems/edit/4420614",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "A",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "cf17566c04d8dcdfe96ec3516075951253ecd7a7e7b063ef62f3a5490a981020",
+          "problem_slug": "deruck-py-ex-05"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "B",
+      "name": "Giới thiệu giới tính đầy đủ",
+      "editLink": "/gym/725883/problems/edit/4420615",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "B",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "a43fc3e7871b9f8d47da757a3f042e8b4c6721ac59ded2fb3dab3ef8b63433fd",
+          "problem_slug": "deruck-doc-cpp-gender"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "C",
+      "name": "Hai dòng giới thiệu",
+      "editLink": "/gym/725883/problems/edit/4420616",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "C",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "dba1a53fc93e8d8380e284740ca54284b1566b1cd379c68d5aacb66f656e14f0",
+          "problem_slug": "deruck-doc-cpp-gender2"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "D",
+      "name": "Phân loại HIGH MID LOW",
+      "editLink": "/gym/725883/problems/edit/4420617",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "D",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "a8ca9475040ae4cae7adc38e5a3709c214196c361916c5083eec444ff139b7c1",
+          "problem_slug": "deruck-doc-cpp-level"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    }
+  ],
+  "725886": [
+    {
+      "index": "A",
+      "name": "Giới thiệu giới tính",
+      "editLink": "/gym/725886/problems/edit/4420638",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "A",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "cf17566c04d8dcdfe96ec3516075951253ecd7a7e7b063ef62f3a5490a981020",
+          "problem_slug": "deruck-py-ex-05"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "B",
+      "name": "Giới thiệu giới tính đầy đủ",
+      "editLink": "/gym/725886/problems/edit/4420639",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "B",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "a43fc3e7871b9f8d47da757a3f042e8b4c6721ac59ded2fb3dab3ef8b63433fd",
+          "problem_slug": "deruck-doc-cpp-gender"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "C",
+      "name": "Hai dòng giới thiệu",
+      "editLink": "/gym/725886/problems/edit/4420640",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "C",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "dba1a53fc93e8d8380e284740ca54284b1566b1cd379c68d5aacb66f656e14f0",
+          "problem_slug": "deruck-doc-cpp-gender2"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "D",
+      "name": "Nói ngược giới tính",
+      "editLink": "/gym/725886/problems/edit/4420641",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "D",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "3155f85435f675a6987a948e5eeac1d389f1648c85df9ed1d587c4f1fd879660",
+          "problem_slug": "deruck-doc-gender-opposite"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "E",
+      "name": "Phân loại HIGH MID LOW",
+      "editLink": "/gym/725886/problems/edit/4420642",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "E",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "a8ca9475040ae4cae7adc38e5a3709c214196c361916c5083eec444ff139b7c1",
+          "problem_slug": "deruck-doc-cpp-level"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "F",
+      "name": "Ba cạnh tam giác",
+      "editLink": "/gym/725886/problems/edit/4420643",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "F",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "308b138db3a36e20f6e586fd8c753cdbd177788380ffda20b3f473e99b830e8e",
+          "problem_slug": "deruck-marisa-4"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "G",
+      "name": "So sánh với 6",
+      "editLink": "/gym/725886/problems/edit/4420644",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "G",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "8c0ff55d4830b7261203649b309332db9a5d6b756751cb352f413c74f37f1efe",
+          "problem_slug": "deruck-doc-py-compare6"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "H",
+      "name": "So sánh với 10",
+      "editLink": "/gym/725886/problems/edit/4420645",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "H",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "415ebe8b8d2e66bb2c493b05329df86a789ff9c2acea02ed6cdaeebaf01502a9",
+          "problem_slug": "deruck-doc-py-compare10"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "I",
+      "name": "Máy tính sáu phép toán",
+      "editLink": "/gym/725886/problems/edit/4420646",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "I",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "cb8f10988704d26287a4fe69215412c91e48cded5ea3179139f9cb16b79cd8d5",
+          "problem_slug": "deruck-doc-py11-calculator6"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "index": "J",
+      "name": "Điểm thuộc đoạn",
+      "editLink": "/gym/725886/problems/edit/4420647",
+      "fields": [
+        {
+          "name": "action",
+          "type": "hidden",
+          "value": "change",
+          "checked": false
+        },
+        {
+          "name": "hidden",
+          "type": "hidden",
+          "value": "false",
+          "checked": false
+        },
+        {
+          "name": "index",
+          "type": "text",
+          "value": "J",
+          "checked": false
+        },
+        {
+          "name": "problemQuery",
+          "type": "text",
+          "checked": false,
+          "source_sha256": "c478e82f38865e714da369694c2bfa13809c42ea95571a3240df641975cf8e3a",
+          "problem_slug": "deruck-doc-py11-point"
+        },
+        {
+          "name": "timeLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "memoryLimit",
+          "type": "text",
+          "value": "",
+          "checked": false
+        },
+        {
+          "name": "outputOnly",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "name": "outputOnlyAllowsBinary",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        }
+      ]
+    }
+  ]
+}

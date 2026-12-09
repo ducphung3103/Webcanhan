@@ -118,3 +118,28 @@ The tagger (`scripts/tagger.py`) operates purely with deterministic rules and re
 - **Categorization**: Auto-maps topics into *Graph Theory, Trees, Dynamic Programming, Data Structures, Mathematics, Geometry & Sweepline, Strings, Greedy & Search, Game Theory & Adhoc*.
 - **Platform Recognition**: Parses URLs from Codeforces, VNOI, CSES, LQDOJ, OJ.UZ, AtCoder, DMOJ, MarisaOJ, USACO, and more.
 - **Rating Normalization**: Converts difficulty scores (e.g. 2400) into standardized tiers (*Easy, Medium, Hard, Master/VOI, Grandmaster/TST*).
+
+## Curated CP Curriculum
+
+Open [CP_Knowledge_Roadmap.md](CP_Knowledge_Roadmap.md) for the Vietnamese roadmap
+in five parts: school mathematics, basic algorithms, intermediate algorithms,
+advanced algorithms and further study. [CP_Roadmap_Notion.md](CP_Roadmap_Notion.md)
+contains the same checklist for import into Notion. Edit the knowledge roadmap,
+then run `python scripts/build_notion_roadmap.py` to update the Notion copy.
+
+The earlier 177-problem, 38-module, 36-week curriculum remains available in
+[the archived roadmap](data/roadmap_archive/CP_Roadmap_Notion.md) and
+[master_curated_problems.xlsx](master_curated_problems.xlsx). Its assignments and
+practice log keep the earlier topic structure. Import
+[master_curated_problems.csv](master_curated_problems.csv) into Notion as a problem database.
+
+```powershell
+python scripts/generate_curriculum_and_sheets.py
+python -m unittest discover -s tests -v
+```
+
+Generation uses the saved source snapshot offline and preserves supported
+`Practice_Log` columns by problem ID. The curated workbook distinguishes official
+Codeforces ratings from learning tiers and ratings native to other judges.
+See [data/CURRICULUM_README.md](data/CURRICULUM_README.md) for source verification,
+refresh instructions and progress preservation limits.

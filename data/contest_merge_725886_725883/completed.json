@@ -1,0 +1,38 @@
+{
+  "verified": true,
+  "keep": "725886",
+  "removed": "725883",
+  "retained_problems": 10,
+  "duplicate_problems": 4,
+  "duplicate_mapping": [
+    {
+      "removed_index": "A",
+      "kept_index": "A",
+      "name": "Giới thiệu giới tính",
+      "source_sha256": "cf17566c04d8dcdfe96ec3516075951253ecd7a7e7b063ef62f3a5490a981020"
+    },
+    {
+      "removed_index": "B",
+      "kept_index": "B",
+      "name": "Giới thiệu giới tính đầy đủ",
+      "source_sha256": "a43fc3e7871b9f8d47da757a3f042e8b4c6721ac59ded2fb3dab3ef8b63433fd"
+    },
+    {
+      "removed_index": "C",
+      "kept_index": "C",
+      "name": "Hai dòng giới thiệu",
+      "source_sha256": "dba1a53fc93e8d8380e284740ca54284b1566b1cd379c68d5aacb66f656e14f0"
+    },
+    {
+      "removed_index": "D",
+      "kept_index": "E",
+      "name": "Phân loại HIGH MID LOW",
+      "source_sha256": "a8ca9475040ae4cae7adc38e5a3709c214196c361916c5083eec444ff139b7c1"
+    }
+  ],
+  "settings_unchanged": true,
+  "all_surviving_sources_unchanged": true,
+  "other_active_contests_unchanged": true,
+  "removed_contest_restorable": true,
+  "preexisting_statement_issue": "Codeforces reports English statements unavailable; statements and sources were not modified."
+}

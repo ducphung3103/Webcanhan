@@ -1,0 +1,466 @@
+{
+  "contestId": 725880,
+  "title": "Dashboard - Contest Vòng Lặp và Mảng - Codeforces",
+  "problemCount": 6,
+  "problems": [
+    {
+      "text": "A In họ tên mười lần standard input/output 2 s, 256 MB x1",
+      "links": [
+        {
+          "text": "A",
+          "href": "/gym/725880/problem/A"
+        },
+        {
+          "text": "In họ tên mười lần",
+          "href": "/gym/725880/problem/A"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/submit/A"
+        },
+        {
+          "text": "x1",
+          "href": "/gym/725880/status/A"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problems/edit/4420594"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problemStatementOverride/edit/4420594"
+        }
+      ]
+    },
+    {
+      "text": "B Số chẵn trong đoạn standard input/output 2 s, 256 MB x2",
+      "links": [
+        {
+          "text": "B",
+          "href": "/gym/725880/problem/B"
+        },
+        {
+          "text": "Số chẵn trong đoạn",
+          "href": "/gym/725880/problem/B"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/submit/B"
+        },
+        {
+          "text": "x2",
+          "href": "/gym/725880/status/B"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problems/edit/4420595"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problemStatementOverride/edit/4420595"
+        }
+      ]
+    },
+    {
+      "text": "C Số chẵn nhỏ hơn n standard input/output 2 s, 256 MB x1",
+      "links": [
+        {
+          "text": "C",
+          "href": "/gym/725880/problem/C"
+        },
+        {
+          "text": "Số chẵn nhỏ hơn n",
+          "href": "/gym/725880/problem/C"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/submit/C"
+        },
+        {
+          "text": "x1",
+          "href": "/gym/725880/status/C"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problems/edit/4420596"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problemStatementOverride/edit/4420596"
+        }
+      ]
+    },
+    {
+      "text": "D In chữ số ngược lại standard input/output 2 s, 256 MB x1",
+      "links": [
+        {
+          "text": "D",
+          "href": "/gym/725880/problem/D"
+        },
+        {
+          "text": "In chữ số ngược lại",
+          "href": "/gym/725880/problem/D"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/submit/D"
+        },
+        {
+          "text": "x1",
+          "href": "/gym/725880/status/D"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problems/edit/4420597"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problemStatementOverride/edit/4420597"
+        }
+      ]
+    },
+    {
+      "text": "E Kiểm tra số nguyên tố standard input/output 2 s, 256 MB x1",
+      "links": [
+        {
+          "text": "E",
+          "href": "/gym/725880/problem/E"
+        },
+        {
+          "text": "Kiểm tra số nguyên tố",
+          "href": "/gym/725880/problem/E"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/submit/E"
+        },
+        {
+          "text": "x1",
+          "href": "/gym/725880/status/E"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problems/edit/4420598"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problemStatementOverride/edit/4420598"
+        }
+      ]
+    },
+    {
+      "text": "F Liệt kê mảng con liên tiếp standard input/output 2 s, 256 MB",
+      "links": [
+        {
+          "text": "F",
+          "href": "/gym/725880/problem/F"
+        },
+        {
+          "text": "Liệt kê mảng con liên tiếp",
+          "href": "/gym/725880/problem/F"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/submit/F"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problems/edit/4420599"
+        },
+        {
+          "text": "",
+          "href": "/gym/725880/problemStatementOverride/edit/4420599"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "name": "contestEditFormSubmitted",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "clientTimezoneOffset",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishName",
+      "type": "text",
+      "value": "Contest V&ograve;ng Lặp v&agrave; Mảng",
+      "checked": false
+    },
+    {
+      "name": "russianName",
+      "type": "text",
+      "value": "Contest V&ograve;ng Lặp v&agrave; Mảng",
+      "checked": false
+    },
+    {
+      "name": "untaggedContestType",
+      "type": "select-one",
+      "value": "ICPC",
+      "selected": [
+        "ICPC"
+      ]
+    },
+    {
+      "name": "initialDatetime",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startDay",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "startTime",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "duration",
+      "type": "text",
+      "value": "120",
+      "checked": false
+    },
+    {
+      "name": "visibility",
+      "type": "select-one",
+      "value": "PRIVATE",
+      "selected": [
+        "PRIVATE"
+      ]
+    },
+    {
+      "name": "participationType",
+      "type": "select-one",
+      "value": "PERSONS_AND_TEAMS",
+      "selected": [
+        "PERSONS_AND_TEAMS"
+      ]
+    },
+    {
+      "name": "freezeDuration",
+      "type": "text",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "initialUnfreezeTime",
+      "type": "hidden",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeDay",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "unfreezeTime",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "allowedPractice",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedVirtual",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedOutOfCompetition",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedSelfRegistration",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedViewForNonRegistered",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedCommonStatus",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "viewTestdataPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "submitViewPolicy",
+      "type": "select-one",
+      "value": "NONE",
+      "selected": [
+        "NONE"
+      ]
+    },
+    {
+      "name": "languages",
+      "type": "hidden",
+      "value": "true",
+      "checked": false
+    },
+    {
+      "name": "useProgramTypeExtraTimeFactors",
+      "type": "checkbox",
+      "value": "on",
+      "checked": false
+    },
+    {
+      "name": "allowedStatements",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "allowedStandings",
+      "type": "checkbox",
+      "value": "on",
+      "checked": true
+    },
+    {
+      "name": "season",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "contestType",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "icpcRegion",
+      "type": "select-one",
+      "value": "",
+      "selected": [
+        ""
+      ]
+    },
+    {
+      "name": "country",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "city",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "difficulty",
+      "type": "hidden",
+      "value": "0",
+      "checked": false
+    },
+    {
+      "name": "websiteUrl",
+      "type": "text",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "englishDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianDescription",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "russianRegistrationConfirmation",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "englishLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    },
+    {
+      "name": "russianLogo",
+      "type": "file",
+      "value": "",
+      "checked": false
+    }
+  ],
+  "group": {
+    "url": "/group/cHYZzIqli0/contests",
+    "matchingRows": [
+      {
+        "text": "Contest V&ograve;ng Lặp v&agrave; Mảng Enter » Virtual participation » - 02:00 Final standings Prepared by DeruckLoveNewTechnology Manager ↑↓",
+        "links": [
+          {
+            "text": "Enter »",
+            "href": "/group/cHYZzIqli0/contest/725880"
+          },
+          {
+            "text": "Virtual participation »",
+            "href": "/group/cHYZzIqli0/contest/725880/virtual"
+          },
+          {
+            "text": "Final standings",
+            "href": "/group/cHYZzIqli0/contest/725880/standings/groupmates/true"
+          },
+          {
+            "text": "DeruckLoveNewTechnology",
+            "href": "/profile/DeruckLoveNewTechnology"
+          },
+          {
+            "text": "",
+            "href": "/group/cHYZzIqli0/contests/manage/edit/725880"
+          },
+          {
+            "text": "",
+            "href": "#"
+          }
+        ]
+      }
+    ]
+  },
+  "editErrors": []
+}

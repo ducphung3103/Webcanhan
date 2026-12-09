@@ -1,0 +1,52 @@
+{
+  "LG-P3377": {
+    "name": "Meldable Heap 1 (Leftist Heap)",
+    "original_title": "P3377 〖模板〗可并堆 1",
+    "platform": "Luogu",
+    "url": "https://www.luogu.com.cn/problem/P3377",
+    "source": "https://www.luogu.com.cn/problem/P3377",
+    "checked": "2026-10-19",
+    "rating": null,
+    "verification": "official_page"
+  },
+  "LG-P1456": {
+    "name": "Monkey King",
+    "original_title": "P1456 Monkey King",
+    "platform": "Luogu",
+    "url": "https://www.luogu.com.cn/problem/P1456",
+    "source": "https://www.luogu.com.cn/problem/P1456",
+    "checked": "2026-10-19",
+    "rating": null,
+    "verification": "official_page"
+  },
+  "LG-P4724": {
+    "name": "3D Convex Hull",
+    "original_title": "P4724 〖模板〗三维凸包",
+    "platform": "Luogu",
+    "url": "https://www.luogu.com.cn/problem/P4724",
+    "source": "https://www.luogu.com.cn/problem/P4724",
+    "checked": "2026-10-19",
+    "rating": null,
+    "verification": "official_page"
+  },
+  "LG-P4196": {
+    "name": "Half-plane Intersection / Convex Polygons",
+    "original_title": "P4196 〖模板〗半平面交 / [CQOI2006] 凸多边形",
+    "platform": "Luogu",
+    "url": "https://www.luogu.com.cn/problem/P4196",
+    "source": "https://www.luogu.com.cn/problem/P4196",
+    "checked": "2026-10-19",
+    "rating": null,
+    "verification": "official_page"
+  },
+  "LG-P4525": {
+    "name": "Adaptive Simpson Integration 1",
+    "original_title": "P4525 〖模板〗自适应辛普森法 1",
+    "platform": "Luogu",
+    "url": "https://www.luogu.com.cn/problem/P4525",
+    "source": "https://www.luogu.com.cn/problem/P4525",
+    "checked": "2026-10-19",
+    "rating": null,
+    "verification": "official_page"
+  }
+}
